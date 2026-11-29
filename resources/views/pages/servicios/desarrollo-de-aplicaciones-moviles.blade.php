@@ -109,7 +109,7 @@
                         @endforeach
                     </ul>
                     <div class="cv-actions">
-                        <a href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">Cotizar mi app {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="servicio-apps-hero" href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">Cotizar mi app {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ $urlWeb }}" class="cv-btn cv-btn--ghost">Ver desarrollo web</a>
                     </div>
                 </div>
@@ -339,7 +339,7 @@
                     <h2>Cuéntanos qué debería resolver tu app</h2>
                     <p>Con tu objetivo y tus usuarios te decimos si conviene una app, qué dejar para después y cómo cotizarla.</p>
                     <div class="cv-actions">
-                        <a href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">Cotizar mi app {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="servicio-apps-cta-final" href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">Cotizar mi app {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('agendar.mostrar') }}" class="cv-btn cv-btn--outline-light">Prefiero agendar una llamada</a>
                     </div>
                 </div>

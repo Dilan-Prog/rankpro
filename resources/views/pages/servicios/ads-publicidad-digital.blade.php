@@ -125,7 +125,7 @@
                     <p class="cv-lead">{{ $landing['intro'] }}</p>
                     <div class="cv-actions">
                         <a href="{{ $urlPadre }}" class="cv-btn cv-btn--primary">Auditar mi cuenta gratis {!! $ico($icoFlecha, 17) !!}</a>
-                        <a href="{{ $wa }}" class="cv-btn cv-btn--ghost" target="_blank" rel="noopener nofollow">Escribir por WhatsApp</a>
+                        <a data-ubicacion="servicio-ads-hero" href="{{ $wa }}" class="cv-btn cv-btn--ghost" target="_blank" rel="noopener nofollow">Escribir por WhatsApp</a>
                     </div>
                 </div>
                 @include('components.ilustracion-servicio', ['tipo' => 'panel'])

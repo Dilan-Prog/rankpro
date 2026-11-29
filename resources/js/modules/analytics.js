@@ -8,7 +8,8 @@
  * en silencio dentro de la interfaz de GTM.
  *
  * Eventos que emite:
- *   click_whatsapp          · boton flotante, footer y cualquier enlace wa.me
+ *   click_whatsapp          · cualquier enlace wa.me / api.whatsapp.com, con
+ *                             ubicacion (data-ubicacion del enlace) y enlace (URL)
  *   click_telefono          · enlaces tel:
  *   click_email             · enlaces mailto:
  *   envio_formulario_contacto · envio del formulario de /contacto
@@ -57,8 +58,15 @@ const push = (evento, datos = {}) => {
 // 'agendar_completado'). Nunca debe recibir datos personales.
 window.rankproEvento = push;
 
-/** Ubicacion legible del enlace, para poder comparar que CTA funciona mejor. */
+/**
+ * Ubicacion legible del enlace, para poder comparar que CTA funciona mejor.
+ *
+ * Manda el atributo data-ubicacion del propio enlace (p. ej. "servicio-seo-hero"):
+ * lo escribe quien pone el boton, asi que distingue dos CTA de la misma pagina.
+ * La deduccion por contenedor queda solo para enlaces que aun no lo tengan.
+ */
 const ubicacion = (elemento) => {
+    if (elemento.dataset.ubicacion) return elemento.dataset.ubicacion;
     if (elemento.closest('.whatsapp-float')) return 'boton_flotante';
     if (elemento.closest('footer')) return 'footer';
     if (elemento.closest('header, .navbar, .topbar')) return 'cabecera';
@@ -80,7 +88,11 @@ document.addEventListener('DOMContentLoaded', () => {
         const href = enlace.getAttribute('href') || '';
 
         if (href.includes('wa.me') || href.includes('api.whatsapp.com')) {
-            push('click_whatsapp', { ubicacion: ubicacion(enlace) });
+            // enlace: la URL de wa.me (numero de la agencia y, si lo hay, el mensaje
+            // prellenado del CTA). Con el activador de evento personalizado de GTM la
+            // variable Click URL llega vacia, por eso se manda aqui. GA4 recorta los
+            // valores a 100 caracteres. En tel/mailto NO se manda (ver NOTA arriba).
+            push('click_whatsapp', { ubicacion: ubicacion(enlace), enlace: enlace.href });
         } else if (href.startsWith('tel:')) {
             push('click_telefono', { ubicacion: ubicacion(enlace) });
         } else if (href.startsWith('mailto:')) {

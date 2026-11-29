@@ -268,8 +268,8 @@
 
     <div class="cv-bar">
         <a href="tel:+525562230266" class="cv-bar__icon" aria-label="Llamar a RankPro">{!! $ico($icoTel, 18) !!}</a>
-        <a href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
-        <a href="{{ $waCotizar }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">Cotizar mi app {!! $ico($icoFlecha, 16) !!}</a>
+        <a data-ubicacion="apps-ciudad-barra-movil" href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
+        <a data-ubicacion="apps-ciudad-barra-cta" href="{{ $waCotizar }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">Cotizar mi app {!! $ico($icoFlecha, 16) !!}</a>
     </div>
 
     @include('components.footer')

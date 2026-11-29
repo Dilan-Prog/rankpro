@@ -96,7 +96,7 @@
                     <p class="cv-dato">{{ $landing['notas'] }}</p>
 
                     <div class="cv-actions">
-                        <a href="{{ $waDiagnostico }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">Agenda tu diagnóstico gratis {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="automatizacion-ciudad-hero" href="{{ $waDiagnostico }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">Agenda tu diagnóstico gratis {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('contacto') }}" class="cv-btn cv-btn--ghost">Cuéntanos qué te quita tiempo</a>
                     </div>
                 </div>
@@ -273,7 +273,7 @@
                     <h2>{{ $landing['cierre']['titulo'] }}</h2>
                     <p>{{ $landing['cierre']['texto'] }}</p>
                     <div class="cv-actions">
-                        <a href="{{ $waDiagnostico }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">Agenda tu diagnóstico gratis {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="automatizacion-ciudad-cta-final" href="{{ $waDiagnostico }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">Agenda tu diagnóstico gratis {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('contacto') }}" class="cv-btn cv-btn--outline-light">Cuéntanos qué te quita tiempo</a>
                     </div>
                 </div>
@@ -305,8 +305,8 @@
 
     <div class="cv-bar">
         <a href="tel:+525562230266" class="cv-bar__icon" aria-label="Llamar a RankPro">{!! $ico($icoTel, 18) !!}</a>
-        <a href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
-        <a href="{{ $waDiagnostico }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">Diagnóstico gratis {!! $ico($icoFlecha, 16) !!}</a>
+        <a data-ubicacion="automatizacion-ciudad-barra-movil" href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
+        <a data-ubicacion="automatizacion-ciudad-barra-cta" href="{{ $waDiagnostico }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">Diagnóstico gratis {!! $ico($icoFlecha, 16) !!}</a>
     </div>
 
     @include('components.footer')

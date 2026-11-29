@@ -107,7 +107,7 @@
                     <p class="cv-lead">{{ $ciudad['intro'] }}</p>
 
                     <div class="cv-actions">
-                        <a href="{{ $waAuditoria }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">{{ $ctaAuditoria }} {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="seo-ciudad-hero" href="{{ $waAuditoria }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">{{ $ctaAuditoria }} {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('agendar.mostrar') }}" class="cv-btn cv-btn--ghost">Prefiero agendar una llamada</a>
                     </div>
 
@@ -247,7 +247,7 @@
                     <h2>{{ $ciudad['cierre_titulo'] }}</h2>
                     <p>{{ $ciudad['cierre'] }}</p>
                     <div class="cv-actions">
-                        <a href="{{ $waAuditoria }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">{{ $ctaAuditoria }} {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="seo-ciudad-cta-final" href="{{ $waAuditoria }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">{{ $ctaAuditoria }} {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('agendar.mostrar') }}" class="cv-btn cv-btn--outline-light">Prefiero agendar una llamada</a>
                     </div>
                 </div>
@@ -274,8 +274,8 @@
 
     <div class="cv-bar">
         <a href="tel:+525562230266" class="cv-bar__icon" aria-label="Llamar a RankPro">{!! $ico($icoTel, 18) !!}</a>
-        <a href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
-        <a href="{{ $waAuditoria }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">Auditoría SEO {!! $ico($icoFlecha, 16) !!}</a>
+        <a data-ubicacion="seo-ciudad-barra-movil" href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
+        <a data-ubicacion="seo-ciudad-barra-cta" href="{{ $waAuditoria }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">Auditoría SEO {!! $ico($icoFlecha, 16) !!}</a>
     </div>
 
     @include('components.footer')
