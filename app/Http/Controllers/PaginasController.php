@@ -11,6 +11,8 @@ use App\Support\LandingsApps;
 use App\Support\LandingsAutomatizacion;
 use App\Support\LandingsSocial;
 use App\Support\LandingsWeb;
+use App\Support\Paises;
+use App\Support\PaisesLegal;
 use App\Support\Servicios;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\View\View;
@@ -138,6 +140,44 @@ class PaginasController extends Controller
             'landing' => $landing,
             'servicio' => $servicio,
             'guias' => $this->guiasDelServicio($servicio),
+        ]);
+    }
+
+    /** Página de un país; sin slug es su inicio. */
+    public function pais(string $pais, string $slug = ''): View
+    {
+        $pagina = Paises::encontrar($pais, $slug);
+
+        abort_if($pagina === null, 404);
+
+        // Las tarjetas del blog son las del servicio mexicano equivalente, igual
+        // que en su landing; el inicio del país no tiene servicio.
+        $servicioMx = str_starts_with($pagina['equivale'], '/servicios/')
+            ? substr($pagina['equivale'], strlen('/servicios/'))
+            : null;
+
+        return view('pages.paises.show', [
+            'pais' => Paises::todos()[$pais],
+            'pagina' => $pagina,
+            'guias' => $this->guiasDelServicio($pagina),
+            'articulos' => $servicioMx ? $this->articulosDelServicio($servicioMx) : collect(),
+        ]);
+    }
+
+    /**
+     * Legal propia de un país. Se pasa `$pais` (no `$pagina`) para que el
+     * encabezado y el pie se pinten en la versión del país sin marcar ninguna
+     * página comercial como activa en el menú.
+     */
+    public function paisLegal(string $pais, string $legal): View
+    {
+        $datos = PaisesLegal::encontrar($pais, $legal);
+
+        abort_if($datos === null, 404);
+
+        return view($datos['vista'], [
+            'pais' => Paises::todos()[$pais],
+            'legal' => $datos,
         ]);
     }
 

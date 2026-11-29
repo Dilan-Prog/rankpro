@@ -6,6 +6,7 @@
         @section('description', '...')  meta description
         @section('canonical', '...')    URL canónica (opcional, override)
         @section('og_image', '...')     URL absoluta de la imagen social (opcional)
+        @section('idioma', 'es-ES')     idioma de la página (opcional; es-MX por defecto)
 
     Assets sociales / iconos (ya generados en public/images/):
         og-rankpro.jpg 1200x630 · apple-touch-icon.png 180x180 · icon-192.png · icon-512.png
@@ -61,6 +62,11 @@
     // devuelve '', así que las páginas existentes no cambian.
     $seoOgType = trim($__env->yieldContent('og_type')) ?: 'website';
 
+    $seoLocale = str_replace('-', '_', trim($__env->yieldContent('idioma')) ?: 'es-MX');
+
+    // Versiones por país (App\Support\Paises). Solo las páginas con equivalente; nunca un error.
+    $seoAlternativas = isset($exception) ? [] : \App\Support\Paises::alternativas(request()->path());
+
     // Verificación de Google Search Console.
     // La clave vive en config/services.php (config-cache safe). Definir
     // GOOGLE_SITE_VERIFICATION=... en el .env de producción.
@@ -72,11 +78,14 @@
 <meta name="author" content="RankPro">
 <meta name="robots" content="{{ $seoRobots }}">
 <link rel="canonical" href="{{ $seoCanonical }}">
+@foreach ($seoAlternativas as $seoIdioma => $seoUrl)
+<link rel="alternate" hreflang="{{ $seoIdioma }}" href="{{ $seoUrl }}">
+@endforeach
 
 {{-- Open Graph --}}
 <meta property="og:type" content="{{ $seoOgType }}">
 <meta property="og:site_name" content="RankPro">
-<meta property="og:locale" content="es_MX">
+<meta property="og:locale" content="{{ $seoLocale }}">
 <meta property="og:title" content="{{ $seoTitle }}">
 <meta property="og:description" content="{{ $seoDescription }}">
 <meta property="og:url" content="{{ $seoCanonical }}">

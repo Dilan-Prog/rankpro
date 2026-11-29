@@ -37,6 +37,19 @@ class SeoTest extends TestCase
             '/terminos-y-condiciones', '/aviso-de-privacidad', '/politica-de-cookies',
         ];
 
+        foreach (\App\Support\Paises::todos() as $pais => $datos) {
+            foreach (array_keys($datos['paginas']) as $slug) {
+                $urls[] = \App\Support\Paises::ruta($pais, $slug);
+            }
+        }
+
+        // Legales propias de cada país: indexables y en el sitemap, como las de México.
+        foreach (\App\Support\PaisesLegal::todos() as $pais => $paginas) {
+            foreach (array_keys($paginas) as $slug) {
+                $urls[] = \App\Support\Paises::ruta($pais, $slug);
+            }
+        }
+
         foreach (array_keys(Servicios::todos()) as $slug) {
             $urls[] = "/servicios/{$slug}";
         }

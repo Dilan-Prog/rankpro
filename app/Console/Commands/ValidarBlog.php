@@ -383,6 +383,7 @@ class ValidarBlog extends Command
             'servicios.ads' => \App\Support\LandingsAds::encontrar((string) ($parametros['slugLanding'] ?? '')) !== null,
             'servicios.apps' => \App\Support\LandingsApps::encontrar((string) ($parametros['slugLanding'] ?? '')) !== null,
             'servicios.automatizacion' => \App\Support\LandingsAutomatizacion::encontrar((string) ($parametros['slugLanding'] ?? '')) !== null,
+            'paises.show' => \App\Support\Paises::encontrar((string) ($parametros['pais'] ?? ''), (string) ($parametros['slug'] ?? '')) !== null,
             'casos.show' => \App\Support\CasosExito::porSlug((string) ($parametros['slug'] ?? '')) !== null,
             default => true,
         };

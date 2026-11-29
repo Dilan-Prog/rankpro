@@ -10,6 +10,8 @@ use App\Support\LandingsApps;
 use App\Support\LandingsAutomatizacion;
 use App\Support\LandingsSocial;
 use App\Support\LandingsWeb;
+use App\Support\Paises;
+use App\Support\PaisesLegal;
 use App\Support\Clusters;
 use App\Support\Servicios;
 use Illuminate\Http\Response;
@@ -190,6 +192,18 @@ class SitemapController extends Controller
                 foreach (CasosExito::todos() as $caso) {
                     $paginas["/casos-de-exito/{$caso['slug']}"] = ['monthly', '0.7', 'pages.casos.show'];
                 }
+            }
+        }
+
+        foreach (Paises::todos() as $pais => $datos) {
+            foreach ($datos['paginas'] as $slug => $pagina) {
+                $paginas[Paises::ruta($pais, $slug)] = ['monthly', '0.8', null, $pagina['actualizado']];
+            }
+
+            // Mismo criterio que las legales de México: indexables y en el sitemap
+            // con prioridad baja (quien busca «aviso legal RankPro» debe encontrarlo).
+            foreach (PaisesLegal::todos()[$pais] ?? [] as $slug => $legal) {
+                $paginas[Paises::ruta($pais, $slug)] = ['yearly', '0.3', null, $legal['actualizado']];
             }
         }
 

@@ -1,6 +1,6 @@
 <div class="topbar">
     <div class="container topbar__inner">
-        <span class="topbar__title">Agencia de Marketing Digital en México</span>
+        <span class="topbar__title">{{ $pais['titulo_barra'] ?? 'Agencia de Marketing Digital en México' }}</span>
 
         <div class="topbar__contacts">
             <a data-ubicacion="header" href="https://wa.me/525562230266" class="topbar__link" target="_blank" rel="noopener nofollow">

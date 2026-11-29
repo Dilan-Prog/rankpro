@@ -101,6 +101,26 @@
     border-color: var(--muted);
 }
 
+/* Versión de España: «Rechazar» y «Aceptar» con el mismo peso visual (mismo
+   tamaño, color y nivel), como pide la Guía de cookies de la AEPD. Un solo
+   modificador para los dos, así no pueden divergir por descuido. Ancho mínimo
+   común para que «Rechazar», más largo, no haga parecer menor a «Aceptar». */
+.cookie-banner__btn--igual {
+    min-width: 8.5rem;
+    background: var(--ink);
+    color: #ffffff;
+}
+
+.cookie-banner__btn--igual:hover {
+    background: var(--rp-gray-700, #2B3A33);
+}
+
+/* El banner recibe el foco al reabrirlo desde el pie; el contorno lo llevan
+   los botones, no el contenedor. */
+.cookie-banner:focus {
+    outline: none;
+}
+
 /* En movil el banner tapa el boton de WhatsApp: se apilan los botones y se
    deja aire abajo para que ambos sigan siendo alcanzables con el pulgar. */
 @media (max-width: 767px) {
@@ -118,6 +138,17 @@
     .cookie-banner__btn {
         width: 100%;
         padding: 0.85rem 1.25rem;
+    }
+
+    /* España: lado a lado y a partes iguales; apilados, el de arriba
+       parecería la opción principal. */
+    .cookie-banner__acciones--iguales {
+        flex-direction: row;
+    }
+
+    .cookie-banner__acciones--iguales .cookie-banner__btn {
+        flex: 1 1 0;
+        min-width: 0;
     }
 }
 

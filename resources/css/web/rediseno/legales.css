@@ -205,6 +205,94 @@
     }
 }
 
+/* ---------- Legales por país (/es-es/...) ---------- */
+
+/* Aviso de que el texto está pendiente de revisión legal: visible pero sin
+   competir con el contenido; color de aviso, no de error. */
+.rd-legal .legal-aviso {
+    margin: 1.5rem 0 0;
+    padding: 0.875rem 1rem;
+    border-left: 4px solid #C98A12;
+    border-radius: var(--rp-r-lg);
+    background: #FFF7E6;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: var(--rp-gray-700);
+}
+
+/* Tablas (cookies, plazos). Con scroll propio: en móvil una tabla de cinco
+   columnas no cabe y no debe ensanchar la página. */
+.rd-legal .legal-tabla {
+    margin: 0.5rem 0 1.5rem;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--rp-r-lg);
+}
+
+.rd-legal .legal-tabla table {
+    width: 100%;
+    min-width: 40rem;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+}
+
+.rd-legal .legal-tabla th,
+.rd-legal .legal-tabla td {
+    padding: 0.625rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.rd-legal .legal-tabla th {
+    background: var(--surface);
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.rd-legal .legal-tabla tr:last-child td {
+    border-bottom: none;
+}
+
+.rd-legal .legal-tabla code {
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+
+/* Formulario modelo de desistimiento: se distingue del texto para que se
+   pueda copiar tal cual. */
+.rd-legal .legal-formulario {
+    margin: 0.5rem 0 1.5rem;
+    padding: clamp(1.125rem, 3vw, 1.5rem);
+    border: 1px dashed var(--border);
+    border-radius: var(--rp-r-lg);
+    background: #ffffff;
+}
+
+.rd-legal .legal-formulario p {
+    margin: 0 0 0.75rem;
+}
+
+.rd-legal .legal-formulario p:last-child {
+    margin-bottom: 0;
+}
+
+@media (min-width: 1024px) {
+    /* El aviso ocupa el sitio del índice en la columna de texto: la primera
+       sección tampoco lleva filete. */
+    .rd-legal .prose > .legal-aviso {
+        margin-top: 0;
+        margin-bottom: 2rem;
+    }
+
+    .rd-legal .prose > .legal-aviso + h2 {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: none;
+    }
+}
+
 /* ---------- 404 ---------- */
 
 .rd-404 .services {
