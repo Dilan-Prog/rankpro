@@ -63,7 +63,7 @@
                     </p>
                     <div class="page-hero__actions">
                         <a href="{{ route('contacto') }}" class="btn btn-primary">Solicitar diagnóstico</a>
-                        <a href="https://wa.me/525562230266" class="btn btn-outline" rel="noopener nofollow">Escribir por WhatsApp</a>
+                        <a data-ubicacion="servicios-hero" href="https://wa.me/525562230266" class="btn btn-outline" rel="noopener nofollow">Escribir por WhatsApp</a>
                     </div>
                 </div>
                 @include('components.ilustracion-panel')
@@ -145,7 +145,7 @@
                     </p>
                     <div class="page-cta__actions">
                         <a href="{{ route('contacto') }}" class="btn btn-light">Ir a contacto</a>
-                        <a href="https://wa.me/525562230266" class="btn btn-ghost" rel="noopener nofollow">WhatsApp +52 55 6223 0266</a>
+                        <a data-ubicacion="servicios-cta" href="https://wa.me/525562230266" class="btn btn-ghost" rel="noopener nofollow">WhatsApp +52 55 6223 0266</a>
                     </div>
                 </div>
             </div>

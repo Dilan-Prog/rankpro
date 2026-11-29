@@ -40,7 +40,7 @@
 
                     <div class="page-hero__actions">
                         <a href="{{ route('contacto') }}" class="btn btn-primary">{{ $servicio['cta'] ?? 'Solicitar propuesta' }}</a>
-                        <a href="https://wa.me/525562230266" class="btn btn-outline" rel="noopener nofollow">WhatsApp directo</a>
+                        <a data-ubicacion="servicio-{{ $servicio['slug'] }}-hero" href="https://wa.me/525562230266" class="btn btn-outline" rel="noopener nofollow">WhatsApp directo</a>
                     </div>
                 </div>
                 @include('components.ilustracion-servicio', ['tipo' => match ($servicio['slug']) {
@@ -225,7 +225,7 @@
                     </p>
                     <div class="page-cta__actions">
                         <a href="{{ route('contacto') }}" class="btn btn-light">{{ $servicio['cta'] ?? 'Solicitar propuesta' }}</a>
-                        <a href="https://wa.me/525562230266" class="btn btn-ghost" rel="noopener nofollow">WhatsApp +52 55 6223 0266</a>
+                        <a data-ubicacion="servicio-{{ $servicio['slug'] }}-cta" href="https://wa.me/525562230266" class="btn btn-ghost" rel="noopener nofollow">WhatsApp +52 55 6223 0266</a>
                     </div>
                 </div>
             </div>

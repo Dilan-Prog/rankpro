@@ -155,6 +155,13 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // La politica de cookies promete que la decision se puede cambiar en cualquier
+    // momento: este boton (en /politica-de-cookies) vuelve a abrir el mismo banner.
+    // La decision nueva sobrescribe la anterior al pulsar una de sus dos opciones.
+    document.querySelectorAll('[data-cookie-reabrir]').forEach((boton) => {
+        boton.addEventListener('click', mostrar);
+    });
+
     if (!decisionVigente(dias)) {
         mostrar();
     }

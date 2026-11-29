@@ -128,7 +128,7 @@
             @endforeach
         </nav>
         <div class="site-footer__bottom-links">
-            <a href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp</a>
+            <a data-ubicacion="footer" href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp</a>
             <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
             @if ($footerConfigurarCookies)
                 <button type="button" class="site-footer__cookies" data-cookie-configurar aria-haspopup="dialog">Configurar cookies</button>

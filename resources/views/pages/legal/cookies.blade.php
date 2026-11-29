@@ -110,9 +110,68 @@
                         efectividad de nuestras campañas y, en su caso, mostrar anuncios relevantes a personas
                         que ya visitaron el sitio. Son las únicas que pueden implicar seguimiento entre sitios.
                     </p>
+                    {{-- Tabla verificada contra produccion el 2026-11-29: Set-Cookie del servidor
+                         (XSRF-TOKEN, laravel_session), consent.js (rankpro_consent) y el
+                         contenedor GTM publicado (solo GA4 G-30QMSCD8G5; sin Google Ads ni Meta).
+                         Si se anade una etiqueta en GTM, hay que anadir aqui sus cookies. --}}
+                    <p>Estas son las cookies y elementos de almacenamiento que instala hoy este sitio:</p>
+                    <div class="legal-tabla" role="region" aria-label="Cookies del sitio" tabindex="0">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Nombre</th>
+                                    <th scope="col">Proveedor</th>
+                                    <th scope="col">Tipo</th>
+                                    <th scope="col">Finalidad</th>
+                                    <th scope="col">Duración</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><code>laravel_session</code></td>
+                                    <td>RankPro (propia)</td>
+                                    <td>Necesaria</td>
+                                    <td>Mantiene tu sesión mientras navegas y envías formularios.</td>
+                                    <td>2 horas</td>
+                                </tr>
+                                <tr>
+                                    <td><code>XSRF-TOKEN</code></td>
+                                    <td>RankPro (propia)</td>
+                                    <td>Necesaria</td>
+                                    <td>Protege los formularios contra envíos falsificados desde otros sitios.</td>
+                                    <td>2 horas</td>
+                                </tr>
+                                <tr>
+                                    <td><code>rankpro_consent</code></td>
+                                    <td>RankPro (propia, almacenamiento local)</td>
+                                    <td>Preferencias</td>
+                                    <td>Recuerda si aceptaste o rechazaste las cookies de medición, para no volver a preguntarte.</td>
+                                    <td>{{ config('analytics.consent_dias') }} días</td>
+                                </tr>
+                                <tr>
+                                    <td><code>_ga</code></td>
+                                    <td>Google Analytics (tercero)</td>
+                                    <td>Analítica</td>
+                                    <td>Distingue visitantes de forma anónima para contar usuarios y visitas. Solo si la aceptas.</td>
+                                    <td>Hasta 2 años*</td>
+                                </tr>
+                                <tr>
+                                    <td><code>_ga_30QMSCD8G5</code></td>
+                                    <td>Google Analytics (tercero)</td>
+                                    <td>Analítica</td>
+                                    <td>Guarda el estado de la sesión (inicio, número de visita y origen). Solo si la aceptas.</td>
+                                    <td>Hasta 2 años*</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                     <p>
-                        <strong>[COMPLETAR: tabla con el nombre exacto de cada cookie instalada, su proveedor,
-                        finalidad y duración, verificada contra el sitio en producción.]</strong>
+                        * Algunos navegadores, como Chrome y Safari, limitan por su cuenta la duración máxima
+                        de las cookies, así que pueden borrarse antes.
+                    </p>
+                    <p>
+                        Hoy no usamos cookies de publicidad ni de remarketing. Si en el futuro activamos
+                        campañas que las requieran, las añadiremos a esta tabla antes de instalarlas.
                     </p>
 
                     <h2 id="terceros">3. Cookies de terceros</h2>
@@ -122,17 +181,18 @@
                     </p>
                     <ul>
                         <li><strong>Google Analytics</strong>, para medición y estadísticas de uso del sitio.</li>
-                        <li><strong>Google Tag Manager</strong>, para administrar las etiquetas de medición.</li>
-                        <li><strong>Google Ads</strong>, para medir conversiones de campañas publicitarias.</li>
-                        <li><strong>Google Fonts</strong>, para la carga de tipografías del sitio.</li>
-                        <li><strong>Meta Ads</strong>, cuando existan campañas activas en Facebook o Instagram.</li>
+                        <li><strong>Google Tag Manager</strong>, para administrar las etiquetas de medición. No instala cookies propias.</li>
                     </ul>
+                    <p>
+                        Las tipografías del sitio se sirven desde nuestro propio servidor, sin pasar por
+                        Google Fonts. Hoy no hay etiquetas de Google Ads ni de Meta (Facebook e Instagram)
+                        activas en el sitio.
+                    </p>
                     <p>
                         RankPro no controla las cookies instaladas por estos terceros ni el uso que hagan de la
                         información recabada. Te recomendamos consultar sus políticas de privacidad si deseas
                         conocer el detalle.
                     </p>
-                    <p><strong>[COMPLETAR: confirmar cuáles de estos servicios están efectivamente activos en producción y eliminar los que no.]</strong></p>
 
                     <h2 id="consentimiento">4. Consentimiento y base legal</h2>
                     <p>
@@ -148,7 +208,24 @@
                         cualquier momento cambiando la configuración de tu navegador o eliminando las cookies
                         almacenadas.
                     </p>
-                    <p><strong>[COMPLETAR: describir el mecanismo de consentimiento efectivamente implementado en el sitio, en su caso el banner de cookies y el modo de consentimiento de Google.]</strong></p>
+                    <p>
+                        En tu primera visita verás un aviso con dos opciones: <strong>“Aceptar todas”</strong>
+                        o <strong>“Solo lo necesario”</strong>. Hasta que eliges, las etiquetas de Google
+                        funcionan con el modo de consentimiento de Google en estado “denegado”: no instalan
+                        cookies ni guardan identificadores, y solo envían señales sin cookies que Google usa
+                        para estimar estadísticas agregadas. Si rechazas, el sitio funciona igual. Tu decisión
+                        se recuerda durante {{ config('analytics.consent_dias') }} días; después te
+                        volveremos a preguntar.
+                    </p>
+                    <p>
+                        Si aceptas, la etiqueta de Google también puede usar, cifrados, los datos que
+                        escribes en nuestros formularios para medir contactos, como se explica en el
+                        <a href="{{ route('legal.privacidad') }}#datos">aviso de privacidad</a>.
+                    </p>
+                    <p>Puedes cambiar tu decisión en cualquier momento:</p>
+                    <p>
+                        <button type="button" class="btn btn-outline" data-cookie-reabrir>Cambiar mis preferencias de cookies</button>
+                    </p>
 
                     <h2 id="gestionar">5. Cómo configurar o eliminar cookies</h2>
                     <p>

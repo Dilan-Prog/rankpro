@@ -103,8 +103,21 @@
                         <li><strong>Datos de identificación y contacto:</strong> nombre, correo electrónico, número telefónico, empresa y puesto.</li>
                         <li><strong>Datos del proyecto:</strong> información sobre tu negocio, sitio web, objetivos comerciales y presupuesto aproximado.</li>
                         <li><strong>Datos de facturación:</strong> razón social, RFC, domicilio fiscal y régimen fiscal, únicamente cuando exista una relación contractual.</li>
-                        <li><strong>Datos de navegación:</strong> dirección IP, tipo de dispositivo y navegador, páginas visitadas y origen del tráfico.</li>
+                        <li><strong>Datos de navegación:</strong> dirección IP, tipo de dispositivo y navegador, páginas visitadas, origen del tráfico y clics en botones de contacto (por ejemplo, WhatsApp).</li>
                     </ul>
+                    {{-- La etiqueta de Google en GTM tiene activada la "recogida automatica de
+                         datos proporcionados por los usuarios". Si se desactiva en GTM, este
+                         parrafo debe retirarse: el aviso documenta lo que el sitio hace. --}}
+                    <p>
+                        <strong>Datos proporcionados en formularios y medición publicitaria.</strong> Si
+                        aceptas las cookies de medición, la etiqueta de Google que usamos puede detectar el
+                        correo electrónico, el teléfono o la dirección que escribes en nuestros formularios.
+                        Antes de salir de tu navegador, esos datos se transforman en un código cifrado
+                        irreversible (hash) y se envían a Google únicamente para medir qué visitas terminan
+                        en un contacto y, en su caso, la efectividad de nuestras campañas. Google no recibe
+                        el dato en texto legible. Si eliges “Solo lo necesario” en el aviso de cookies, esta
+                        recogida no se realiza.
+                    </p>
                     <p>
                         <strong>No recabamos datos personales sensibles</strong> ni datos patrimoniales o
                         financieros distintos a los estrictamente necesarios para la facturación de nuestros
@@ -147,7 +160,12 @@
                         requerimientos de autoridad competente. Cualquier otra transferencia se te informará y
                         requerirá tu consentimiento expreso.
                     </p>
-                    <p><strong>[COMPLETAR: listado específico de proveedores y encargados utilizados, para mayor transparencia.]</strong></p>
+                    <p>En el sitio web utilizamos actualmente:</p>
+                    <ul>
+                        <li><strong>Google Analytics 4</strong> (Google LLC, Estados Unidos): estadísticas de uso del sitio y medición de contactos.</li>
+                        <li><strong>Google Tag Manager</strong> (Google LLC, Estados Unidos): administración de las etiquetas de medición.</li>
+                    </ul>
+                    <p><strong>[COMPLETAR: resto de proveedores y encargados (alojamiento, correo electrónico, gestión de proyectos).]</strong></p>
 
                     <h2 id="arco">5. Derechos ARCO y revocación del consentimiento</h2>
                     <p>
@@ -186,9 +204,14 @@
                     <h2 id="cookies-priv">6. Cookies y tecnologías de rastreo</h2>
                     <p>
                         Nuestro sitio utiliza cookies y tecnologías similares para recordar tus preferencias,
-                        medir el uso del sitio y, en su caso, mostrar publicidad relevante. Puedes consultar el
-                        detalle y las opciones de configuración en nuestra
-                        <a href="{{ route('legal.cookies') }}">política de cookies</a>.
+                        medir el uso del sitio y, en su caso, mostrar publicidad relevante. Las cookies de
+                        medición de Google Analytics (<code>_ga</code> y <code>_ga_*</code>) solo se instalan
+                        si las aceptas en el aviso de cookies que aparece en tu primera visita; si eliges
+                        “Solo lo necesario”, se usan únicamente las cookies técnicas de sesión y seguridad.
+                    </p>
+                    <p>
+                        La lista completa de cookies, su finalidad, su duración y cómo cambiar tu decisión
+                        está en nuestra <a href="{{ route('legal.cookies') }}">política de cookies</a>.
                     </p>
 
                     <h2 id="seguridad">7. Medidas de seguridad y conservación</h2>

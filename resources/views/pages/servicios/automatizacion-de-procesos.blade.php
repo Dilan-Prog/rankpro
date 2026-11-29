@@ -126,7 +126,7 @@
                         <p class="cv-auto-lead">Somos una agencia de automatización de procesos en México. Conectamos marketing, ventas y operaciones con n8n para que los leads lleguen solos al CRM, tu equipo se entere al instante y los reportes se armen sin nadie.</p>
 
                         <div class="cv-actions">
-                            <a href="{{ $waDiagnostico }}" class="cv-btn cv-btn--acento" target="_blank" rel="noopener nofollow">Agenda tu diagnóstico gratis {!! $ico($icoFlecha, 17) !!}</a>
+                            <a data-ubicacion="servicio-automatizacion-hero" href="{{ $waDiagnostico }}" class="cv-btn cv-btn--acento" target="_blank" rel="noopener nofollow">Agenda tu diagnóstico gratis {!! $ico($icoFlecha, 17) !!}</a>
                             <a href="#solucion" class="cv-btn cv-btn--linea">Ver qué automatizamos</a>
                         </div>
 
@@ -308,7 +308,7 @@
                         <h2>¿Listo para automatizar? Hablemos.</h2>
                         <p>En 45 minutos te decimos qué se puede automatizar hoy, qué ahorro representa y qué no vale la pena tocar todavía.</p>
                     </div>
-                    <a href="{{ $waDiagnostico }}" class="cv-btn cv-btn--oscuro" target="_blank" rel="noopener nofollow">Agendar diagnóstico {!! $ico($icoFlecha, 17) !!}</a>
+                    <a data-ubicacion="servicio-automatizacion-banda" href="{{ $waDiagnostico }}" class="cv-btn cv-btn--oscuro" target="_blank" rel="noopener nofollow">Agendar diagnóstico {!! $ico($icoFlecha, 17) !!}</a>
                 </div>
             </div>
         </section>
@@ -355,7 +355,7 @@
                     {{-- El prototipo tenia aqui un formulario que no enviaba nada.
                          Estos canales si funcionan hoy. --}}
                     <div class="cv-auto-canales">
-                        <a class="cv-auto-canal" href="{{ $waDiagnostico }}" target="_blank" rel="noopener nofollow">
+                        <a data-ubicacion="servicio-automatizacion-canales" class="cv-auto-canal" href="{{ $waDiagnostico }}" target="_blank" rel="noopener nofollow">
                             <span class="cv-auto-canal__icon cv-auto-canal__icon--wa">{!! $ico($icoWa, 20) !!}</span>
                             <span>
                                 <span class="cv-auto-canal__label">Escríbenos por WhatsApp</span>
@@ -450,8 +450,8 @@
 
     <div class="cv-bar">
         <a href="tel:+525562230266" class="cv-bar__icon" aria-label="Llamar a RankPro">{!! $ico($icoTel, 18) !!}</a>
-        <a href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
-        <a href="{{ $waDiagnostico }}" class="cv-btn cv-btn--acento cv-bar__cta" target="_blank" rel="noopener nofollow">Diagnóstico gratis {!! $ico($icoFlecha, 16) !!}</a>
+        <a data-ubicacion="servicio-automatizacion-barra-movil" href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
+        <a data-ubicacion="servicio-automatizacion-barra-cta" href="{{ $waDiagnostico }}" class="cv-btn cv-btn--acento cv-bar__cta" target="_blank" rel="noopener nofollow">Diagnóstico gratis {!! $ico($icoFlecha, 16) !!}</a>
     </div>
 
     @include('components.footer')

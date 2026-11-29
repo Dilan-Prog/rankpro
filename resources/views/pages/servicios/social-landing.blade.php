@@ -89,7 +89,7 @@
                     <h1 class="cv-title">{{ $landing['h1'] }}</h1>
                     <p class="cv-lead">{{ $landing['intro'] }}</p>
                     <div class="cv-actions">
-                        <a href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">Cotizar mi estrategia de redes {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="redes-ciudad-hero" href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">Cotizar mi estrategia de redes {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('agendar.mostrar') }}" class="cv-btn cv-btn--ghost">Prefiero agendar una llamada</a>
                     </div>
                 </div>
@@ -163,7 +163,7 @@
                     <h2>{{ $landing['cierre']['titulo'] }}</h2>
                     <p>{{ $landing['cierre']['texto'] }}</p>
                     <div class="cv-actions">
-                        <a href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">Cotizar mi estrategia de redes {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="redes-ciudad-cta-final" href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">Cotizar mi estrategia de redes {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('servicios.show', 'sem-google-ads') }}" class="cv-btn cv-btn--outline-light">Ver servicio de SEM</a>
                     </div>
                 </div>
