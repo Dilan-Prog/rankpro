@@ -11,6 +11,7 @@ use App\Support\LandingsApps;
 use App\Support\LandingsAutomatizacion;
 use App\Support\LandingsSocial;
 use App\Support\LandingsWeb;
+use App\Support\Paises;
 use App\Support\Servicios;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\View\View;
@@ -138,6 +139,20 @@ class PaginasController extends Controller
             'landing' => $landing,
             'servicio' => $servicio,
             'guias' => $this->guiasDelServicio($servicio),
+        ]);
+    }
+
+    /** Página de un país; sin slug es su inicio. */
+    public function pais(string $pais, string $slug = ''): View
+    {
+        $pagina = Paises::encontrar($pais, $slug);
+
+        abort_if($pagina === null, 404);
+
+        return view('pages.paises.show', [
+            'pais' => Paises::todos()[$pais],
+            'pagina' => $pagina,
+            'guias' => $this->guiasDelServicio($pagina),
         ]);
     }
 

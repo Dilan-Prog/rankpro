@@ -10,6 +10,7 @@ use App\Support\LandingsApps;
 use App\Support\LandingsAutomatizacion;
 use App\Support\LandingsSocial;
 use App\Support\LandingsWeb;
+use App\Support\Paises;
 use App\Support\Clusters;
 use App\Support\Servicios;
 use Illuminate\Http\Response;
@@ -72,6 +73,16 @@ class LlmsTxtController extends Controller
         }
         $l[] = sprintf('- [Todos los servicios](%s): indice de todas las areas de trabajo.', route('servicios.index'));
         $l[] = '';
+
+        // --- Otros paises ----------------------------------------------
+        foreach (Paises::todos() as $pais => $datos) {
+            $l[] = '## '.$datos['nombre'].' (atencion remota desde Mexico)';
+            $l[] = '';
+            foreach ($datos['paginas'] as $slug => $p) {
+                $l[] = sprintf('- [%s](%s): %s', $p['h1'], url(Paises::ruta($pais, $slug)), $p['meta_description']);
+            }
+            $l[] = '';
+        }
 
         // --- Casos de exito --------------------------------------------
         // Se listan uno a uno porque son pocos y cada uno lleva cifras con

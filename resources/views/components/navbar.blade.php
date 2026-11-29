@@ -51,15 +51,39 @@
         ],
         ['label' => 'Contacto', 'url' => route('contacto'), 'route' => 'contacto'],
     ];
+
+    // Versión de otro país: solo sus páginas. El resto del menú (agenda,
+    // contacto, servicios) está escrito para México.
+    $inicioUrl = route('home');
+    $ctaUrl = route('agendar.mostrar');
+    $ctaTexto = 'Agendar gratis';
+
+    if (isset($pais)) {
+        $inicioUrl = url(\App\Support\Paises::ruta($pais['slug']));
+        $ctaUrl = 'mailto:administracion@rankprosolutions.com.mx';
+        $ctaTexto = 'Escríbenos';
+        $navLinks = [];
+
+        foreach ($pais['paginas'] as $slugPagina => $p) {
+            $navLinks[] = [
+                'label' => $slugPagina === '' ? 'Inicio' : $p['nombre'],
+                'url' => url(\App\Support\Paises::ruta($pais['slug'], $slugPagina)),
+                'route' => '',
+                'activo' => ($pagina['slug'] ?? null) === $slugPagina,
+            ];
+        }
+
+        $navLinks[] = ['label' => 'Blog', 'url' => route('blog.index'), 'route' => 'blog.*'];
+    }
 @endphp
 
 <nav id="navbar" class="navbar" aria-label="Navegación principal">
     <div class="container navbar__inner">
-        <a href="{{ route('home') }}" class="navbar__brand">
+        <a href="{{ $inicioUrl }}" class="navbar__brand">
             <picture class="navbar__brand-picture">
                 <source srcset="{{ asset('images/rankpro-logo-black.webp') }}" type="image/webp">
                 <img src="{{ asset('images/rankpro-logo-black.png') }}"
-                     alt="RankPro · Agencia de Marketing Digital en México"
+                     alt="RankPro · Agencia de Marketing Digital{{ isset($pais) ? '' : ' en México' }}"
                      class="navbar__brand-logo"
                      width="493" height="160"
                      fetchpriority="high" decoding="async">
@@ -69,7 +93,7 @@
         <ul class="navbar__links">
             @foreach ($navLinks as $link)
                 @php
-                    $isActive = request()->routeIs($link['route']);
+                    $isActive = $link['activo'] ?? request()->routeIs($link['route']);
                     // Un id por menú: dos megamenús con el mismo id romperían
                     // aria-controls y getElementById (el segundo sería inalcanzable).
                     $menuId = 'megamenu-' . Str::slug($link['label']);
@@ -140,7 +164,7 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
                 Iniciar sesión
             </a>
-            <a href="{{ route('agendar.mostrar') }}" class="navbar__cta">Agendar gratis</a>
+            <a href="{{ $ctaUrl }}" class="navbar__cta">{{ $ctaTexto }}</a>
         </div>
 
         <button id="mobile-menu-toggle" class="navbar__toggle" type="button" aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false">
@@ -152,7 +176,7 @@
         @foreach ($navLinks as $link)
             @php $submenuId = 'mobile-submenu-' . Str::slug($link['label']); @endphp
             @if (empty($link['children']))
-                <a href="{{ $link['url'] }}" class="navbar__mobile-link" @if (request()->routeIs($link['route'])) aria-current="page" @endif>{{ $link['label'] }}</a>
+                <a href="{{ $link['url'] }}" class="navbar__mobile-link" @if ($link['activo'] ?? request()->routeIs($link['route'])) aria-current="page" @endif>{{ $link['label'] }}</a>
             @else
                 {{-- Antes los 6 servicios no existían en móvil: eran inalcanzables sin
                      escritorio. Ahora van en un acordeón, enlazados y rastreables.
@@ -181,7 +205,7 @@
         @endforeach
         <div class="navbar__mobile-actions">
             <a href="{{ route('login') }}" class="navbar__mobile-login" rel="nofollow">Iniciar sesión</a>
-            <a href="{{ route('agendar.mostrar') }}" class="navbar__mobile-cta">Agendar gratis</a>
+            <a href="{{ $ctaUrl }}" class="navbar__mobile-cta">{{ $ctaTexto }}</a>
         </div>
     </div>
 </nav>

@@ -1,0 +1,106 @@
+<?php
+
+namespace App\Support;
+
+/**
+ * Versiones del sitio para otros países: /{pais} y /{pais}/{slug} (p. ej. /es-es/agencia-seo).
+ *
+ * México NO está aquí: conserva sus URLs de siempre y es el x-default. Una
+ * página existe solo si está en todos(); de aquí salen las rutas, el sitemap,
+ * llms.txt, el hreflang y el enlace del pie. Para sumar un país se añade otra
+ * clase de textos como PaisEspana y su línea en todos().
+ */
+class Paises
+{
+    /** Idioma de las páginas de México. */
+    private const IDIOMA_BASE = 'es-MX';
+
+    /**
+     * `idioma` es el código de hreflang y del atributo lang. En cada página,
+     * `equivale` es la ruta de México con la que se enlaza por hreflang. La
+     * clave '' de `paginas` es el inicio del país.
+     *
+     * @return array<string, array<string, mixed>>
+     */
+    public static function todos(): array
+    {
+        return [
+            'es-es' => [
+                'slug' => 'es-es',
+                'nombre' => 'España',
+                'codigo' => 'ES',
+                'idioma' => 'es-ES',
+                'titulo_barra' => 'Agencia de marketing digital en remoto para España',
+                'descripcion_pie' => 'Agencia de marketing digital con equipo en México. Trabajamos en remoto con empresas de España.',
+                'paginas' => PaisEspana::paginas(),
+            ],
+        ];
+    }
+
+    /** Expresión para restringir la ruta: solo países dados de alta. */
+    public static function patron(): string
+    {
+        return implode('|', array_map('preg_quote', array_keys(self::todos())));
+    }
+
+    /** @return array<string, mixed>|null */
+    public static function encontrar(string $pais, string $slug = ''): ?array
+    {
+        return self::todos()[$pais]['paginas'][$slug] ?? null;
+    }
+
+    /** Ruta relativa al dominio, con barra inicial. */
+    public static function ruta(string $pais, string $slug = ''): string
+    {
+        return '/'.$pais.($slug === '' ? '' : '/'.$slug);
+    }
+
+    /**
+     * URLs alternativas (hreflang => URL) de una ruta, incluida ella misma.
+     * Vacío si la página no tiene equivalente en otro país. El conjunto es el
+     * mismo en todas las páginas del grupo: si no es recíproco, Google lo ignora.
+     *
+     * @return array<string, string>
+     */
+    public static function alternativas(string $ruta): array
+    {
+        $ruta = '/'.trim($ruta, '/');
+        $base = $ruta;
+
+        foreach (self::todos() as $pais => $datos) {
+            foreach ($datos['paginas'] as $slug => $pagina) {
+                if (self::ruta($pais, $slug) === $ruta) {
+                    $base = $pagina['equivale'];
+                }
+            }
+        }
+
+        $otras = [];
+
+        foreach (self::todos() as $pais => $datos) {
+            foreach ($datos['paginas'] as $slug => $pagina) {
+                if ($pagina['equivale'] === $base) {
+                    $otras[$datos['idioma']] = url(self::ruta($pais, $slug));
+                }
+            }
+        }
+
+        if ($otras === []) {
+            return [];
+        }
+
+        // Misma forma que la canónica: la portada lleva barra final.
+        $urlBase = $base === '/' ? rtrim(url('/'), '/').'/' : url($base);
+
+        return [self::IDIOMA_BASE => $urlBase] + $otras + ['x-default' => $urlBase];
+    }
+
+    /** @return list<array{label: string, url: string}> */
+    public static function enlaces(): array
+    {
+        return array_values(array_map(
+            static fn (array $p): array => ['label' => 'RankPro para '.$p['nombre'], 'url' => url(self::ruta($p['slug']))],
+            self::todos()
+        ));
+    }
+}

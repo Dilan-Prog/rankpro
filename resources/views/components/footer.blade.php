@@ -44,6 +44,20 @@
             ],
         ],
     ];
+
+    // En la versión de un país, la primera columna son sus propias páginas.
+    if (isset($pais)) {
+        $footerColumns[0]['links'] = [];
+        foreach ($pais['paginas'] as $slugPagina => $p) {
+            if ($slugPagina !== '') {
+                $footerColumns[0]['links'][] = ['label' => $p['nombre'], 'url' => url(\App\Support\Paises::ruta($pais['slug'], $slugPagina))];
+            }
+        }
+        $footerColumns[2]['links'] = [['label' => 'Nosotros', 'url' => route('nosotros')]];
+    }
+
+    // Selector de país: enlaces normales, sin redirigir por IP.
+    $footerPaises = [['label' => 'RankPro México', 'url' => route('home')], ...\App\Support\Paises::enlaces()];
 @endphp
 
 <footer class="site-footer">
@@ -59,7 +73,7 @@
                          loading="lazy" decoding="async">
                 </picture>
             </div>
-            <p class="site-footer__desc">Agencia de marketing digital y desarrollo de software. Atendemos a negocios en todo México.</p>
+            <p class="site-footer__desc">{{ $pais['descripcion_pie'] ?? 'Agencia de marketing digital y desarrollo de software. Atendemos a negocios en todo México.' }}</p>
             <p class="site-footer__desc"><a href="tel:+525562230266">+52 55 6223 0266</a></p>
             {{-- Se eligen en el panel: Configuración > Redes sociales. --}}
             @if ($redes = \App\Models\RedSocial::delPie())
@@ -96,6 +110,11 @@
 
     <div class="container site-footer__bottom">
         <p class="site-footer__copy">© {{ date('Y') }} RankPro. Todos los derechos reservados.</p>
+        <nav class="site-footer__bottom-links" aria-label="Versiones por país">
+            @foreach ($footerPaises as $enlacePais)
+                <a href="{{ $enlacePais['url'] }}">{{ $enlacePais['label'] }}</a>
+            @endforeach
+        </nav>
         <div class="site-footer__bottom-links">
             <a href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp</a>
             <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>

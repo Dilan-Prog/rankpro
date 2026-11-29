@@ -151,6 +151,11 @@ Route::get('/blog/{slug}', [BlogController::class, 'show'])
     ->where('slug', '[a-z0-9-]+')
     ->name('blog.show');
 
+// Versiones por país (App\Support\Paises): /es-es, /es-es/agencia-seo... México no lleva prefijo.
+Route::get('/{pais}/{slug?}', [PaginasController::class, 'pais'])
+    ->where(['pais' => \App\Support\Paises::patron(), 'slug' => '[a-z-]+'])
+    ->name('paises.show');
+
 Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
 
 // Mapa del sitio en markdown para asistentes de IA (convencion llmstxt.org).
