@@ -56,7 +56,8 @@
         ellos gratuitamente y presentar quejas ante la Superintendencia de Industria y Comercio
         después de consultarnos (art. 8 de la Ley 1581 de 2012). Para ejercerlos, escriba a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
-        con el asunto «Protección de datos». Atendemos las consultas en diez (10) días hábiles y los
+        con el asunto «Protección de datos»; sus solicitudes las atiende la Administración de
+        RankPro. Atendemos las consultas en diez (10) días hábiles y los
         reclamos en quince (15) días hábiles.
     </p>
 

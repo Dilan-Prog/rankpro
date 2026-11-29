@@ -76,17 +76,20 @@
     <p>
         Antes de empezar te enviamos por escrito un presupuesto con el servicio, el precio, la forma
         de pago, la duración y, si eres consumidor, la información sobre tu derecho de desistimiento.
-        El presupuesto es válido durante [COMPLETAR: días de validez del presupuesto].
+        El presupuesto es válido durante 30 días naturales desde que te lo enviamos.
     </p>
     <p>
         El contrato queda celebrado cuando aceptas el presupuesto por escrito (correo electrónico,
-        firma o mensaje que lo identifique claramente) y, si así se indica, abonas el anticipo. Te
+        firma o mensaje que lo identifique claramente) y abonas el anticipo del 50 %. Te
         confirmaremos la aceptación en un soporte duradero, como un correo electrónico, con estas
         condiciones adjuntas o enlazadas. El contrato se celebra en español.
     </p>
 
     <h2 id="precios">4. Precios, impuestos y pagos</h2>
-    <p>Los precios se expresan y se facturan en <strong>euros</strong>.</p>
+    <p>
+        Los precios se expresan y se facturan en <strong>euros, dólares estadounidenses o pesos
+        mexicanos</strong>, según se acuerde en el presupuesto.
+    </p>
     <ul>
         <li>
             <strong>Empresas y autónomos establecidos en España:</strong> la factura se emite sin IVA
@@ -106,11 +109,14 @@
         cosa por escrito.
     </p>
     <p>
-        <strong>Forma y plazos de pago:</strong> [COMPLETAR: medios de pago aceptados, anticipo, plazos
-        de pago e interés de demora para empresas]. Las comisiones de cambio de divisa o de
-        transferencia internacional que cobre tu banco corren de tu cuenta. [COMPLETAR: confirmar.]
+        <strong>Forma y plazos de pago:</strong> puedes pagar por transferencia bancaria, PayPal o
+        Stripe. En todos los servicios se abona un anticipo del 50 % al aceptar el presupuesto. Cada
+        factura se paga en un plazo de 15 días hábiles desde su emisión. No cobramos intereses por
+        pago tardío. Las comisiones bancarias y las de la pasarela de pago las asume RankPro.
+    </p>
+    <p>
         Si una factura queda impagada, podremos suspender el servicio tras avisarte por escrito con
-        [COMPLETAR: días de preaviso] días de antelación.
+        7 días naturales de antelación.
     </p>
 
     <h2 id="obligaciones">5. Obligaciones de las partes</h2>
@@ -156,7 +162,7 @@
         Ambas partes mantendremos en secreto la información comercial, técnica y estratégica de la
         otra a la que tengamos acceso por el contrato, y no la revelaremos a terceros sin permiso por
         escrito, salvo obligación legal o requerimiento de una autoridad. Este deber sigue vigente
-        [COMPLETAR: años] años después de terminar la relación.
+        3 años después de terminar la relación.
     </p>
 
     <h2 id="encargo">8. Encargo del tratamiento de datos</h2>
@@ -176,17 +182,23 @@
 
     <h2 id="duracion">9. Duración y terminación</h2>
     <p>
-        Cada encargo dura lo que indique su presupuesto: un proyecto cerrado termina con su entrega y
-        un servicio mensual se mantiene durante el periodo pactado. [COMPLETAR: permanencia mínima, si
-        la hay, renovación y preaviso para no renovar.]
+        Cada encargo dura lo que indique su presupuesto: un proyecto cerrado termina con su entrega.
+        Los servicios recurrentes, como un servicio mensual, <strong>no tienen permanencia</strong>:
+        se mantienen hasta que los cancelas avisándonos por escrito con 7 días naturales de
+        antelación. Puedes avisarnos por el mismo medio con el que contrataste, y la cancelación no
+        tiene penalización: solo pagas lo prestado hasta la fecha en que surte efecto.
     </p>
     <p>
         Cualquiera de las partes puede terminar el contrato si la otra incumple sus obligaciones y no
-        lo corrige en los [COMPLETAR: días] días siguientes a recibir un aviso por escrito. Al
-        terminar, entregamos el trabajo pagado y los accesos, y el cliente abona lo prestado hasta esa
-        fecha. Los consumidores pueden poner fin a un servicio de duración indefinida en cualquier
-        momento con el mismo procedimiento con que lo contrataron, sin penalización, salvo lo ya
-        prestado. [COMPLETAR: política de reembolsos.]
+        lo corrige en los [COMPLETAR: días para corregir un incumplimiento tras el aviso por escrito]
+        días siguientes a recibir un aviso por escrito. Al terminar, entregamos el trabajo pagado y
+        los accesos, y el cliente abona lo prestado hasta esa fecha.
+    </p>
+    <p>
+        <strong>Reembolsos:</strong> no devolvemos los importes ya pagados ni el anticipo. Esto se
+        entiende siempre sin perjuicio de los derechos irrenunciables que la ley te reconoce si eres
+        consumidor, en particular el <a href="#desistimiento">derecho de desistimiento de 14 días
+        naturales</a> del apartado 11, con las devoluciones que allí se describen.
     </p>
 
     <h2 id="responsabilidad">10. Limitación de responsabilidad</h2>
@@ -197,8 +209,9 @@
         nosotros.
     </p>
     <p>
-        Frente a empresas y autónomos, nuestra responsabilidad total por el contrato se limita a
-        [COMPLETAR: límite, por ejemplo, los honorarios cobrados en los últimos doce meses] y no
+        Frente a empresas y autónomos, nuestra responsabilidad total por el contrato se limita al
+        importe total que el cliente nos haya pagado en los 12 meses anteriores al hecho que origina
+        la reclamación, y no
         cubre el lucro cesante ni los daños indirectos. Esta limitación no se aplica en caso de dolo o
         culpa grave, y <strong>no se aplica a los consumidores</strong> más allá de lo que permita la
         ley: sus derechos irrenunciables quedan siempre a salvo.
@@ -260,7 +273,7 @@
         protección de las normas imperativas españolas (artículo 6 del Reglamento (CE) n.º 593/2008,
         Roma I), y puedes acudir a los tribunales de tu domicilio, que son también los únicos ante los
         que podemos demandarte nosotros (artículo 18 del Reglamento (UE) n.º 1215/2012). RankPro no
-        está adherida a ningún sistema de arbitraje de consumo. [COMPLETAR: confirmar.] Para
+        está adherida a ningún sistema de arbitraje de consumo. [COMPLETAR: confirmar que RankPro no está adherida a ningún sistema de arbitraje de consumo.] Para
         cualquier reclamación, escríbenos primero a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>;
         también puedes acudir a los servicios de consumo de tu comunidad autónoma o de tu ayuntamiento.

@@ -41,7 +41,7 @@
     <p>
         La actividad de RankPro (servicios de marketing digital) no es una profesión regulada ni
         requiere autorización administrativa previa, y RankPro no está adherida a ningún código de
-        conducta. [COMPLETAR: confirmar.]
+        conducta. [COMPLETAR: verificar con abogado que la actividad no requiere autorización y confirmar que RankPro no está adherida a ningún código de conducta.]
     </p>
 
     <h2 id="objeto">2. Objeto del sitio</h2>

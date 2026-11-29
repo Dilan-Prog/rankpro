@@ -8,7 +8,9 @@
 
     El inventario es el MISMO que el de la política de España (ver su docblock:
     lo que carga el código de verdad, components/analytics/* y
-    App\Support\Medicion). Si cambia una cookie, hay que cambiarla en las dos.
+    App\Support\Medicion), más el píxel de Meta, que aún no está instalado y se
+    lista como «se activará próximamente». Si cambia una cookie, hay que
+    cambiarla en las dos.
     Nombre y duración de la sesión y días del consentimiento salen de la
     configuración para que la tabla no se desfase.
 --}}
@@ -163,22 +165,35 @@
                     <td>13 meses (<code>IDE</code>) y 15 minutos (<code>test_cookie</code>)</td>
                     <td>De terceros, en dominio de Google</td>
                 </tr>
+                <tr>
+                    <td><code>_fbp</code></td>
+                    <td>Meta Platforms (píxel de Meta)</td>
+                    <td>Medir qué visitas de nuestros anuncios en Facebook e Instagram terminan en un contacto y mostrar anuncios a quien ya visitó el sitio. <strong>Se activará próximamente; solo se carga si usted la acepta.</strong></td>
+                    <td>90 días</td>
+                    <td>De terceros, en nuestro dominio</td>
+                </tr>
+                <tr>
+                    <td><code>fr</code></td>
+                    <td>Meta Platforms (píxel de Meta)</td>
+                    <td>Mostrar anuncios en Facebook e Instagram y medir su eficacia. <strong>Se activará próximamente; solo se carga si usted la acepta.</strong></td>
+                    <td>90 días</td>
+                    <td>De terceros, en dominio de Meta</td>
+                </tr>
             </tbody>
         </table>
     </div>
     <p>
         <strong>[COMPLETAR: revisar en producción las etiquetas publicadas en el contenedor de Google
-        Tag Manager y añadir aquí las cookies de cualquier otra herramienta que incluya, por ejemplo
-        el píxel de Meta (<code>_fbp</code>, 3 meses).]</strong>
+        Tag Manager y añadir aquí las cookies de cualquier otra herramienta que incluya.]</strong>
     </p>
     <p>
-        Las duraciones de Google son las que indica el propio proveedor y pueden cambiar. Puede
-        consultar cómo usa Google las cookies en su política de privacidad (policies.google.com) e
-        impedir la medición de Google Analytics en todos los sitios con su complemento de
-        inhabilitación para navegadores.
+        Las duraciones de Google y de Meta son las habituales que indican los propios proveedores y
+        pueden cambiar. Puede consultar cómo usa Google las cookies en su política de privacidad
+        (policies.google.com), y Meta en su política de cookies, e impedir la medición de Google
+        Analytics en todos los sitios con su complemento de inhabilitación para navegadores.
     </p>
     <p>
-        No usamos cookies de redes sociales ni videos incrustados, y las tipografías se sirven desde
+        Aparte del píxel de Meta, no usamos botones ni complementos de redes sociales ni videos incrustados, y las tipografías se sirven desde
         nuestro propio servidor, sin peticiones a Google Fonts. Los enlaces a WhatsApp solo abren la
         aplicación: no instalan cookies en este sitio.
     </p>
@@ -204,8 +219,9 @@
         que está al pie de todas las páginas: vuelve a abrir el banner y puede elegir de nuevo.
         Si antes aceptó y ahora rechaza, dejamos de usar las cookies analíticas y publicitarias y
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
-        <code>_ga_&lt;ID&gt;</code>, <code>_gcl_*</code>). Las que Google guarda en sus propios
-        dominios, como <code>IDE</code>, solo puede borrarlas desde su navegador.
+        <code>_ga_&lt;ID&gt;</code>, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
+        propios dominios, como <code>IDE</code> o <code>fr</code>, solo puede borrarlas desde su
+        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
     </p>
 
     <h2 id="navegador">6. Cómo borrar las cookies en su navegador</h2>

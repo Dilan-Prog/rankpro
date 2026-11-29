@@ -21,7 +21,9 @@
        (Decreto 090 de 2018) y es dudoso para un responsable extranjero.
 
     Se habla de «usted»: es el registro normal de un documento legal en Colombia.
-    Encargados: los mismos que en la política de España (los que se ven en el código).
+    Encargados: los mismos que en la política de España (los del código y los que
+    confirmó el dueño: Hostinger, n8n autoalojado, Meet/Teams/Zoom, panel propio
+    como CRM; Meta solo si se acepta su cookie).
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -156,13 +158,13 @@
         obliga a usarlos únicamente por cuenta nuestra y a protegerlos:
     </p>
     <ul>
-        <li><strong>Alojamiento web y servidor:</strong> [COMPLETAR: proveedor de hosting y país donde están sus servidores].</li>
-        <li><strong>Correo electrónico:</strong> [COMPLETAR: proveedor del correo de rankprosolutions.com.mx].</li>
+        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
+        <li><strong>Correo electrónico:</strong> Hostinger, que nos presta también el correo de rankprosolutions.com.mx.</li>
         <li><strong>Google</strong> (Google Tag Manager, Google Analytics 4 y Google Ads), solo si acepta las cookies. Google LLC tiene su sede en Estados Unidos.</li>
         <li><strong>WhatsApp</strong>, si elige escribirnos por ahí. El servicio lo presta una empresa del grupo Meta, que además trata sus datos como responsable según su propia política de privacidad.</li>
-        <li><strong>Meta</strong> (Facebook e Instagram), solo si nos contacta por esas redes. [COMPLETAR: confirmar si hay píxel de Meta en el contenedor de Tag Manager.]</li>
-        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. [COMPLETAR: indicar si n8n se aloja en un servidor propio (y dónde) o en n8n Cloud.]</li>
-        <li><strong>Videollamadas:</strong> [COMPLETAR: herramienta de reuniones que se usa (Google Meet, Zoom...)].</li>
+        <li><strong>Meta Platforms</strong> (píxel de Meta), solo si acepta su cookie en el banner. Todavía no está instalado: lo activaremos próximamente y, cuando lo hagamos, solo se cargará si usted lo acepta. El detalle está en la <a href="{{ $urlCookies }}">política de cookies</a>.</li>
+        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor (no usamos el servicio n8n Cloud). [COMPLETAR: confirmar si ese servidor es el de Hostinger o de otro proveedor, y en qué país está.]</li>
+        <li><strong>Videollamadas:</strong> Google Meet, Microsoft Teams o Zoom, según lo que prefiera el cliente.</li>
         <li><strong>Contabilidad y asesoría:</strong> [COMPLETAR: despacho contable o asesoría, si tiene acceso a datos de clientes].</li>
     </ul>
 
@@ -176,7 +178,8 @@
     </p>
     <ul>
         <li><strong>México</strong> figura en la lista de países con nivel adecuado de protección que publicó la SIC (Circular Externa 005 de 2017). [COMPLETAR: verificar con abogado que la lista sigue vigente y si el envío de datos que usted nos da directamente es una transferencia en el sentido de la ley.]</li>
-        <li><strong>Proveedores en otros países</strong>, como Google o Meta en Estados Unidos: el envío a nuestros encargados es una transmisión y se ampara en un contrato de transmisión de datos (arts. 24 y 25 del Decreto 1377 de 2013) o en las condiciones contractuales del proveedor. [COMPLETAR: verificar con abogado.]</li>
+        <li><strong>Alojamiento y correo (Hostinger):</strong> [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. Hostinger actúa como encargado, así que el envío es una transmisión con las garantías del punto siguiente.</li>
+        <li><strong>Proveedores en otros países</strong>, como Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si usted lo acepta) en Estados Unidos: el envío a nuestros encargados es una transmisión y se ampara en un contrato de transmisión de datos (arts. 24 y 25 del Decreto 1377 de 2013) o en las condiciones contractuales del proveedor. [COMPLETAR: verificar con abogado.]</li>
         <li><strong>Cuando una empresa colombiana nos encarga tratar datos</strong> de sus propios clientes, firmamos con ella un contrato de transmisión que fija nuestras obligaciones como encargados.</li>
     </ul>
     <p>
@@ -203,8 +206,8 @@
 
     <h2 id="area">10. Área responsable de atender peticiones</h2>
     <p>
-        Las consultas, reclamos y peticiones sobre sus datos las atiende
-        [COMPLETAR: persona o área responsable de atender peticiones, consultas y reclamos], en:
+        Las consultas, reclamos y peticiones sobre sus datos las atiende la Administración de
+        RankPro, en:
     </p>
     <ul>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>, con el asunto «Protección de datos».</li>
@@ -245,9 +248,9 @@
         encargados.
     </p>
     <ul>
-        <li><strong>Consultas que no terminan en contrato:</strong> hasta un año desde el último contacto, por si retoma la conversación. [COMPLETAR: confirmar el plazo.]</li>
-        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante el plazo en que puedan exigirse responsabilidades derivadas del contrato. [COMPLETAR: verificar con abogado.]</li>
-        <li><strong>Facturación y contabilidad:</strong> el plazo que exija la normativa tributaria aplicable. [COMPLETAR: plazo confirmado por el contador.]</li>
+        <li><strong>Consultas que no terminan en contrato:</strong> cinco (5) años desde el último contacto, por si retoma la conversación.</li>
+        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine. [COMPLETAR: verificar con abogado.]</li>
+        <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones tributarias y contables aplicables.</li>
         <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan [COMPLETAR: plazo de retención configurado en GA4, 2 o 14 meses].</li>
     </ul>
 
@@ -262,8 +265,7 @@
 
     <h2 id="vigencia">14. Vigencia y cambios</h2>
     <p>
-        Esta política rige desde el [COMPLETAR: fecha de entrada en vigencia, la de su publicación tras
-        la revisión legal]. Las bases de datos se mantendrán vigentes mientras RankPro desarrolle su
+        Esta política rige desde el [COMPLETAR: fecha de publicación]. Las bases de datos se mantendrán vigentes mientras RankPro desarrolle su
         actividad y durante los plazos de conservación del apartado 12.
     </p>
     <p>

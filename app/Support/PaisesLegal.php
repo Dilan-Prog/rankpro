@@ -39,7 +39,7 @@ class PaisesLegal
                     'meta_title' => 'Aviso legal para España | RankPro',
                     'meta_description' => 'Aviso legal del sitio de RankPro para España (LSSI): titular, datos de contacto, condiciones de uso, propiedad intelectual y ley aplicable.',
                     'lead' => 'Datos del titular de este sitio web y condiciones de uso, tal como exige la Ley 34/2002 de servicios de la sociedad de la información (LSSI).',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
                 'politica-de-privacidad' => [
                     'slug' => 'politica-de-privacidad',
@@ -48,7 +48,7 @@ class PaisesLegal
                     'meta_title' => 'Política de privacidad para España | RankPro',
                     'meta_description' => 'Cómo trata RankPro tus datos personales según el RGPD y la LOPDGDD: finalidades, base legal, plazos, transferencias y cómo ejercer tus derechos.',
                     'lead' => 'Qué datos personales tratamos, para qué, con qué base legal, durante cuánto tiempo y cómo puedes ejercer tus derechos conforme al RGPD y la LOPDGDD.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
                 'politica-de-cookies' => [
                     'slug' => 'politica-de-cookies',
@@ -57,7 +57,7 @@ class PaisesLegal
                     'meta_title' => 'Política de cookies para España | RankPro',
                     'meta_description' => 'Qué cookies usa el sitio de RankPro en España, para qué sirven, cuánto duran y cómo aceptarlas, rechazarlas o retirar tu consentimiento.',
                     'lead' => 'Qué cookies y tecnologías similares usa este sitio, quién las instala, cuánto duran y cómo puedes aceptarlas, rechazarlas o cambiar de opinión.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
                 'condiciones-de-contratacion' => [
                     'slug' => 'condiciones-de-contratacion',
@@ -66,7 +66,7 @@ class PaisesLegal
                     'meta_title' => 'Condiciones de contratación en España | RankPro',
                     'meta_description' => 'Condiciones de contratación de RankPro para empresas y consumidores de España: presupuesto, precios en euros, IVA, desistimiento y ley aplicable.',
                     'lead' => 'Reglas con las que prestamos nuestros servicios a empresas, autónomos y particulares de España, incluido el derecho de desistimiento de los consumidores.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
             ],
             // Colombia: Ley 1581 de 2012 y Decreto 1377 de 2013 (compilado en el
@@ -83,7 +83,7 @@ class PaisesLegal
                     'meta_title' => 'Política de tratamiento de datos en Colombia | RankPro',
                     'meta_description' => 'Cómo trata RankPro los datos personales en Colombia según la Ley 1581 de 2012: finalidades, derechos del titular, consultas, reclamos y transferencias.',
                     'lead' => 'Cómo recogemos, usamos y protegemos sus datos personales y cómo puede ejercer sus derechos conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
                 'aviso-de-privacidad' => [
                     'slug' => 'aviso-de-privacidad',
@@ -92,7 +92,7 @@ class PaisesLegal
                     'meta_title' => 'Aviso de privacidad para Colombia | RankPro',
                     'meta_description' => 'Aviso de privacidad de RankPro para Colombia: quién trata sus datos, para qué, qué derechos tiene y dónde consultar la política de tratamiento.',
                     'lead' => 'Resumen de quién trata sus datos personales, para qué y cómo ejercer sus derechos. El detalle completo está en la política de tratamiento de datos personales.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
                 'politica-de-cookies' => [
                     'slug' => 'politica-de-cookies',
@@ -101,7 +101,7 @@ class PaisesLegal
                     'meta_title' => 'Política de cookies para Colombia | RankPro',
                     'meta_description' => 'Qué cookies usa el sitio de RankPro en Colombia, para qué sirven, cuánto duran y cómo aceptarlas, rechazarlas o cambiar su decisión.',
                     'lead' => 'Qué cookies y tecnologías similares usa este sitio, quién las instala, cuánto duran y cómo puede aceptarlas, rechazarlas o cambiar de opinión.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
                 'terminos-y-condiciones' => [
                     'slug' => 'terminos-y-condiciones',
@@ -110,7 +110,7 @@ class PaisesLegal
                     'meta_title' => 'Términos y condiciones en Colombia | RankPro',
                     'meta_description' => 'Términos con los que RankPro presta servicios a empresas y consumidores de Colombia: propuesta, pagos, retracto, reversión del pago y ley aplicable.',
                     'lead' => 'Reglas con las que prestamos nuestros servicios a empresas y particulares de Colombia, incluidos el derecho de retracto y la reversión del pago de los consumidores.',
-                    'actualizado' => '2026-11-29',
+                    'actualizado' => '2026-11-30',
                 ],
             ],
         ];

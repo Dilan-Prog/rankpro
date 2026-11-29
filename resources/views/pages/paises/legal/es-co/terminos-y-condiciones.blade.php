@@ -93,20 +93,20 @@
     <p>
         Antes de empezar le enviamos por escrito una propuesta con el servicio, el precio total, la
         forma de pago, la duración y, si usted es consumidor, la información sobre su derecho de
-        retracto. La propuesta es válida durante [COMPLETAR: días de validez de la propuesta].
+        retracto. La propuesta es válida durante treinta (30) días calendario desde que se la
+        enviamos.
     </p>
     <p>
         El contrato se celebra cuando usted acepta la propuesta por escrito (correo electrónico,
-        firma o mensaje que la identifique claramente) y, si así se indica, paga el anticipo. Le
+        firma o mensaje que la identifique claramente) y paga el anticipo del 50 %. Le
         enviaremos una confirmación de la aceptación por correo electrónico, con estos términos
         adjuntos o enlazados, para que pueda conservarla. El contrato se celebra en español.
     </p>
 
     <h2 id="precios">5. Precios, impuestos y pagos</h2>
     <p>
-        <strong>Moneda:</strong> los precios se expresan y se facturan en
-        [COMPLETAR: moneda de facturación: pesos colombianos, dólares estadounidenses o pesos mexicanos].
-        La propuesta indicará el precio total que usted pagará, incluidos los impuestos que
+        <strong>Moneda:</strong> los precios se expresan y se facturan en dólares estadounidenses,
+        euros o pesos mexicanos, según se acuerde en la propuesta. La propuesta indicará el precio total que usted pagará, incluidos los impuestos que
         correspondan.
     </p>
     <p>
@@ -114,15 +114,16 @@
     </p>
     <p>
         <strong>Pagos internacionales:</strong> como facturamos desde México, el pago se hace por
-        transferencia internacional o por plataforma de pago. [COMPLETAR: medios de pago aceptados,
-        anticipo y plazos de pago.] Las comisiones de cambio de divisa o de transferencia
-        internacional que cobre su banco corren por su cuenta. [COMPLETAR: confirmar.]
+        transferencia bancaria, PayPal o Stripe. En todos los servicios se paga un anticipo del 50 %
+        al aceptar la propuesta. Cada factura se paga dentro de los quince (15) días hábiles
+        siguientes a su emisión. No cobramos intereses por pago tardío. Las comisiones bancarias y
+        las de la pasarela de pago las asume RankPro.
     </p>
     <p>
         La inversión publicitaria en plataformas como Google Ads o Meta es independiente de nuestros
         honorarios y usted la paga directamente a la plataforma desde su cuenta, salvo que se acuerde
         otra cosa por escrito. Si una factura queda sin pagar, podremos suspender el servicio después
-        de avisarle por escrito con [COMPLETAR: días de preaviso] días de anticipación.
+        de avisarle por escrito con siete (7) días calendario de anticipación.
     </p>
 
     <h2 id="obligaciones">6. Obligaciones de las partes</h2>
@@ -169,7 +170,7 @@
         Ambas partes mantendremos en reserva la información comercial, técnica y estratégica de la
         otra a la que tengamos acceso por el contrato, y no la revelaremos a terceros sin permiso por
         escrito, salvo obligación legal u orden de una autoridad. Este deber sigue vigente
-        [COMPLETAR: años] años después de terminar la relación.
+        tres (3) años después de terminar la relación.
     </p>
 
     <h2 id="encargo">9. Encargo del tratamiento de datos</h2>
@@ -190,17 +191,24 @@
 
     <h2 id="duracion">10. Duración y terminación</h2>
     <p>
-        Cada encargo dura lo que indique su propuesta: un proyecto cerrado termina con su entrega y un
-        servicio mensual se mantiene durante el periodo pactado. [COMPLETAR: permanencia mínima, si la
-        hay, renovación y preaviso para no renovar.]
+        Cada encargo dura lo que indique su propuesta: un proyecto cerrado termina con su entrega.
+        Los servicios recurrentes, como un servicio mensual, <strong>no tienen cláusula de
+        permanencia</strong>: se mantienen hasta que usted los cancele avisándonos por escrito con
+        siete (7) días calendario de anticipación. Puede avisarnos por el mismo medio con el que
+        contrató, y la cancelación no tiene penalización: solo paga lo prestado hasta la fecha en que
+        surte efecto.
     </p>
     <p>
         Cualquiera de las partes puede terminar el contrato si la otra incumple sus obligaciones y no
-        lo corrige en los [COMPLETAR: días] días siguientes a recibir un aviso por escrito. Al
-        terminar, entregamos el trabajo pagado y los accesos, y el cliente paga lo prestado hasta esa
-        fecha. Los consumidores pueden terminar un servicio de duración indefinida en cualquier
-        momento por el mismo medio con el que lo contrataron, sin penalización, pagando solo lo ya
-        prestado. [COMPLETAR: política de reembolsos.]
+        lo corrige en los [COMPLETAR: días para corregir un incumplimiento tras el aviso por escrito]
+        días siguientes a recibir un aviso por escrito. Al terminar, entregamos el trabajo pagado y
+        los accesos, y el cliente paga lo prestado hasta esa fecha.
+    </p>
+    <p>
+        <strong>Reembolsos:</strong> no devolvemos los valores ya pagados ni el anticipo. Esto se
+        entiende siempre sin perjuicio de los derechos irrenunciables que la ley le reconoce si usted
+        es consumidor, en particular el <a href="#retracto">derecho de retracto de cinco (5) días
+        hábiles</a> (apartado 12) y la <a href="#reversion">reversión del pago</a> (apartado 13).
     </p>
 
     <h2 id="responsabilidad">11. Responsabilidad</h2>
@@ -211,8 +219,9 @@
         elegido nosotros.
     </p>
     <p>
-        Frente a empresas, nuestra responsabilidad total por el contrato se limita a
-        [COMPLETAR: límite, por ejemplo, los honorarios cobrados en los últimos doce meses] y no cubre
+        Frente a empresas, nuestra responsabilidad total por el contrato se limita al valor total que
+        el cliente nos haya pagado en los doce (12) meses anteriores al hecho que origina la
+        reclamación, y no cubre
         el lucro cesante ni los daños indirectos. Esta limitación no se aplica en caso de dolo o culpa
         grave y <strong>no se aplica a los consumidores</strong>: las cláusulas que limiten la
         responsabilidad del proveedor frente a ellos no producen efecto (art. 43 de la Ley 1480 de
@@ -262,8 +271,8 @@
     <p>
         Puede enviarnos cualquier petición, queja o reclamo a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
-        o al <a href="tel:+525562230266">+52 55 6223 0266</a>. Le responderemos por escrito.
-        [COMPLETAR: plazo de respuesta de las PQR.] Si es consumidor, también puede acudir a la
+        o al <a href="tel:+525562230266">+52 55 6223 0266</a>. Las atiende la Administración de
+        RankPro y le responderemos por escrito. [COMPLETAR: plazo de respuesta de las PQR (verificar con abogado el que exige la Ley 1480 de 2011).] Si es consumidor, también puede acudir a la
         Superintendencia de Industria y Comercio (<a href="https://www.sic.gov.co" target="_blank" rel="noopener">www.sic.gov.co</a>).
     </p>
 

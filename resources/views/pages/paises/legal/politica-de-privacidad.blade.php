@@ -7,9 +7,13 @@
        que debe valorar un abogado: de momento, «designación pendiente».
      - México no tiene decisión de adecuación de la Comisión Europea.
 
-    Encargados: solo los que se ven en el código (Google por GTM/GA4/Ads, WhatsApp
-    por los enlaces wa.me, n8n en las automatizaciones). Hosting, correo y
-    videollamadas no constan en el repositorio y quedan en [COMPLETAR].
+    Encargados: los que se ven en el código (Google por GTM/GA4/Ads, WhatsApp por
+    los enlaces wa.me) y los que ha confirmado el dueño: Hostinger (hosting y
+    correo), n8n autoalojado, Google Meet/Teams/Zoom y el panel propio como CRM.
+    Meta solo entra como destinatario si se acepta su cookie: el píxel aún no
+    está instalado. El país de los servidores de Hostinger sigue sin confirmar
+    («en EU» puede ser Estados Unidos o la Unión Europea), y de eso depende la
+    garantía de la transferencia: por eso queda en [COMPLETAR].
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -40,7 +44,8 @@
         <li><strong>Domicilio:</strong> [COMPLETAR: domicilio completo en México].</li>
         <li><strong>Correo de contacto para privacidad:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
-        <li><strong>Delegado de protección de datos:</strong> no lo hemos designado porque nuestra actividad no está entre los supuestos en que es obligatorio (art. 37 del RGPD y art. 34 de la LOPDGDD). [COMPLETAR: confirmar con el asesor legal.]</li>
+        <li><strong>Quién atiende tus solicitudes:</strong> Administración de RankPro.</li>
+        <li><strong>Delegado de protección de datos:</strong> no lo hemos designado porque nuestra actividad no está entre los supuestos en que es obligatorio (art. 37 del RGPD y art. 34 de la LOPDGDD). [COMPLETAR: verificar con abogado que no es obligatorio designarlo.]</li>
     </ul>
     <p>
         RankPro está establecida en México. Como ofrecemos nuestros servicios a personas y empresas
@@ -55,7 +60,7 @@
         un representante en ella, al que también puedes dirigirte para cualquier cuestión sobre tus
         datos.
     </p>
-    <p><strong>[COMPLETAR: designación pendiente. Nombre, dirección postal en la UE y correo del representante.]</strong></p>
+    <p><strong>[COMPLETAR: representante en la UE (art. 27 del RGPD) pendiente de designar: nombre, dirección postal en la UE y correo del representante, o verificar con abogado si aplica la excepción del art. 27.2.]</strong></p>
     <p>
         Mientras tanto, puedes escribirnos directamente al correo indicado arriba.
     </p>
@@ -121,9 +126,9 @@
 
     <h2 id="plazos">5. Plazos de conservación</h2>
     <ul>
-        <li><strong>Consultas que no terminan en contrato:</strong> hasta un año desde el último contacto, por si retomas la conversación. [COMPLETAR: confirmar el plazo.]</li>
-        <li><strong>Clientes:</strong> mientras dure la relación y, después, bloqueados durante el plazo en que puedan exigirse responsabilidades derivadas del contrato. [COMPLETAR: plazo confirmado por el asesor legal.]</li>
-        <li><strong>Facturación y contabilidad:</strong> el plazo que exija la normativa fiscal y mercantil aplicable. [COMPLETAR: plazo confirmado por el contador; en México, por regla general, cinco años.]</li>
+        <li><strong>Consultas que no terminan en contrato:</strong> cinco años desde el último contacto, por si retomas la conversación.</li>
+        <li><strong>Clientes:</strong> mientras dure la relación y, después, bloqueados durante cinco años desde que termine.</li>
+        <li><strong>Facturación y contabilidad:</strong> los mismos cinco años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones fiscales y contables aplicables.</li>
         <li><strong>Comunicaciones comerciales:</strong> hasta que te opongas o retires el consentimiento.</li>
         <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan [COMPLETAR: plazo de retención configurado en GA4, 2 o 14 meses].</li>
     </ul>
@@ -141,13 +146,13 @@
         del RGPD:
     </p>
     <ul>
-        <li><strong>Alojamiento web y servidor:</strong> [COMPLETAR: proveedor de hosting y país donde están sus servidores].</li>
-        <li><strong>Correo electrónico:</strong> [COMPLETAR: proveedor del correo de rankprosolutions.com.mx].</li>
+        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
+        <li><strong>Correo electrónico:</strong> Hostinger, que nos presta también el correo de rankprosolutions.com.mx.</li>
         <li><strong>Google</strong> (Google Tag Manager, Google Analytics 4 y Google Ads), solo con tu consentimiento para las cookies. Para usuarios del Espacio Económico Europeo el proveedor es Google Ireland Limited, que puede transferir datos a Google LLC (EE. UU.).</li>
         <li><strong>WhatsApp</strong>, si eliges escribirnos por ahí. Para usuarios europeos el servicio lo presta WhatsApp Ireland Limited, del grupo Meta, que trata además tus datos como responsable según su propia política de privacidad.</li>
-        <li><strong>Meta</strong> (Facebook e Instagram), solo si nos contactas por esas redes. [COMPLETAR: confirmar si hay píxel de Meta en el contenedor de Tag Manager.]</li>
-        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. [COMPLETAR: indicar si n8n se aloja en un servidor propio (y dónde) o en n8n Cloud.]</li>
-        <li><strong>Videollamadas:</strong> [COMPLETAR: herramienta de reuniones que se usa (Google Meet, Zoom...)].</li>
+        <li><strong>Meta Platforms</strong> (píxel de Meta), solo si aceptas su cookie en el banner. Todavía no está instalado: lo activaremos próximamente y, cuando lo hagamos, solo se cargará si lo aceptas. El detalle está en la <a href="{{ $urlCookies }}">política de cookies</a>.</li>
+        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor (no usamos el servicio n8n Cloud). [COMPLETAR: confirmar si ese servidor es el de Hostinger o de otro proveedor, y en qué país está.]</li>
+        <li><strong>Videollamadas:</strong> Google Meet, Microsoft Teams o Zoom, según lo que prefiera el cliente.</li>
         <li><strong>Contabilidad y asesoría:</strong> [COMPLETAR: despacho contable o asesoría, si tiene acceso a datos de clientes].</li>
     </ul>
 
@@ -160,7 +165,8 @@
         <li><strong>Cuando nos los das tú directamente</strong> (por correo, WhatsApp o el formulario), los recibimos y tratamos en México, con las mismas garantías del RGPD que describe esta política.</li>
         <li><strong>Cuando un exportador establecido en la Unión nos envía datos</strong>, por ejemplo tu empresa cuando nos encarga tratar datos de sus clientes, la transferencia se ampara en las cláusulas contractuales tipo aprobadas por la Comisión Europea (Decisión de Ejecución (UE) 2021/914), que firmamos con el exportador.</li>
         <li><strong>De forma excepcional</strong>, y solo cuando no sea posible lo anterior, nos apoyamos en el artículo 49 del RGPD, por ejemplo cuando la transferencia sea necesaria para ejecutar el contrato que has celebrado con nosotros o las medidas precontractuales que nos has pedido (art. 49.1.b).</li>
-        <li><strong>Proveedores de Estados Unidos</strong>, como Google LLC o Meta Platforms, Inc.: están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-US Data Privacy Framework), que cuenta con decisión de adecuación de la Comisión desde el 10 de julio de 2023. [COMPLETAR: comprobar la adhesión vigente de cada proveedor en dataprivacyframework.gov.]</li>
+        <li><strong>Alojamiento y correo (Hostinger):</strong> [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. [COMPLETAR: si están en Estados Unidos, verificar con abogado la garantía de la transferencia (Marco de Privacidad de Datos o cláusulas contractuales tipo).]</li>
+        <li><strong>Proveedores de Estados Unidos</strong>, como Google LLC, Microsoft y Zoom (videollamadas) o Meta Platforms, Inc. (cuando activemos su píxel y solo si lo aceptas): están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-US Data Privacy Framework), que cuenta con decisión de adecuación de la Comisión desde el 10 de julio de 2023. [COMPLETAR: comprobar la adhesión vigente de cada proveedor en dataprivacyframework.gov.]</li>
     </ul>
     <p>
         Puedes pedirnos una copia de las garantías aplicadas escribiendo al correo de contacto.
@@ -180,7 +186,9 @@
     <p>
         <strong>Cómo ejercerlos:</strong> escribe a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
-        con el asunto «Protección de datos», indicando qué derecho ejerces. Solo te pediremos que
+        con el asunto «Protección de datos», indicando qué derecho ejerces, o llama al
+        <a href="tel:+525562230266">+52 55 6223 0266</a>. Tu solicitud la atiende la Administración
+        de RankPro. Solo te pediremos que
         acredites tu identidad si tenemos dudas razonables sobre ella. Te responderemos en el plazo
         de un mes, prorrogable dos meses más en casos complejos, y te avisaremos si lo necesitamos
         (art. 12 del RGPD).

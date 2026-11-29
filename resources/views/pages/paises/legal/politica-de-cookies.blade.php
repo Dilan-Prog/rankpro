@@ -10,6 +10,9 @@
      - Google: gtag.js (GA4 y/o Google Ads) o un contenedor de GTM, nunca los dos.
        Con Consent Mode v2 en «denied» por defecto no escriben cookies hasta que
        la persona acepta.
+     - Meta: el píxel aún NO está instalado, pero el dueño lo va a añadir. Se
+       lista ya (_fbp y fr, «se activará próximamente») para que la política no
+       se quede atrás el día que se publique; solo se cargará con consentimiento.
     Lo que se publique dentro del contenedor de GTM no se ve en el repositorio:
     por eso queda un [COMPLETAR] para revisarlo en producción.
 
@@ -155,22 +158,36 @@
                     <td>13 meses (<code>IDE</code>) y 15 minutos (<code>test_cookie</code>)</td>
                     <td>De terceros, en dominio de Google</td>
                 </tr>
+                <tr>
+                    <td><code>_fbp</code></td>
+                    <td>Meta Platforms (píxel de Meta)</td>
+                    <td>Medir qué visitas de nuestros anuncios en Facebook e Instagram terminan en un contacto y mostrar anuncios a quien ya visitó el sitio. <strong>Se activará próximamente; solo se carga si aceptas.</strong></td>
+                    <td>90 días</td>
+                    <td>De terceros, en nuestro dominio</td>
+                </tr>
+                <tr>
+                    <td><code>fr</code></td>
+                    <td>Meta Platforms (píxel de Meta)</td>
+                    <td>Mostrar anuncios en Facebook e Instagram y medir su eficacia. <strong>Se activará próximamente; solo se carga si aceptas.</strong></td>
+                    <td>90 días</td>
+                    <td>De terceros, en dominio de Meta</td>
+                </tr>
             </tbody>
         </table>
     </div>
     <p>
         <strong>[COMPLETAR: revisar en producción las etiquetas publicadas en el contenedor de Google
-        Tag Manager y añadir aquí las cookies de cualquier otra herramienta que incluya, por ejemplo
-        el píxel de Meta (<code>_fbp</code>, 3 meses).]</strong>
+        Tag Manager y añadir aquí las cookies de cualquier otra herramienta que incluya.]</strong>
     </p>
     <p>
-        Las duraciones de Google son las que indica el propio proveedor y pueden cambiar. Más
-        información en la política de privacidad de Google y en su página sobre cómo usa las cookies
-        (policies.google.com). Puedes impedir la medición de Google Analytics en todos los sitios con
-        su complemento de inhabilitación para navegadores.
+        Las duraciones de Google y de Meta son las habituales que indican los propios proveedores y
+        pueden cambiar. Más información en la política de privacidad de Google y en su página sobre
+        cómo usa las cookies (policies.google.com), y en la política de cookies de Meta. Puedes
+        impedir la medición de Google Analytics en todos los sitios con su complemento de
+        inhabilitación para navegadores.
     </p>
     <p>
-        No usamos cookies de redes sociales ni vídeos incrustados, y las tipografías se sirven desde
+        Aparte del píxel de Meta, no usamos botones ni complementos de redes sociales ni vídeos incrustados, y las tipografías se sirven desde
         nuestro propio servidor, sin peticiones a Google Fonts. Los enlaces a WhatsApp solo abren la
         aplicación: no instalan cookies en este sitio.
     </p>
@@ -192,7 +209,7 @@
     <p>
         Los datos personales que se obtienen con estas cookies se tratan según nuestra
         <a href="{{ $urlPrivacidad }}">política de privacidad</a>, que explica también las
-        transferencias internacionales a Google.
+        transferencias internacionales a Google y, cuando activemos su píxel, a Meta.
     </p>
 
     <h2 id="cambiar">4. Cómo cambiar o retirar tu consentimiento</h2>
@@ -201,8 +218,9 @@
         que está al pie de todas las páginas: vuelve a abrir el banner y puedes elegir de nuevo.
         Si antes aceptaste y ahora rechazas, dejamos de usar las cookies analíticas y publicitarias y
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
-        <code>_ga_&lt;ID&gt;</code>, <code>_gcl_*</code>). Las que Google guarda en sus propios
-        dominios, como <code>IDE</code>, solo puedes borrarlas desde tu navegador.
+        <code>_ga_&lt;ID&gt;</code>, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
+        propios dominios, como <code>IDE</code> o <code>fr</code>, solo puedes borrarlas desde tu
+        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
     </p>
 
     <h2 id="navegador">5. Cómo borrar las cookies en tu navegador</h2>
