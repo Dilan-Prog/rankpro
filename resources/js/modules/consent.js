@@ -91,14 +91,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const dias = Number(banner.dataset.dias || 180);
 
-    if (decisionVigente(dias)) {
-        return; // Ya decidio y sigue vigente: no molestar.
-    }
-
     // Se muestra con clase, no con display inline, para que el CSS controle la
     // animacion y para que el banner no ocupe espacio en el HTML inicial.
-    banner.classList.add('is-visible');
-    banner.removeAttribute('hidden');
+    const mostrar = () => {
+        banner.classList.add('is-visible');
+        banner.removeAttribute('hidden');
+    };
 
     const cerrar = (estado) => {
         guardarDecision(estado);
@@ -109,4 +107,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     banner.querySelector('[data-cookie-aceptar]')?.addEventListener('click', () => cerrar(TODO_CONCEDIDO));
     banner.querySelector('[data-cookie-rechazar]')?.addEventListener('click', () => cerrar(SOLO_NECESARIO));
+
+    // La politica de cookies promete que la decision se puede cambiar en cualquier
+    // momento: este boton (en /politica-de-cookies) vuelve a abrir el mismo banner.
+    // La decision nueva sobrescribe la anterior al pulsar una de sus dos opciones.
+    document.querySelectorAll('[data-cookie-reabrir]').forEach((boton) => {
+        boton.addEventListener('click', mostrar);
+    });
+
+    if (!decisionVigente(dias)) {
+        mostrar();
+    }
 });

@@ -78,6 +78,50 @@
     padding-left: 1.5rem;
 }
 
+/* ---------- Legales: tabla de cookies ---------- */
+
+/* Contenedor con scroll horizontal: en movil la tabla de 5 columnas no cabe y
+   preferimos desplazarla a apretar el texto hasta hacerlo ilegible. */
+.rd-legal .legal-tabla {
+    margin: 0.25rem 0 1.5rem;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--rp-r-lg);
+    background: #ffffff;
+}
+
+.rd-legal .legal-tabla table {
+    width: 100%;
+    min-width: 40rem;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--rp-gray-700);
+}
+
+.rd-legal .legal-tabla th,
+.rd-legal .legal-tabla td {
+    padding: 0.75rem 0.875rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.rd-legal .legal-tabla th {
+    background: var(--surface);
+    font-size: 0.8125rem;
+    font-weight: 800;
+    color: var(--ink);
+}
+
+.rd-legal .legal-tabla tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.rd-legal .legal-tabla code {
+    white-space: nowrap;
+}
+
 /* ---------- Legales: índice ---------- */
 
 .rd-legal .legal-toc {
