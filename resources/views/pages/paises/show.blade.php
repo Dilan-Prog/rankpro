@@ -19,6 +19,8 @@
     $urlPagina = url(\App\Support\Paises::ruta($pais['slug'], $pagina['slug']));
     $esInicio = $pagina['slug'] === '';
     $wa = 'https://wa.me/525562230266?text='.rawurlencode($pagina['mensaje']);
+    // Para la medición de clics en WhatsApp (data-ubicacion, ver analytics.js).
+    $ubicacion = 'pais-'.$pais['slug'].'-'.($esInicio ? 'inicio' : $pagina['slug']);
     $otras = array_filter($pais['paginas'], fn ($p) => $p['slug'] !== '' && $p['slug'] !== $pagina['slug']);
 
     $ico = fn ($p, $s = 16) => '<svg xmlns="http://www.w3.org/2000/svg" width="'.$s.'" height="'.$s.'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'.$p.'</svg>';
@@ -115,7 +117,7 @@
                         <h1 class="cv-title">{{ \App\Support\Paises::conMarca($pagina['h1']) }}</h1>
                         <p class="cv-lead">{{ $pagina['intro'] }}</p>
                         <div class="cv-actions">
-                            <a href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
+                            <a data-ubicacion="{{ $ubicacion }}-hero" href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
                             <a href="{{ route('contacto') }}" class="cv-btn cv-btn--ghost">Ir a contacto</a>
                         </div>
                     </div>
@@ -249,7 +251,7 @@
                     <h2>{{ $pagina['cierre']['titulo'] }}</h2>
                     <p>{{ $pagina['cierre']['texto'] }}</p>
                     <div class="cv-actions">
-                        <a href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
+                        <a data-ubicacion="{{ $ubicacion }}-cierre" href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
                         <a href="{{ route('agendar.mostrar') }}" class="cv-btn cv-btn--outline-light">Prefiero agendar una llamada</a>
                     </div>
                 </div>
@@ -280,8 +282,8 @@
 
     <div class="cv-bar">
         <a href="tel:+525562230266" class="cv-bar__icon" aria-label="Llamar a RankPro">{!! $ico($icoTel, 18) !!}</a>
-        <a href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
-        <a href="{{ $wa }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 16) !!}</a>
+        <a data-ubicacion="{{ $ubicacion }}-barra" href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
+        <a data-ubicacion="{{ $ubicacion }}-barra" href="{{ $wa }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 16) !!}</a>
     </div>
 
     @include('components.footer')

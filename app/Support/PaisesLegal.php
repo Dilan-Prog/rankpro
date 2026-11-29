@@ -13,7 +13,12 @@ namespace App\Support;
  *
  * De aquí salen la ruta (restringida a estos slugs para no chocar con el
  * comodín /{pais}/{slug}), el sitemap, la columna «Legal» del pie y los enlaces
- * del banner de cookies del país.
+ * del banner de cookies del país (con sus textos: ver banner()).
+ *
+ * Cada país tiene sus propios slugs (España no tiene «aviso de privacidad» ni
+ * Colombia «aviso legal»). La ruta acepta la unión de todos, así que un slug de
+ * otro país (/es-es/aviso-de-privacidad) llega a paisLegal() y da 404 en
+ * encontrar(), en vez de caer en el comodín de páginas comerciales.
  */
 class PaisesLegal
 {
@@ -64,7 +69,92 @@ class PaisesLegal
                     'actualizado' => '2026-11-29',
                 ],
             ],
+            // Colombia: Ley 1581 de 2012 y Decreto 1377 de 2013 (compilado en el
+            // Decreto 1074 de 2015). Allí la «política de tratamiento» y el
+            // «aviso de privacidad» son dos documentos distintos que pide el
+            // decreto (arts. 13 a 15); por eso hay cuatro y no un aviso legal a la
+            // española. La política conserva el slug politica-de-privacidad para
+            // que el banner use el mismo slug en todos los países.
+            'es-co' => [
+                'politica-de-privacidad' => [
+                    'slug' => 'politica-de-privacidad',
+                    'vista' => 'pages.paises.legal.es-co.politica-de-privacidad',
+                    'nombre' => 'Política de tratamiento de datos personales',
+                    'meta_title' => 'Política de tratamiento de datos en Colombia | RankPro',
+                    'meta_description' => 'Cómo trata RankPro los datos personales en Colombia según la Ley 1581 de 2012: finalidades, derechos del titular, consultas, reclamos y transferencias.',
+                    'lead' => 'Cómo recogemos, usamos y protegemos sus datos personales y cómo puede ejercer sus derechos conforme a la Ley 1581 de 2012 y el Decreto 1377 de 2013.',
+                    'actualizado' => '2026-11-29',
+                ],
+                'aviso-de-privacidad' => [
+                    'slug' => 'aviso-de-privacidad',
+                    'vista' => 'pages.paises.legal.es-co.aviso-de-privacidad',
+                    'nombre' => 'Aviso de privacidad',
+                    'meta_title' => 'Aviso de privacidad para Colombia | RankPro',
+                    'meta_description' => 'Aviso de privacidad de RankPro para Colombia: quién trata sus datos, para qué, qué derechos tiene y dónde consultar la política de tratamiento.',
+                    'lead' => 'Resumen de quién trata sus datos personales, para qué y cómo ejercer sus derechos. El detalle completo está en la política de tratamiento de datos personales.',
+                    'actualizado' => '2026-11-29',
+                ],
+                'politica-de-cookies' => [
+                    'slug' => 'politica-de-cookies',
+                    'vista' => 'pages.paises.legal.es-co.politica-de-cookies',
+                    'nombre' => 'Política de cookies',
+                    'meta_title' => 'Política de cookies para Colombia | RankPro',
+                    'meta_description' => 'Qué cookies usa el sitio de RankPro en Colombia, para qué sirven, cuánto duran y cómo aceptarlas, rechazarlas o cambiar su decisión.',
+                    'lead' => 'Qué cookies y tecnologías similares usa este sitio, quién las instala, cuánto duran y cómo puede aceptarlas, rechazarlas o cambiar de opinión.',
+                    'actualizado' => '2026-11-29',
+                ],
+                'terminos-y-condiciones' => [
+                    'slug' => 'terminos-y-condiciones',
+                    'vista' => 'pages.paises.legal.es-co.terminos-y-condiciones',
+                    'nombre' => 'Términos y condiciones',
+                    'meta_title' => 'Términos y condiciones en Colombia | RankPro',
+                    'meta_description' => 'Términos con los que RankPro presta servicios a empresas y consumidores de Colombia: propuesta, pagos, retracto, reversión del pago y ley aplicable.',
+                    'lead' => 'Reglas con las que prestamos nuestros servicios a empresas y particulares de Colombia, incluidos el derecho de retracto y la reversión del pago de los consumidores.',
+                    'actualizado' => '2026-11-29',
+                ],
+            ],
         ];
+    }
+
+    /**
+     * Textos del banner de cookies de cada país con legales propias.
+     *
+     * Viven aquí y no en la vista porque cambian con el país: en España el
+     * banner tutea y enlaza la «política de privacidad» (RGPD); en Colombia
+     * habla de usted, como sus legales, y enlaza la política de tratamiento y
+     * el aviso de privacidad, los dos documentos del Decreto 1377. Los botones
+     * son siempre «Rechazar» y «Aceptar» con el mismo peso: en España lo exige
+     * la AEPD y en Colombia la autorización debe ser libre e informada (Ley 1581,
+     * arts. 4 y 9), así que tampoco conviene empujar hacia «Aceptar».
+     *
+     * `enlaces`: slug de la legal => [artículo, texto del enlace], para poder
+     * unirlos en una frase («en la política de cookies, la... y el...»).
+     *
+     * @return array{titulo: string, texto: string, enlaces: array<string, array{0: string, 1: string}>}
+     */
+    public static function banner(string $pais): array
+    {
+        $textos = [
+            'es-es' => [
+                'titulo' => 'Tu privacidad: cookies',
+                'texto' => 'En RankPro usamos cookies propias técnicas y, solo si las aceptas, cookies de Google para analizar el uso del sitio y medir nuestros anuncios. Puedes rechazarlas sin perder ninguna función y cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',
+                'enlaces' => [
+                    'politica-de-cookies' => ['la', 'política de cookies'],
+                    'politica-de-privacidad' => ['la', 'política de privacidad'],
+                ],
+            ],
+            'es-co' => [
+                'titulo' => 'Su privacidad: cookies',
+                'texto' => 'En RankPro usamos cookies técnicas propias y, solo si usted las acepta, cookies de Google para analizar el uso del sitio y medir nuestros anuncios. Puede rechazarlas sin perder ninguna función y cambiar su decisión cuando quiera en «Configurar cookies», al pie de la página.',
+                'enlaces' => [
+                    'politica-de-cookies' => ['la', 'política de cookies'],
+                    'politica-de-privacidad' => ['la', 'política de tratamiento de datos personales'],
+                    'aviso-de-privacidad' => ['el', 'aviso de privacidad'],
+                ],
+            ],
+        ];
+
+        return $textos[$pais];
     }
 
     /** @return array<string, string>|null */

@@ -11,9 +11,11 @@
     y pedir permiso para nada seria ruido.
 
     En la version de un pais con legales propias (App\Support\PaisesLegal, hoy
-    /es-es) cambian los textos y los enlaces, y los dos botones llevan la MISMA
-    clase: la Guia de cookies de la AEPD no admite destacar «Aceptar» sobre
-    «Rechazar» (color, tamano o nivel). En Mexico se conserva el diseno de siempre.
+    /es-es y /es-co) los textos y los enlaces salen de PaisesLegal::banner(), y
+    los dos botones llevan la MISMA clase: la Guia de cookies de la AEPD no
+    admite destacar «Aceptar» sobre «Rechazar» (color, tamano o nivel), y en
+    Colombia la autorizacion debe ser libre. En Mexico se conserva el diseno de
+    siempre.
 --}}
 @php
     // GTM o gtag directo (GA4 / Google Ads): cualquiera de los dos necesita consentimiento.
@@ -33,15 +35,20 @@
          hidden>
         <div class="cookie-banner__contenido">
             @if ($bannerPais)
+                @php
+                    // Textos por país (PaisesLegal::banner): tuteo en España, «usted» en Colombia.
+                    $textoBanner = \App\Support\PaisesLegal::banner($bannerPais);
+                    $enlacesBanner = [];
+                    foreach ($textoBanner['enlaces'] as $slugLegal => [$articulo, $etiqueta]) {
+                        $enlacesBanner[] = e($articulo).' <a href="'.e(\App\Support\PaisesLegal::url($bannerPais, $slugLegal)).'">'.e($etiqueta).'</a>';
+                    }
+                    $ultimoEnlace = array_pop($enlacesBanner);
+                    $fraseEnlaces = $enlacesBanner === [] ? $ultimoEnlace : implode(', ', $enlacesBanner).' y '.$ultimoEnlace;
+                @endphp
                 <div class="cookie-banner__texto">
-                    <p class="cookie-banner__titulo" id="cookie-banner-titulo">Tu privacidad: cookies</p>
+                    <p class="cookie-banner__titulo" id="cookie-banner-titulo">{{ $textoBanner['titulo'] }}</p>
                     <p id="cookie-banner-texto">
-                        En RankPro usamos cookies propias técnicas y, solo si las aceptas, cookies de
-                        Google para analizar el uso del sitio y medir nuestros anuncios. Puedes
-                        rechazarlas sin perder ninguna función y cambiar de opinión cuando quieras en
-                        «Configurar cookies», al pie de la página. Más información en la
-                        <a href="{{ \App\Support\PaisesLegal::url($bannerPais, 'politica-de-cookies') }}">política de cookies</a>
-                        y en la <a href="{{ \App\Support\PaisesLegal::url($bannerPais, 'politica-de-privacidad') }}">política de privacidad</a>.
+                        {{ $textoBanner['texto'] }} Más información en {!! $fraseEnlaces !!}.
                     </p>
                 </div>
 

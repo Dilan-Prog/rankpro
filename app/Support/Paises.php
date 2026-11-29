@@ -38,6 +38,19 @@ class Paises
                 'prohibido' => '/\bceluar|\bcelular\b|\bcotiza|en línea|\bustedes\b/iu',
                 'paginas' => PaisEspana::paginas(),
             ],
+            'es-co' => [
+                'slug' => 'es-co',
+                'nombre' => 'Colombia',
+                'codigo' => 'CO',
+                'idioma' => 'es-CO',
+                'titulo_barra' => 'Agencia de marketing digital en remoto para Colombia',
+                'descripcion_pie' => 'Agencia de marketing digital con equipo en México. Trabajamos en remoto con empresas de Colombia.',
+                // En Colombia «ustedes», «celular», «cotización» y «tienda en
+                // línea» son normales. Delatan un texto de España (vosotros,
+                // ordenador, móvil) o de México (platicar, computadora, chamba).
+                'prohibido' => '/\bvosotros\b|\bvuestr|\bordenador|\bmóvil(es)?\b|\bplatic|\bcomputadora|\bchamba|\bpadrísim|\bcuates?\b|\bmand(a|e)d? un mail/iu',
+                'paginas' => PaisColombia::paginas(),
+            ],
         ];
     }
 
