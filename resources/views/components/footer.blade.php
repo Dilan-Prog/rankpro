@@ -68,8 +68,6 @@
     // nada que configurar y el botón no haría nada.
     $footerConfigurarCookies = \App\Support\Medicion::hayMedicion();
 
-    // Selector de país: enlaces normales, sin redirigir por IP.
-    $footerPaises = [['label' => 'RankPro México', 'url' => route('home')], ...\App\Support\Paises::enlaces()];
 @endphp
 
 <footer class="site-footer">
@@ -120,16 +118,11 @@
         @endforeach
     </div>
 
+    @include('components.footer-paises')
+
     <div class="container site-footer__bottom">
         <p class="site-footer__copy">© {{ date('Y') }} RankPro. Todos los derechos reservados.</p>
-        <nav class="site-footer__bottom-links" aria-label="Versiones por país">
-            @foreach ($footerPaises as $enlacePais)
-                <a href="{{ $enlacePais['url'] }}">{{ $enlacePais['label'] }}</a>
-            @endforeach
-        </nav>
         <div class="site-footer__bottom-links">
-            <a data-ubicacion="footer" href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp</a>
-            <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
             @if ($footerConfigurarCookies)
                 <button type="button" class="site-footer__cookies" data-cookie-configurar aria-haspopup="dialog">Configurar cookies</button>
             @endif

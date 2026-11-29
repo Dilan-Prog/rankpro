@@ -115,6 +115,70 @@
     color: var(--brand-light);
 }
 
+/* -------------------------------------------- «Atendemos en» (países)
+   Componente components/footer-paises. En teléfono cada país es un desplegable
+   del acordeón del pie (.site-footer__col); desde tablet, columnas abiertas. */
+.site-footer .site-footer__paises {
+    margin-top: 2rem;
+}
+
+.site-footer__paises-titulo {
+    margin-bottom: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-light);
+}
+
+.site-footer__paises-grid,
+.site-footer__pais-datos {
+    list-style: none;
+}
+
+.site-footer__pais-kicker {
+    display: none;
+    font-size: 0.8125rem;
+    color: var(--rp-on-dark);
+}
+
+.site-footer__pais.is-actual .site-footer__pais-kicker {
+    color: var(--brand-light);
+}
+
+.site-footer__pais-datos {
+    display: grid;
+    gap: 0.125rem;
+    padding: 0 0.25rem 0.75rem;
+}
+
+.site-footer__pais-datos li {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    min-height: 44px;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: var(--rp-on-dark);
+}
+
+.site-footer__pais-datos svg {
+    flex: none;
+    color: var(--brand-light);
+}
+
+.site-footer__pais-datos a {
+    color: #ffffff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color var(--rp-fast);
+}
+
+.site-footer__pais-datos a:hover,
+.site-footer__pais-datos a[aria-current="page"] {
+    color: var(--brand-light);
+}
+
 /* Dos clases: .container se define después y anula el margen. */
 .site-footer .site-footer__bottom {
     margin-top: 2rem;
@@ -202,8 +266,14 @@
         color: #DCE6E1;
     }
 
-    .con-acordeon .site-footer__col.is-cerrada .site-footer__links {
+    .con-acordeon .site-footer__col.is-cerrada .site-footer__links,
+    .con-acordeon .site-footer__col.is-cerrada .site-footer__pais-datos {
         display: none;
+    }
+
+    /* Los países van seguidos de las columnas: sin doble borde entre bloques. */
+    .site-footer__pais:not(:last-child) {
+        border-bottom: 0;
     }
 
     .site-footer__links {
@@ -233,6 +303,38 @@
     .site-footer .site-footer__bottom {
         flex-direction: row;
         justify-content: space-between;
+    }
+
+    .site-footer .site-footer__paises {
+        padding-top: 2rem;
+        border-top: 1px solid rgba(181, 196, 189, 0.18);
+    }
+
+    .site-footer__paises-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+        gap: 1.5rem 2.5rem;
+        margin-top: 0.75rem;
+    }
+
+    .site-footer__pais-kicker {
+        display: block;
+    }
+
+    /* El nombre del país, grande como en una tarjeta de oficina. */
+    .site-footer__pais .site-footer__pais-nombre {
+        margin-bottom: 0.5rem;
+        font-size: 1.5rem;
+        line-height: 1.2;
+    }
+
+    .site-footer__pais-datos {
+        padding: 0;
+    }
+
+    .site-footer__pais-datos li {
+        min-height: 0;
+        padding-block: 0.3125rem;
     }
 }
 
