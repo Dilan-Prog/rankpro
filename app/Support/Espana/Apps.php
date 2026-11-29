@@ -25,7 +25,7 @@ class Apps
             'servicio' => 'Desarrollo de apps',
             'meta_title' => 'Desarrollo de Apps para Empresas en España | RankPro',
             'meta_description' => 'Empresa de desarrollo de apps que trabaja en remoto con negocios de España: diseño, programación para iOS y Android, publicación en tiendas y mejora continua.',
-            'h1' => 'Desarrollo de apps para empresas en España',
+            'h1' => '*Desarrollo de apps* para empresas en España',
             'intro' => 'Diseñamos y programamos apps para tus clientes o para tu propio equipo, y seguimos con ellas después de publicarlas. Somos una empresa de desarrollo de apps con el equipo en México que trabaja contigo en remoto.',
             'cta' => 'Pedir presupuesto',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero un presupuesto para una app.',
@@ -70,7 +70,7 @@ class Apps
                 ],
                 [
                     'id' => 'coste',
-                    'titulo' => 'Cuánto cuesta crear una app: de qué depende',
+                    'titulo' => 'Cuánto cuesta crear una app: de qué *depende*',
                     'texto' => [
                         'Es la pregunta más repetida y la más difícil de contestar sin ver el proyecto. Lo honesto es explicar qué mueve el presupuesto y preparar una propuesta cuando conocemos tu caso.',
                     ],
@@ -108,7 +108,7 @@ class Apps
                 ],
                 [
                     'id' => 'errores',
-                    'titulo' => 'Fallos habituales al encargar una app',
+                    'titulo' => 'Fallos *habituales* al encargar una app',
                     'errores' => [
                         'Querer todas las funciones en la primera versión y no lanzar nunca.',
                         'Diseñar sin enseñar el prototipo a quien usará la app de verdad.',

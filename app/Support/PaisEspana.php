@@ -45,7 +45,7 @@ class PaisEspana
             'ilustracion' => 'panel',
             'meta_title' => 'Agencia de Marketing Digital para España | RankPro',
             'meta_description' => 'Agencia de marketing digital en remoto para España: SEO, campañas SEM, redes sociales, diseño web, apps, automatización y analítica para pymes.',
-            'h1' => 'Agencia de marketing digital para empresas de España',
+            'h1' => 'Agencia de *marketing digital* para empresas de España',
             'intro' => 'Posicionamiento web, Google Ads, redes sociales, diseño web, apps, automatización y analítica para pymes españolas. Nuestro equipo está en México y trabaja contigo en remoto.',
             'cta' => 'Cuéntanos tu caso',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero contaros mi caso.',
@@ -53,7 +53,7 @@ class PaisEspana
             'secciones' => [
                 [
                     'id' => 'servicios',
-                    'titulo' => 'En qué podemos ayudarte',
+                    'titulo' => 'En qué podemos *ayudarte*',
                     'texto' => ['Siete servicios que se contratan por separado o juntos, cuando uno refuerza al otro. Si solo necesitas una pieza, empezamos por esa.'],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Que tu web aparezca cuando alguien busca lo que vendes: parte técnica, contenidos y autoridad.', 'ir' => 'agencia-seo', 'enlace' => 'Ver posicionamiento SEO'],
@@ -78,7 +78,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'remoto',
-                    'titulo' => 'Cómo se trabaja con un equipo en México',
+                    'titulo' => 'Cómo se trabaja con un equipo en *México*',
                     'texto' => [
                         'Preferimos decirlo desde el principio: no tenemos oficina en España. Las reuniones se hacen por videollamada en un hueco acordado y lo demás queda por escrito, para que la diferencia horaria no frene el trabajo.',
                         'Los textos se escriben en español de España. Parece un detalle, pero quien busca una «tienda online» o un «presupuesto» no usa las mismas palabras que un cliente mexicano, y una web que suena de fuera genera dudas.',
@@ -92,7 +92,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'no',
-                    'titulo' => 'Cuándo no somos la opción adecuada',
+                    'titulo' => 'Cuándo *no* somos la opción adecuada',
                     'errores' => [
                         'Necesitas reuniones presenciales o a alguien en tu oficina.',
                         'Buscas una garantía de primera posición: nadie puede darla con honestidad.',
@@ -125,7 +125,7 @@ class PaisEspana
             'servicio' => 'Posicionamiento SEO',
             'meta_title' => 'Agencia SEO para Pymes en España | RankPro',
             'meta_description' => 'Agencia SEO en remoto para pymes de España: auditoría, posicionamiento web, contenidos y seguimiento en Search Console. Pide tu presupuesto.',
-            'h1' => 'Agencia SEO para pymes en España',
+            'h1' => 'Agencia SEO para *pymes* en España',
             'intro' => 'Mejoramos el posicionamiento web de tu empresa para que te encuentren quienes ya buscan lo que ofreces. Trabajamos en remoto desde México, con textos en español de España.',
             'cta' => 'Pedir presupuesto SEO',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero un presupuesto de SEO.',
@@ -146,7 +146,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'trabajos',
-                    'titulo' => 'Qué hace nuestra agencia SEO',
+                    'titulo' => 'Qué hace nuestra *agencia SEO*',
                     'tarjetas' => [
                         ['t' => 'Auditoría', 'd' => 'Se revisan rastreo, indexación, páginas duplicadas, velocidad y enlaces internos, con las incidencias ordenadas por efecto y esfuerzo.'],
                         ['t' => 'Búsquedas', 'd' => 'Un mapa de términos por intención: informarse, comparar o contratar. Cada grupo se asigna a una única página.'],
@@ -195,7 +195,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'errores',
-                    'titulo' => 'Señales de alerta al contratar SEO',
+                    'titulo' => 'Señales de *alerta* al contratar SEO',
                     'errores' => [
                         'Prometen el primer puesto sin haber visto tu web.',
                         'Entregan posiciones de palabras que nadie busca.',
@@ -231,7 +231,7 @@ class PaisEspana
             'servicio' => 'Gestión de campañas SEM y Google Ads',
             'meta_title' => 'Agencia SEM y Google Ads para España | RankPro',
             'meta_description' => 'Agencia SEM en remoto para empresas de España: auditoría, campañas en Google Ads, medición de conversiones e informes claros. Pide tu presupuesto.',
-            'h1' => 'Agencia SEM y de Google Ads para España',
+            'h1' => 'Agencia SEM y de *Google Ads* para España',
             'intro' => 'Gestionamos campañas en Google Ads para empresas españolas que quieren contactos o ventas, no solo visitas. Lo hacemos en remoto desde México y dentro de tu propia cuenta.',
             'cta' => 'Pedir presupuesto SEM',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero un presupuesto de SEM.',
@@ -252,7 +252,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'incluye',
-                    'titulo' => 'Qué cubre la gestión',
+                    'titulo' => 'Qué cubre la *gestión*',
                     'tarjetas' => [
                         ['t' => 'Estructura', 'd' => 'Campañas separadas por servicio, margen o zona, para que una no se coma el presupuesto de otra.'],
                         ['t' => 'Palabras clave', 'd' => 'Selección por intención y revisión periódica de términos reales para excluir los que no encajan.'],
@@ -304,7 +304,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'errores',
-                    'titulo' => 'Errores que encarecen una cuenta',
+                    'titulo' => 'Errores que *encarecen* una cuenta',
                     'errores' => [
                         'Contar como conversión una visita a la página de contacto.',
                         'Anunciarse en toda España cuando solo se atiende una provincia.',
@@ -340,7 +340,7 @@ class PaisEspana
             'servicio' => 'Gestión de redes sociales',
             'meta_title' => 'Gestión de Redes Sociales para Empresas en España | RankPro',
             'meta_description' => 'Gestión de redes sociales en remoto para empresas de España: estrategia, calendario, publicación, comunidad e informes. Pide tu presupuesto.',
-            'h1' => 'Gestión de redes sociales para empresas en España',
+            'h1' => '*Gestión de redes sociales* para empresas en España',
             'intro' => 'Planificamos, publicamos y medimos las redes de tu empresa con un criterio de negocio. El equipo trabaja en remoto desde México y escribe en español de España.',
             'cta' => 'Pedir presupuesto de redes',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero un presupuesto de redes sociales.',
@@ -374,7 +374,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'redes',
-                    'titulo' => 'Qué red tiene sentido en cada caso',
+                    'titulo' => 'Qué red tiene *sentido* en cada caso',
                     'tarjetas' => [
                         ['t' => 'Instagram', 'd' => 'Producto, espacios y trabajos terminados. Funciona cuando hay algo que enseñar con frecuencia.'],
                         ['t' => 'LinkedIn', 'd' => 'Empresas que venden a empresas. Las personas del equipo suelen pesar más que la página corporativa.'],
@@ -413,7 +413,7 @@ class PaisEspana
                 ],
                 [
                     'id' => 'errores',
-                    'titulo' => 'Lo que suele salir mal',
+                    'titulo' => 'Lo que suele *salir mal*',
                     'errores' => [
                         'Usar expresiones de otro país con clientes españoles.',
                         'Llenar el calendario de efemérides sin relación con la marca.',

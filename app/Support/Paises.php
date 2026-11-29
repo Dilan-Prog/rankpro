@@ -37,6 +37,24 @@ class Paises
         ];
     }
 
+    /**
+     * Títulos con palabras en verde, como las landings de México
+     * (<span class="text-brand">). En los textos se marca con asteriscos:
+     * 'Agencia SEO para *pymes* en España'. Se escapa antes de insertar el span.
+     */
+    public static function conMarca(string $texto): \Illuminate\Support\HtmlString
+    {
+        return new \Illuminate\Support\HtmlString(
+            preg_replace('/\*(.+?)\*/u', '<span class="text-brand">$1</span>', e($texto))
+        );
+    }
+
+    /** El mismo texto sin asteriscos, para schema, llms.txt y metadatos. */
+    public static function sinMarca(string $texto): string
+    {
+        return str_replace('*', '', $texto);
+    }
+
     /** Expresión para restringir la ruta: solo países dados de alta. */
     public static function patron(): string
     {

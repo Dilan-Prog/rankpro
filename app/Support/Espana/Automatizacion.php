@@ -27,7 +27,7 @@ class Automatizacion
             'servicio' => 'Automatización de procesos',
             'meta_title' => 'Automatización de Procesos con n8n e IA | RankPro',
             'meta_description' => 'Automatización de procesos con n8n para empresas de España: contactos al CRM, chatbot de WhatsApp e IA solo donde aporta. Equipo en remoto desde México.',
-            'h1' => 'Automatización de procesos con n8n e IA para empresas de España',
+            'h1' => '*Automatización de procesos* con n8n e IA para empresas de España',
             'intro' => 'Conectamos las herramientas que ya usas para que cada contacto entre solo en el CRM, el comercial reciba el aviso al momento y los informes se preparen sin copiar datos a mano. Trabajamos con n8n, en remoto desde México, y añadimos inteligencia artificial únicamente donde ahorra trabajo de verdad.',
             'cta' => 'Pedir presupuesto',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero automatizar un proceso de mi empresa.',
@@ -42,7 +42,7 @@ class Automatizacion
             'secciones' => [
                 [
                     'id' => 'senales',
-                    'titulo' => 'Cuándo merece la pena automatizar',
+                    'titulo' => 'Cuándo merece la pena *automatizar*',
                     'texto' => [
                         'Pocas empresas deciden automatizar procesos por curiosidad. Suele ocurrir después de un susto: una solicitud que pasó días en un buzón compartido, un pedido duplicado o un lunes entero dedicado a pegar cifras en una hoja de cálculo.',
                         'La pregunta útil no es qué herramienta comprar, sino qué tarea se repite, sigue siempre los mismos pasos y hoy depende de que alguien se acuerde. Ahí rinde un flujo automático; negociar o calmar a un cliente molesto sigue siendo cosa de personas.',
@@ -69,7 +69,7 @@ class Automatizacion
                 ],
                 [
                     'id' => 'ia',
-                    'titulo' => 'Automatización con IA: dónde sí y dónde no',
+                    'titulo' => 'Automatización con IA: dónde *sí* y dónde *no*',
                     'texto' => [
                         'La automatización con IA se ha convertido en un reclamo comercial, y conviene separar la promesa del uso razonable. Un modelo de lenguaje interpreta bien el texto libre, pero falla cuando la respuesta debe ser exacta cada vez. Por eso es un paso más del flujo, con reglas antes y después, no el centro de todo.',
                     ],

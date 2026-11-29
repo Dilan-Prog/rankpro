@@ -79,7 +79,7 @@ class LlmsTxtController extends Controller
             $l[] = '## '.$datos['nombre'].' (atencion remota desde Mexico)';
             $l[] = '';
             foreach ($datos['paginas'] as $slug => $p) {
-                $l[] = sprintf('- [%s](%s): %s', $p['h1'], url(Paises::ruta($pais, $slug)), $p['meta_description']);
+                $l[] = sprintf('- [%s](%s): %s', Paises::sinMarca($p['h1']), url(Paises::ruta($pais, $slug)), $p['meta_description']);
             }
             $l[] = '';
         }

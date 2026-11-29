@@ -27,7 +27,7 @@ class DisenoWeb
             'servicio' => 'Diseño web',
             'meta_title' => 'Diseño Web y Tiendas Online para Pymes | RankPro',
             'meta_description' => 'Diseño web para pymes de España: webs corporativas, tiendas online en Shopify o WooCommerce y desarrollo a medida, en remoto desde México. Pide presupuesto.',
-            'h1' => 'Diseño web para pymes en España',
+            'h1' => '*Diseño web* para pymes en España',
             'intro' => 'Creamos webs corporativas, tiendas online y herramientas a medida para empresas españolas que necesitan algo más que una tarjeta de visita en internet. El equipo está en México y trabaja contigo en remoto, con los textos en español de España.',
             'cta' => 'Pedir presupuesto',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero un presupuesto de diseño web.',
@@ -51,7 +51,7 @@ class DisenoWeb
                 ],
                 [
                     'id' => 'frentes',
-                    'titulo' => 'Tres tipos de proyecto, tres maneras de construir',
+                    'titulo' => 'Tres tipos de proyecto, tres maneras de *construir*',
                     'tarjetas' => [
                         ['t' => 'Web corporativa para pymes', 'd' => 'Páginas de servicio bien separadas, un blog si vas a escribir y un gestor sencillo para cambiar textos e imágenes sin llamar a nadie.'],
                         ['t' => 'Tienda online', 'd' => 'Catálogo, fichas de producto, pago, envíos e impuestos configurados en Shopify o WooCommerce, según cómo gestiones el stock y los pedidos.'],
@@ -97,7 +97,7 @@ class DisenoWeb
                 ],
                 [
                     'id' => 'evitar',
-                    'titulo' => 'Errores frecuentes al encargar una web',
+                    'titulo' => 'Errores *frecuentes* al encargar una web',
                     'errores' => [
                         'Elegir la plantilla antes de decidir qué páginas necesitas.',
                         'Dejar el dominio o el hosting a nombre del proveedor.',

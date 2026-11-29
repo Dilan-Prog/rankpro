@@ -28,7 +28,7 @@ class Analitica
             'servicio' => 'Analítica web',
             'meta_title' => 'Analítica Web: GA4, Tag Manager y Looker Studio | RankPro',
             'meta_description' => 'Auditoría e implantación de analítica web para empresas de España: Google Analytics 4, Tag Manager, Consent Mode v2 e informes claros en Looker Studio.',
-            'h1' => 'Analítica web para empresas de España: datos en los que poder confiar',
+            'h1' => 'Analítica web para empresas de España: datos en los que poder *confiar*',
             'intro' => 'Revisamos e implantamos tu medición con Google Analytics 4, Google Tag Manager y Looker Studio, para que cada cifra del informe responda a algo que ocurrió de verdad en tu web. Trabajamos en remoto desde México y dentro de tus propias cuentas.',
             'cta' => 'Pedir una auditoría de analítica',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero revisar la analítica de mi web.',
@@ -49,7 +49,7 @@ class Analitica
                 ],
                 [
                     'id' => 'que-hacemos',
-                    'titulo' => 'Qué incluye el servicio de analítica web',
+                    'titulo' => 'Qué incluye el servicio de *analítica web*',
                     'tarjetas' => [
                         ['t' => 'Auditoría de la medición', 'd' => 'Repasamos la propiedad de GA4, el contenedor y la web en busca de duplicados, huecos y configuraciones por defecto que distorsionan los datos.'],
                         ['t' => 'Plan de medición', 'd' => 'Un documento corto que fija qué acciones son objetivo del negocio, cómo se llaman y dónde se registran.'],
@@ -81,7 +81,7 @@ class Analitica
                 ],
                 [
                     'id' => 'senales',
-                    'titulo' => 'Síntomas de una medición poco fiable',
+                    'titulo' => 'Síntomas de una medición *poco fiable*',
                     'errores' => [
                         'La tasa de rebote o de interacción cambia de golpe sin que hayas tocado la web.',
                         'Google Ads informa de más conversiones que solicitudes reales tiene tu equipo comercial.',

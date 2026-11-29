@@ -54,8 +54,8 @@
     $area = ['@type' => 'Country', 'name' => $pais['nombre'], 'identifier' => $pais['codigo']];
     $grafo = [
         $esInicio
-            ? ['@type' => 'WebPage', '@id' => $urlPagina.'#webpage', 'url' => $urlPagina, 'name' => $pagina['h1'], 'description' => $pagina['meta_description'], 'inLanguage' => $pais['idioma'], 'about' => ['@id' => url('/#organization')]]
-            : ['@type' => 'Service', '@id' => $urlPagina.'#service', 'name' => $pagina['h1'], 'description' => $pagina['meta_description'], 'serviceType' => $pagina['servicio'], 'url' => $urlPagina, 'provider' => ['@id' => url('/#organization')], 'areaServed' => $area],
+            ? ['@type' => 'WebPage', '@id' => $urlPagina.'#webpage', 'url' => $urlPagina, 'name' => \App\Support\Paises::sinMarca($pagina['h1']), 'description' => $pagina['meta_description'], 'inLanguage' => $pais['idioma'], 'about' => ['@id' => url('/#organization')]]
+            : ['@type' => 'Service', '@id' => $urlPagina.'#service', 'name' => \App\Support\Paises::sinMarca($pagina['h1']), 'description' => $pagina['meta_description'], 'serviceType' => $pagina['servicio'], 'url' => $urlPagina, 'provider' => ['@id' => url('/#organization')], 'areaServed' => $area],
         [
             '@type' => 'FAQPage',
             'inLanguage' => $pais['idioma'],
@@ -112,7 +112,7 @@
                 <div class="cv-hero__grid">
                     <div>
                         <span class="cv-badge">{!! $ico($iconoPagina, 12) !!} {{ $esInicio ? 'Agencia de marketing digital' : $pagina['servicio'] }}</span>
-                        <h1 class="cv-title">{{ $pagina['h1'] }}</h1>
+                        <h1 class="cv-title">{{ \App\Support\Paises::conMarca($pagina['h1']) }}</h1>
                         <p class="cv-lead">{{ $pagina['intro'] }}</p>
                         <div class="cv-actions">
                             <a href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
@@ -138,7 +138,7 @@
             <section class="cv-section{{ $fondo }}" aria-labelledby="{{ $seccion['id'] }}">
                 <div class="container{{ isset($seccion['tarjetas']) ? '' : ' cv-angosto' }}">
                     <div class="cv-head">
-                        <h2 id="{{ $seccion['id'] }}">{{ $seccion['titulo'] }}</h2>
+                        <h2 id="{{ $seccion['id'] }}">{{ \App\Support\Paises::conMarca($seccion['titulo']) }}</h2>
                         @foreach ($seccion['texto'] ?? [] as $parrafo)
                             <p>{{ $parrafo }}</p>
                         @endforeach
@@ -198,7 +198,7 @@
             <section class="cv-section cv-section--tight" aria-labelledby="guias">
                 <div class="container">
                     <div class="cv-head">
-                        <h2 id="guias">Guías para entender el servicio</h2>
+                        <h2 id="guias">Guías para <span class="text-brand">entender</span> el servicio</h2>
                     </div>
                     @if ($guias !== [])
                         <ul class="cv-guias">
@@ -225,7 +225,7 @@
         <section class="cv-section cv-section--alt" aria-labelledby="faq">
             <div class="container">
                 <div class="cv-head">
-                    <h2 id="faq">Preguntas frecuentes</h2>
+                    <h2 id="faq">Preguntas <span class="text-brand">frecuentes</span></h2>
                 </div>
                 <div class="cv-faq">
                     @foreach ($pagina['faqs'] as $i => $faq)
@@ -261,7 +261,7 @@
             <section class="cv-section cv-section--alt cv-section--tight" aria-labelledby="mas">
                 <div class="container">
                     <div class="cv-head">
-                        <h2 id="mas">Otros servicios</h2>
+                        <h2 id="mas">Otros <span class="text-brand">servicios</span></h2>
                     </div>
                     <div class="cv-cards">
                         @foreach (array_slice($otras, 0, 3, true) as $slug => $otra)
