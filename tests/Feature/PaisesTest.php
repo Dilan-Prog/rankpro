@@ -109,13 +109,15 @@ class PaisesTest extends TestCase
 
     public function test_extension_vocabulario_y_sin_datos_inventados(): void
     {
-        foreach ($this->paginas() as [$ruta, $slug]) {
+        foreach ($this->paginas() as [$ruta, $slug, , $pais]) {
             $texto = $this->texto($ruta);
             preg_match_all('/\S*[\p{L}\p{N}]\S*/u', $texto, $palabras);
 
             $this->assertGreaterThanOrEqual($slug === '' ? 450 : 750, count($palabras[0]), $ruta);
-            // Sin precios ni plazos, y sin palabras mexicanas en el texto de España.
-            $this->assertDoesNotMatchRegularExpression('/[$€]\s?\d|\d\s?€|\d+\s+(semanas|meses|días)|MXN|\bceluar|\bcelular\b|\bcotiza|en línea|\bustedes\b/iu', $texto, $ruta);
+            // Sin precios ni plazos en ninguna moneda...
+            $this->assertDoesNotMatchRegularExpression('/[$€]\s?\d|\d\s?€|\d+\s+(semanas|meses|días)|MXN/iu', $texto, $ruta);
+            // ...ni el vocabulario que no se usa en ese país (Paises::todos()['prohibido']).
+            $this->assertDoesNotMatchRegularExpression($pais['prohibido'], $texto, $ruta);
             $this->assertStringContainsString('México', $texto, 'Debe decir dónde está el equipo.');
         }
     }

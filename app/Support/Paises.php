@@ -32,6 +32,10 @@ class Paises
                 'idioma' => 'es-ES',
                 'titulo_barra' => 'Agencia de marketing digital en remoto para España',
                 'descripcion_pie' => 'Agencia de marketing digital con equipo en México. Trabajamos en remoto con empresas de España.',
+                // Palabras que delatan un texto escrito para México (las revisa
+                // PaisesTest). Cambia por país: «ustedes» o «celular» son
+                // normales en Latinoamérica, pero no en España.
+                'prohibido' => '/\bceluar|\bcelular\b|\bcotiza|en línea|\bustedes\b/iu',
                 'paginas' => PaisEspana::paginas(),
             ],
         ];
