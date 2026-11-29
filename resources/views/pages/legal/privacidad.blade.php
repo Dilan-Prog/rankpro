@@ -1,7 +1,7 @@
 {{--
     ============================================================================
     PLANTILLA — debe ser revisada por un abogado antes de publicarse; los datos
-    del responsable, domicilio y ARCO deben completarse.
+    del responsable se completaron el 2026-11-30 con la constancia del SAT.
     ============================================================================
     Los marcadores [COMPLETAR: ...] señalan la información que falta y que es
     obligatoria conforme a la Ley Federal de Protección de Datos Personales en
@@ -76,9 +76,8 @@
 
                     <h2 id="responsable">1. Identidad y domicilio del responsable</h2>
                     <p>
-                        <strong>[COMPLETAR: razón social completa del responsable]</strong>, en lo sucesivo
-                        “RankPro”, con domicilio en <strong>[COMPLETAR: calle, número, colonia, código postal,
-                        municipio o alcaldía, estado, México]</strong>, es responsable del tratamiento de los
+                        <strong>Dilan Yovani García González</strong>, persona física con nombre comercial RankPro, en lo sucesivo
+                        “RankPro”, con domicilio en <strong>calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México</strong>, es responsable del tratamiento de los
                         datos personales que nos proporcionas, en términos de la Ley Federal de Protección de
                         Datos Personales en Posesión de los Particulares (LFPDPPP), su Reglamento y los
                         Lineamientos del Aviso de Privacidad.
@@ -87,8 +86,7 @@
                         Para cualquier asunto relacionado con este aviso puedes contactarnos en
                         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
                         o al teléfono <strong>+52 55 6223 0266</strong>. El departamento encargado de atender las
-                        solicitudes en materia de datos personales es <strong>[COMPLETAR: nombre del área o
-                        persona designada]</strong>.
+                        solicitudes en materia de datos personales es <strong>la Administración de RankPro</strong>.
                     </p>
 
                     <h2 id="datos">2. Datos personales que recabamos</h2>
@@ -164,8 +162,11 @@
                     <ul>
                         <li><strong>Google Analytics 4</strong> (Google LLC, Estados Unidos): estadísticas de uso del sitio y medición de contactos.</li>
                         <li><strong>Google Tag Manager</strong> (Google LLC, Estados Unidos): administración de las etiquetas de medición.</li>
+                    <li><strong>Hostinger</strong>: alojamiento del sitio web, del panel de gestión de RankPro (donde se guardan los datos de contacto y de clientes) y del correo electrónico.</li>
+                        <li><strong>n8n</strong>: automatización de procesos, instalada en nuestro propio servidor (no en la nube de n8n).</li>
+                        <li><strong>Google Meet, Microsoft Teams o Zoom</strong>: videollamadas, según prefiera cada cliente.</li>
+                        <li><strong>Píxel de Meta</strong> (Meta Platforms): se activará próximamente para medir campañas; solo se cargará si aceptas las cookies.</li>
                     </ul>
-                    <p><strong>[COMPLETAR: resto de proveedores y encargados (alojamiento, correo electrónico, gestión de proyectos).]</strong></p>
 
                     <h2 id="arco">5. Derechos ARCO y revocación del consentimiento</h2>
                     <p>
@@ -194,7 +195,7 @@
                         <strong>15 días hábiles</strong> siguientes. Estos plazos pueden ampliarse una sola vez
                         por igual periodo cuando las circunstancias lo justifiquen.
                     </p>
-                    <p><strong>[COMPLETAR: procedimiento y medios adicionales para el ejercicio de derechos ARCO, así como formato de solicitud si se utiliza uno.]</strong></p>
+                    <p>No es necesario un formato especial: basta con un correo que incluya la información anterior.</p>
                     <p>
                         Si consideras que tu derecho a la protección de datos personales ha sido vulnerado,
                         puedes acudir ante la autoridad competente en materia de protección de datos personales
@@ -223,8 +224,7 @@
                         requiere la información para desempeñar sus funciones.
                     </p>
                     <p>
-                        Conservamos los datos únicamente durante el tiempo necesario para cumplir las
-                        finalidades descritas y los plazos legales aplicables en materia fiscal y mercantil.
+                        Conservamos los datos de quienes nos consultan y no llegan a contratar durante <strong>5 años</strong>, y los de clientes durante <strong>5 años</strong> desde que termina la relación, o más si lo exigen los plazos legales en materia fiscal y mercantil.
                         Concluidos esos plazos, los datos se bloquean y posteriormente se suprimen.
                     </p>
 

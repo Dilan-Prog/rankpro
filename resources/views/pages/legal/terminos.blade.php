@@ -1,7 +1,7 @@
 {{--
     ============================================================================
     PLANTILLA — debe ser revisada por un abogado antes de publicarse; los datos
-    del responsable, domicilio y ARCO deben completarse.
+    del responsable se completaron el 2026-11-30 con la constancia del SAT.
     ============================================================================
     Los marcadores [COMPLETAR: ...] señalan la información contractual que debe
     definirse (razón social, domicilio, jurisdicción, plazos y penalizaciones).
@@ -79,8 +79,8 @@
                     <p>
                         Los presentes términos y condiciones regulan el acceso y uso del sitio web
                         rankprosolutions.com.mx, así como las condiciones generales de contratación de los
-                        servicios ofrecidos por <strong>[COMPLETAR: razón social completa]</strong>, con
-                        domicilio en <strong>[COMPLETAR: domicilio fiscal completo en México]</strong>, en lo
+                        servicios ofrecidos por <strong>Dilan Yovani García González</strong>, persona física con nombre comercial RankPro, con
+                        domicilio en <strong>calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México</strong>, RFC GAGD0501272L4, en lo
                         sucesivo “RankPro”.
                     </p>
                     <p>
@@ -109,11 +109,11 @@
                         aplique, con el pago del anticipo correspondiente. La vigencia, la periodicidad y las
                         condiciones de renovación se establecen en cada propuesta.
                     </p>
-                    <p><strong>[COMPLETAR: plazos mínimos de contratación, condiciones de renovación automática y plazo de aviso para no renovar.]</strong></p>
+                    <p>Las propuestas tienen una validez de 30 días naturales. Todos los servicios requieren un anticipo del 50 %. No hay plazo mínimo de permanencia: los servicios recurrentes pueden cancelarse en cualquier momento con 7 días naturales de aviso por escrito.</p>
 
                     <h2 id="precios">4. Precios, pagos y facturación</h2>
                     <p>
-                        Los precios se expresan en pesos mexicanos y, salvo indicación en contrario, no
+                        Los precios se expresan en pesos mexicanos, dólares estadounidenses o euros, según se indique en la propuesta, y, salvo indicación en contrario, no
                         incluyen el Impuesto al Valor Agregado, que se añadirá conforme a la legislación
                         fiscal vigente. RankPro emitirá el comprobante fiscal digital correspondiente con los
                         datos de facturación proporcionados por el cliente.
@@ -125,8 +125,7 @@
                     </p>
                     <p>
                         El retraso en los pagos podrá dar lugar a la suspensión temporal de los servicios,
-                        previo aviso al cliente. <strong>[COMPLETAR: plazos de pago, intereses moratorios y
-                        política de suspensión.]</strong>
+                        con 7 días naturales de aviso al cliente. Las facturas deben pagarse dentro de los 15 días hábiles siguientes a su emisión, por transferencia bancaria, PayPal o Stripe. No se cobran intereses por pago tardío, y las comisiones bancarias y de las pasarelas de pago corren por cuenta de RankPro.
                     </p>
 
                     <h2 id="obligaciones">5. Obligaciones del cliente</h2>
@@ -158,7 +157,7 @@
                         cliente o de la naturaleza de sus productos o servicios, ni por caídas, pérdidas de
                         datos o fallas atribuibles a proveedores de hosting, dominio o servicios externos.
                     </p>
-                    <p><strong>[COMPLETAR: límite máximo de responsabilidad económica, generalmente referido a los honorarios pagados en un periodo determinado.]</strong></p>
+                    <p>En cualquier caso, la responsabilidad total de RankPro frente al cliente se limita al importe pagado por este en los 12 meses anteriores al hecho que origine la reclamación, salvo dolo o negligencia grave, o cuando la ley no permita esa limitación.</p>
 
                     <h2 id="propiedad">7. Propiedad intelectual y accesos</h2>
                     <p>
@@ -182,9 +181,7 @@
                     <p>
                         Ambas partes se obligan a mantener como confidencial la información comercial,
                         técnica y estratégica a la que tengan acceso con motivo de la relación, y a no
-                        divulgarla a terceros sin autorización previa por escrito, salvo requerimiento de
-                        autoridad competente.
-                    </p>
+                        divulgarla a terceros sin autorización previa por escrito, salvo requerimiento de autoridad competente. Esta obligación se mantiene durante 3 años después de terminada la relación.</p>
                     <p>
                         El tratamiento de datos personales se rige por nuestro
                         <a href="{{ route('legal.privacidad') }}">aviso de privacidad</a>. Cuando RankPro trate
@@ -199,13 +196,13 @@
                         materiales y accesos correspondientes al trabajo pagado, y el cliente cubrirá los
                         importes devengados hasta la fecha efectiva de terminación.
                     </p>
-                    <p><strong>[COMPLETAR: plazo de aviso de terminación, política de reembolsos y penalizaciones por terminación anticipada.]</strong></p>
+                    <p>El aviso de terminación debe darse con 7 días naturales de anticipación y no tiene penalización. No se reembolsan las cantidades ya pagadas ni el anticipo, sin perjuicio de los derechos que la Ley Federal de Protección al Consumidor reconozca a quien contrate como consumidor.</p>
 
                     <h2 id="jurisdiccion">10. Legislación y jurisdicción</h2>
                     <p>
                         Estos términos se rigen por la legislación de los Estados Unidos Mexicanos. Para la
                         interpretación y cumplimiento de los mismos, las partes se someten a la jurisdicción de
-                        los tribunales competentes de <strong>[COMPLETAR: ciudad y estado]</strong>, renunciando
+                        los tribunales competentes de <strong>Morelos, México</strong>, renunciando
                         a cualquier otro fuero que pudiera corresponderles por razón de sus domicilios presentes
                         o futuros.
                     </p>
