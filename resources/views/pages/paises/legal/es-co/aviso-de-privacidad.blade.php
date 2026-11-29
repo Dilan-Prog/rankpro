@@ -24,8 +24,8 @@
 @section('texto')
     <h2 id="responsable">1. Responsable del tratamiento</h2>
     <p>
-        [COMPLETAR: razón social completa o nombre de la persona natural titular] («RankPro»),
-        con domicilio en [COMPLETAR: domicilio completo en México], correo
+        Dilan Yovani García González («RankPro»),
+        con domicilio en calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México, correo
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
         y teléfono <a href="tel:+525562230266">+52 55 6223 0266</a>, es responsable del tratamiento
         de los datos personales que usted nos da en este sitio, por WhatsApp, por correo o por

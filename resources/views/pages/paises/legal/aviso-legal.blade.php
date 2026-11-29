@@ -31,10 +31,9 @@
         sitio web (rankprosolutions.com.mx), incluida su versión para España, es titularidad de:
     </p>
     <ul>
-        <li><strong>Titular:</strong> [COMPLETAR: razón social completa o nombre de la persona física titular]. Nombre comercial: RankPro.</li>
-        <li><strong>Domicilio:</strong> [COMPLETAR: domicilio completo en México]. RankPro no tiene establecimiento en España.</li>
-        <li><strong>Identificación fiscal:</strong> RFC (Registro Federal de Contribuyentes de México) [COMPLETAR: RFC]. [COMPLETAR: NIF español, solo si se obtiene; si no, eliminar esta frase.]</li>
-        <li><strong>Datos registrales:</strong> [COMPLETAR: datos de inscripción en el Registro Público de Comercio de México (folio mercantil), si el titular es una sociedad].</li>
+        <li><strong>Titular:</strong> Dilan Yovani García González. Nombre comercial: RankPro.</li>
+        <li><strong>Domicilio:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México. RankPro no tiene establecimiento en España.</li>
+        <li><strong>Identificación fiscal:</strong> RFC (Registro Federal de Contribuyentes de México) GAGD0501272L4.</li>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono y WhatsApp:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a> (México; las llamadas desde España son internacionales).</li>
     </ul>
@@ -106,7 +105,7 @@
     <h2 id="ley">7. Ley aplicable y jurisdicción</h2>
     <p>
         Este aviso legal se rige por la legislación de los Estados Unidos Mexicanos y, para cualquier
-        controversia, las partes se someten a los tribunales de [COMPLETAR: ciudad y estado de México].
+        controversia, las partes se someten a los tribunales competentes del estado de Morelos, México.
     </p>
     <p>
         Si eres consumidor y resides en España, esta elección no te priva de la protección que te

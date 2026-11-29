@@ -48,9 +48,9 @@
         informamos quién presta los servicios:
     </p>
     <ul>
-        <li><strong>Nombre o razón social:</strong> [COMPLETAR: razón social completa o nombre de la persona natural titular] («RankPro»).</li>
-        <li><strong>Identificación tributaria:</strong> RFC [COMPLETAR: RFC] (México). [COMPLETAR: NIT, si RankPro llega a tenerlo, o verificar con abogado cómo debe identificarse un proveedor extranjero sin NIT.]</li>
-        <li><strong>Dirección de notificaciones:</strong> [COMPLETAR: domicilio completo en México].</li>
+        <li><strong>Nombre o razón social:</strong> Dilan Yovani García González («RankPro»).</li>
+        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4 (México). No tiene NIT en Colombia. [COMPLETAR: verificar con abogado cómo debe identificarse un proveedor extranjero sin NIT.]</li>
+        <li><strong>Dirección de notificaciones:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
     </ul>
@@ -279,8 +279,7 @@
     <h2 id="ley">15. Ley aplicable y tribunales</h2>
     <p>
         Estos términos se rigen por la legislación de los Estados Unidos Mexicanos. Para resolver
-        cualquier controversia, las partes se someten a los tribunales de [COMPLETAR: ciudad y estado
-        de México].
+        cualquier controversia, las partes se someten a los tribunales competentes del estado de Morelos, México.
     </p>
     <p>
         <strong>Si usted es consumidor y reside en Colombia</strong>, esta elección no le priva de la

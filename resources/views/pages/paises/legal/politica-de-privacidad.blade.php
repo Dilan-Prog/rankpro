@@ -39,9 +39,9 @@
 @section('texto')
     <h2 id="responsable">1. Responsable del tratamiento</h2>
     <ul>
-        <li><strong>Responsable:</strong> [COMPLETAR: razón social completa o nombre de la persona física titular] («RankPro»).</li>
-        <li><strong>Identificación fiscal:</strong> RFC [COMPLETAR: RFC].</li>
-        <li><strong>Domicilio:</strong> [COMPLETAR: domicilio completo en México].</li>
+        <li><strong>Responsable:</strong> Dilan Yovani García González («RankPro»).</li>
+        <li><strong>Identificación fiscal:</strong> RFC GAGD0501272L4.</li>
+        <li><strong>Domicilio:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
         <li><strong>Correo de contacto para privacidad:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
         <li><strong>Quién atiende tus solicitudes:</strong> Administración de RankPro.</li>

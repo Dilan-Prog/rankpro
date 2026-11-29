@@ -40,9 +40,7 @@
 @section('texto')
     <h2 id="ambito">1. Ámbito y partes</h2>
     <p>
-        Estas condiciones regulan los servicios que [COMPLETAR: razón social completa o nombre de la
-        persona física titular] («RankPro»), con domicilio en [COMPLETAR: domicilio completo en
-        México] y RFC [COMPLETAR: RFC], presta a clientes de España. Los datos completos del titular
+        Estas condiciones regulan los servicios que Dilan Yovani García González («RankPro»), con domicilio en calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México y RFC GAGD0501272L4, presta a clientes de España. Los datos completos del titular
         están en el <a href="{{ $urlAviso }}">aviso legal</a>.
     </p>
     <p>
@@ -247,8 +245,7 @@
     <p><strong>Formulario modelo de desistimiento</strong> (anexo B del TRLGDCU). Solo debes cumplimentarlo y enviarlo si quieres desistir del contrato:</p>
     <div class="legal-formulario">
         <p>
-            A la atención de [COMPLETAR: razón social completa], [COMPLETAR: domicilio completo en
-            México], administracion@rankprosolutions.com.mx:
+            A la atención de Dilan Yovani García González, calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México, administracion@rankprosolutions.com.mx:
         </p>
         <p>
             Por la presente le comunico/comunicamos (*) que desisto de mi/desistimos de nuestro (*)
@@ -265,8 +262,7 @@
     <h2 id="ley">12. Ley aplicable y tribunales</h2>
     <p>
         Estas condiciones se rigen por la legislación de los Estados Unidos Mexicanos. Para resolver
-        cualquier controversia, las partes se someten a los tribunales de [COMPLETAR: ciudad y estado
-        de México].
+        cualquier controversia, las partes se someten a los tribunales competentes del estado de Morelos, México.
     </p>
     <p>
         <strong>Si eres consumidor y resides en España</strong>, esta elección de ley no te priva de la

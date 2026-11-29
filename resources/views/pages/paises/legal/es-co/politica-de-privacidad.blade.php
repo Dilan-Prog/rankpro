@@ -53,9 +53,9 @@
 @section('texto')
     <h2 id="responsable">1. Responsable del tratamiento</h2>
     <ul>
-        <li><strong>Nombre o razón social:</strong> [COMPLETAR: razón social completa o nombre de la persona natural titular] («RankPro»).</li>
-        <li><strong>Identificación:</strong> RFC [COMPLETAR: RFC] (México). [COMPLETAR: NIT, si RankPro llega a tenerlo en Colombia.]</li>
-        <li><strong>Domicilio y dirección:</strong> [COMPLETAR: domicilio completo en México].</li>
+        <li><strong>Nombre o razón social:</strong> Dilan Yovani García González («RankPro»).</li>
+        <li><strong>Identificación:</strong> RFC GAGD0501272L4 (México).</li>
+        <li><strong>Domicilio y dirección:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
     </ul>
@@ -212,7 +212,7 @@
     <ul>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>, con el asunto «Protección de datos».</li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
-        <li><strong>Dirección postal:</strong> [COMPLETAR: domicilio completo en México].</li>
+        <li><strong>Dirección postal:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
     </ul>
 
     <h2 id="procedimiento">11. Procedimiento de consultas y reclamos</h2>
