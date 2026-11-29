@@ -41,7 +41,7 @@
                 <article class="cv-caso">
                     <div class="cv-caso__top">
                         <span class="cv-caso__sector cv-caso__sector--{{ $sector['tono'] }}">{{ $sector['label'] }}</span>
-                        <span class="cv-caso__nombre">{{ $anonimo ? 'Cliente anonimizado' : $caso['nombre'] }}</span>
+                        <span class="cv-caso__nombre">{{ $anonimo ? 'Cliente anonimizado' : $caso['nombre'] }}@if ($caso['ubicacion']) · {{ $caso['ubicacion'] }}@endif</span>
                     </div>
 
                     @if ($estrella)

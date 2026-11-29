@@ -52,17 +52,15 @@
         ['label' => 'Contacto', 'url' => route('contacto'), 'route' => 'contacto'],
     ];
 
-    // Versión de otro país: solo sus páginas. El resto del menú (agenda,
-    // contacto, servicios) está escrito para México.
+    // Versión de otro país: el mismo menú que México (decisión del dueño,
+    // 2026-11-29); solo cambian el inicio y los servicios, que son los del país.
     $inicioUrl = route('home');
     $ctaUrl = route('agendar.mostrar');
     $ctaTexto = 'Agendar gratis';
 
     if (isset($pais)) {
         $inicioUrl = url(\App\Support\Paises::ruta($pais['slug']));
-        $ctaUrl = 'mailto:administracion@rankprosolutions.com.mx';
-        $ctaTexto = 'Escríbenos';
-        $inicioPais = url(\App\Support\Paises::ruta($pais['slug']));
+        $inicioPais = $inicioUrl;
 
         // Los servicios del país van en el megamenú: con siete, en fila
         // desbordaban la barra a 1280 px. El resumen sale de la tarjeta que
@@ -100,6 +98,7 @@
 
         $navLinks = [
             ['label' => 'Inicio', 'url' => $inicioPais, 'route' => '', 'activo' => ($pagina['slug'] ?? null) === ''],
+            ['label' => 'Nosotros', 'url' => route('nosotros'), 'route' => 'nosotros'],
             [
                 'label' => 'Servicios',
                 'url' => $inicioPais.'#servicios',
@@ -109,10 +108,11 @@
                 'children_route' => '',
                 'aside_title' => '¿No sabes por dónde empezar?',
                 'aside_text' => 'Cuéntanos qué vendes y cómo te llegan hoy los clientes, y te decimos qué servicio tiene sentido.',
-                'aside_cta' => ['label' => 'Escríbenos', 'url' => $ctaUrl],
                 'aside_link' => ['label' => 'Ver todos los servicios', 'url' => $inicioPais.'#servicios'],
             ],
+            ['label' => 'Casos de éxito', 'url' => route('casos.index'), 'route' => 'casos.*'],
             ['label' => 'Blog', 'url' => route('blog.index'), 'route' => 'blog.*'],
+            ['label' => 'Contacto', 'url' => route('contacto'), 'route' => 'contacto'],
         ];
     }
 @endphp

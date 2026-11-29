@@ -150,10 +150,17 @@ class PaginasController extends Controller
 
         abort_if($pagina === null, 404);
 
+        // Las tarjetas del blog son las del servicio mexicano equivalente, igual
+        // que en su landing; el inicio del país no tiene servicio.
+        $servicioMx = str_starts_with($pagina['equivale'], '/servicios/')
+            ? substr($pagina['equivale'], strlen('/servicios/'))
+            : null;
+
         return view('pages.paises.show', [
             'pais' => Paises::todos()[$pais],
             'pagina' => $pagina,
             'guias' => $this->guiasDelServicio($pagina),
+            'articulos' => $servicioMx ? $this->articulosDelServicio($servicioMx) : collect(),
         ]);
     }
 

@@ -40,8 +40,12 @@ class PaisesTest extends TestCase
                 ->assertSee('<link rel="canonical" href="'.url($ruta).'">', false)
                 ->assertSee('content="'.str_replace('-', '_', $pais['idioma']).'"', false)
                 ->assertDontSee('LocalBusiness')
-                ->assertDontSee('href="'.route('agendar.mostrar').'"', false)
-                ->assertDontSee('href="'.route('contacto').'"', false);
+                // Mismo marco que México: agenda y contacto (decisión 2026-11-29).
+                ->assertSee('href="'.route('agendar.mostrar').'"', false)
+                ->assertSee('href="'.route('contacto').'"', false)
+                // Los casos son de México y deben decir dónde están.
+                ->assertSee('Proyectos que ya hemos hecho en México')
+                ->assertSee('Hotel Fratelli · Aguascalientes, México');
         }
 
         $this->get('/')->assertSee('<html lang="es-MX">', false)->assertSee('content="es_MX"', false);
@@ -134,7 +138,9 @@ class PaisesTest extends TestCase
     {
         preg_match('/<main[^>]*>(.*)<\/main>/s', $this->get($url)->getContent(), $m);
 
-        return preg_replace(['/<nav.*?<\/nav>/s', '/<svg.*?<\/svg>/s', '/<script.*?<\/script>/s'], ' ', $m[1]);
+        // Los bloques de marco (casos, guías, otros servicios) se repiten en
+        // todas las páginas a propósito: no cuentan como texto propio.
+        return preg_replace(['/<!--comun-->.*?<!--\/comun-->/s', '/<nav.*?<\/nav>/s', '/<svg.*?<\/svg>/s', '/<script.*?<\/script>/s'], ' ', $m[1]);
     }
 
     private function texto(string $url): string

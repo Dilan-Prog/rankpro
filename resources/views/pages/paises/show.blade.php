@@ -3,8 +3,14 @@
     App\Support\Paises; aquí solo está el marco. Sin LocalBusiness ni dirección:
     no hay oficina en el país. El hreflang lo emite components/seo/meta.
 
-    No se enlaza /agendar ni el formulario de /contacto: sus horarios y textos
-    son de México. El contacto es WhatsApp o correo.
+    Mismo marco que las landings de servicio de México (seo-organico,
+    desarrollo-web…): franja de sectores, casos de éxito, guías con tarjetas del
+    blog, otros servicios y barra fija en móvil. Solo cambia el contenido
+    (decisión del dueño, 2026-11-29). Los casos son de México y se publican con
+    su ubicación, para que nadie en España los lea como clientes españoles.
+
+    Los bloques compartidos van entre <!--comun--> y <!--/comun-->: PaisesTest los excluye al
+    comparar frases entre páginas, porque son marco y no texto propio.
 --}}
 @extends('layouts.app')
 
@@ -13,7 +19,6 @@
     $urlPagina = url(\App\Support\Paises::ruta($pais['slug'], $pagina['slug']));
     $esInicio = $pagina['slug'] === '';
     $wa = 'https://wa.me/525562230266?text='.rawurlencode($pagina['mensaje']);
-    $correo = 'mailto:administracion@rankprosolutions.com.mx';
     $otras = array_filter($pais['paginas'], fn ($p) => $p['slug'] !== '' && $p['slug'] !== $pagina['slug']);
 
     $ico = fn ($p, $s = 16) => '<svg xmlns="http://www.w3.org/2000/svg" width="'.$s.'" height="'.$s.'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'.$p.'</svg>';
@@ -21,6 +26,25 @@
     $icoCruz = '<circle cx="12" cy="12" r="10"></circle><path d="m15 9-6 6"></path><path d="m9 9 6 6"></path>';
     $icoFlecha = '<path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>';
     $icoCorreo = '<rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>';
+    $icoTel = '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>';
+    $icoWa = '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>';
+
+    // Icono y resumen de cada servicio del país: el icono, del servicio mexicano
+    // equivalente; el resumen, de su tarjeta en el inicio del país.
+    $iconosMx = [];
+    foreach (\App\Support\Servicios::navegacion() as $s) {
+        $iconosMx[parse_url($s['url'], PHP_URL_PATH)] = $s['icon'];
+    }
+    $resumenes = [];
+    foreach ($pais['paginas']['']['secciones'] ?? [] as $s) {
+        foreach ($s['tarjetas'] ?? [] as $t) {
+            if (isset($t['ir'])) {
+                $resumenes[$t['ir']] = $t['d'];
+            }
+        }
+    }
+    $iconoPagina = $iconosMx[$pagina['equivale']] ?? '<circle cx="12" cy="12" r="10"></circle>';
+    $recientes = $articulos->reject(fn ($a) => isset($guias[$a->slug]));
 
     $migas = [['@type' => 'ListItem', 'position' => 1, 'name' => 'RankPro '.$pais['nombre'], 'item' => $urlInicio]];
     if (! $esInicio) {
@@ -87,11 +111,12 @@
 
                 <div class="cv-hero__grid">
                     <div>
+                        <span class="cv-badge">{!! $ico($iconoPagina, 12) !!} {{ $esInicio ? 'Agencia de marketing digital' : $pagina['servicio'] }}</span>
                         <h1 class="cv-title">{{ $pagina['h1'] }}</h1>
                         <p class="cv-lead">{{ $pagina['intro'] }}</p>
                         <div class="cv-actions">
                             <a href="{{ $wa }}" class="cv-btn cv-btn--primary" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
-                            <a href="{{ $correo }}" class="cv-btn cv-btn--ghost">Escribir un correo</a>
+                            <a href="{{ route('contacto') }}" class="cv-btn cv-btn--ghost">Ir a contacto</a>
                         </div>
                     </div>
                     @include('components.ilustracion-servicio', ['tipo' => $pagina['ilustracion']])
@@ -99,8 +124,18 @@
             </div>
         </section>
 
+        <!--comun-->
+            @include('pages.servicios._casos-strip')
+        <!--/comun-->
+
         @foreach ($pagina['secciones'] as $seccion)
-            <section class="cv-section{{ $loop->even ? ' cv-section--alt' : '' }} cv-section--tight" aria-labelledby="{{ $seccion['id'] }}">
+            @php
+                // Los pasos de un proceso se pintan como en México: sección
+                // oscura con pasos numerados (cv-steps).
+                $ordenada = $seccion['ordenada'] ?? false;
+                $fondo = $ordenada ? ' cv-section--oscura' : ($loop->even ? ' cv-section--alt' : '');
+            @endphp
+            <section class="cv-section{{ $fondo }}" aria-labelledby="{{ $seccion['id'] }}">
                 <div class="container{{ isset($seccion['tarjetas']) ? '' : ' cv-angosto' }}">
                     <div class="cv-head">
                         <h2 id="{{ $seccion['id'] }}">{{ $seccion['titulo'] }}</h2>
@@ -110,18 +145,32 @@
                     </div>
 
                     @isset($seccion['tarjetas'])
-                        @php $ordenada = $seccion['ordenada'] ?? false; @endphp
-                        <{{ $ordenada ? 'ol' : 'ul' }} class="cv-rejilla cv-rejilla--3">
-                            @foreach ($seccion['tarjetas'] as $t)
-                                <li class="cv-card-soft">
-                                    <h3>{{ $t['t'] }}</h3>
-                                    <p>{{ $t['d'] }}</p>
-                                    @isset($t['ir'])
-                                        <p><a href="{{ url(\App\Support\Paises::ruta($pais['slug'], $t['ir'])) }}">{{ $t['enlace'] }}</a></p>
-                                    @endisset
-                                </li>
-                            @endforeach
-                        </{{ $ordenada ? 'ol' : 'ul' }}>
+                        @if ($ordenada)
+                            <div class="cv-steps{{ count($seccion['tarjetas']) === 4 ? ' cv-steps--4' : '' }}">
+                                @foreach ($seccion['tarjetas'] as $t)
+                                    <div class="cv-step">
+                                        <div class="cv-step__n">{{ str_pad((string) $loop->iteration, 2, '0', STR_PAD_LEFT) }}</div>
+                                        <div class="cv-step__t">{{ $t['t'] }}</div>
+                                        <p>{{ $t['d'] }}</p>
+                                    </div>
+                                @endforeach
+                            </div>
+                        @else
+                            <ul class="cv-cards">
+                                @foreach ($seccion['tarjetas'] as $t)
+                                    <li class="cv-card-soft">
+                                        @isset($t['ir'])
+                                            <div class="cv-card-soft__icon">{!! $ico($iconosMx[$pais['paginas'][$t['ir']]['equivale'] ?? ''] ?? $iconoPagina, 20) !!}</div>
+                                        @endisset
+                                        <h3>{{ $t['t'] }}</h3>
+                                        <p>{{ $t['d'] }}</p>
+                                        @isset($t['ir'])
+                                            <p><a href="{{ url(\App\Support\Paises::ruta($pais['slug'], $t['ir'])) }}">{{ $t['enlace'] }}</a></p>
+                                        @endisset
+                                    </li>
+                                @endforeach
+                            </ul>
+                        @endif
                     @endisset
 
                     @foreach (['lista' => $icoCheck, 'errores' => $icoCruz] as $clave => $icono)
@@ -137,7 +186,43 @@
             </section>
         @endforeach
 
-        <section class="cv-section{{ count($pagina['secciones']) % 2 ? ' cv-section--alt' : '' }} cv-section--tight" aria-labelledby="faq">
+        <!--comun-->
+            @include('pages.servicios._casos-exito', [
+                'casosTitulo' => 'Proyectos que ya hemos hecho en México',
+                'casosTexto' => 'Son clientes de México: verás su ciudad en cada tarjeta. Las cifras salen de Google Search Console o de los propios clientes, siempre con su fuente, y solo damos el nombre cuando el cliente lo ha autorizado.',
+            ])
+        <!--/comun-->
+
+        <!--comun-->
+        @if ($guias !== [] || $recientes->isNotEmpty())
+            <section class="cv-section cv-section--tight" aria-labelledby="guias">
+                <div class="container">
+                    <div class="cv-head">
+                        <h2 id="guias">Guías para entender el servicio</h2>
+                    </div>
+                    @if ($guias !== [])
+                        <ul class="cv-guias">
+                            @foreach ($guias as $slugGuia => $textoGuia)
+                                <li><a href="{{ route('blog.show', $slugGuia) }}">{{ $textoGuia }}</a></li>
+                            @endforeach
+                        </ul>
+                    @endif
+                    @if ($recientes->isNotEmpty())
+                        <div class="cv-cards">
+                            @foreach ($recientes as $articulo)
+                                <x-blog.tarjeta :articulo="$articulo" />
+                            @endforeach
+                        </div>
+                    @endif
+                    <p class="cv-ver-mas">
+                        <a href="{{ route('blog.index') }}">Ver todas las guías del blog</a>
+                    </p>
+                </div>
+            </section>
+        @endif
+        <!--/comun-->
+
+        <section class="cv-section cv-section--alt" aria-labelledby="faq">
             <div class="container">
                 <div class="cv-head">
                     <h2 id="faq">Preguntas frecuentes</h2>
@@ -165,33 +250,37 @@
                     <p>{{ $pagina['cierre']['texto'] }}</p>
                     <div class="cv-actions">
                         <a href="{{ $wa }}" class="cv-btn cv-btn--white" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 17) !!}</a>
-                        <a href="{{ $correo }}" class="cv-btn cv-btn--outline-light">Escribir un correo</a>
+                        <a href="{{ route('agendar.mostrar') }}" class="cv-btn cv-btn--outline-light">Prefiero agendar una llamada</a>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!--comun-->
         @if (! $esInicio)
             <section class="cv-section cv-section--alt cv-section--tight" aria-labelledby="mas">
                 <div class="container">
                     <div class="cv-head">
-                        <h2 id="mas">Otros servicios y guías</h2>
+                        <h2 id="mas">Otros servicios</h2>
                     </div>
-                    <ul class="cv-pildoras">
-                        @foreach ($otras as $slug => $otra)
-                            <li><a class="cv-chip" href="{{ url(\App\Support\Paises::ruta($pais['slug'], $slug)) }}">{{ $otra['nombre'] }}</a></li>
+                    <div class="cv-cards">
+                        @foreach (array_slice($otras, 0, 3, true) as $slug => $otra)
+                            <a class="cv-card-soft" href="{{ url(\App\Support\Paises::ruta($pais['slug'], $slug)) }}" style="text-decoration:none;">
+                                <div class="cv-card-soft__icon">{!! $ico($iconosMx[$otra['equivale']] ?? $iconoPagina, 20) !!}</div>
+                                <h3>{{ $otra['nombre'] }}</h3>
+                                <p>{{ $resumenes[$slug] ?? '' }}</p>
+                            </a>
                         @endforeach
-                        @foreach ($guias as $slugGuia => $textoGuia)
-                            <li><a class="cv-chip" href="{{ route('blog.show', $slugGuia) }}">{{ $textoGuia }}</a></li>
-                        @endforeach
-                    </ul>
+                    </div>
                 </div>
             </section>
         @endif
+        <!--/comun-->
     </main>
 
     <div class="cv-bar">
-        <a href="{{ $correo }}" class="cv-bar__icon" aria-label="Escribir un correo a RankPro">{!! $ico($icoCorreo, 18) !!}</a>
+        <a href="tel:+525562230266" class="cv-bar__icon" aria-label="Llamar a RankPro">{!! $ico($icoTel, 18) !!}</a>
+        <a href="{{ $wa }}" class="cv-bar__icon cv-bar__icon--wa" aria-label="Escribir por WhatsApp" target="_blank" rel="noopener nofollow">{!! $ico($icoWa, 18) !!}</a>
         <a href="{{ $wa }}" class="cv-btn cv-btn--primary cv-bar__cta" target="_blank" rel="noopener nofollow">{{ $pagina['cta'] }} {!! $ico($icoFlecha, 16) !!}</a>
     </div>
 

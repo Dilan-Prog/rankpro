@@ -756,6 +756,17 @@
     .cv-steps {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
+    /* Cuatro pasos (páginas de país): 2 x 2 en tableta para no dejar uno suelto. */
+    .cv-steps--4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .cv-steps--4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
 .cv-step__n {
