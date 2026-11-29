@@ -25,6 +25,12 @@ class PaisEspana
             'agencia-seo' => self::seo(),
             'agencia-sem' => self::sem(),
             'gestion-redes-sociales' => self::redes(),
+            // Páginas añadidas tras el piloto, una clase por página en
+            // App\Support\Espana para poder redactarlas en paralelo.
+            'diseno-web' => Espana\DisenoWeb::pagina(),
+            'automatizacion-de-procesos' => Espana\Automatizacion::pagina(),
+            'desarrollo-de-apps' => Espana\Apps::pagina(),
+            'analitica-web' => Espana\Analitica::pagina(),
         ];
     }
 
@@ -35,12 +41,12 @@ class PaisEspana
             'slug' => '',
             'equivale' => '/',
             'nombre' => 'España',
-            'actualizado' => '2026-11-25',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'panel',
             'meta_title' => 'Agencia de Marketing Digital para España | RankPro',
-            'meta_description' => 'Agencia de marketing digital que trabaja en remoto con empresas de España: posicionamiento SEO, campañas SEM y gestión de redes sociales.',
+            'meta_description' => 'Agencia de marketing digital en remoto para España: SEO, campañas SEM, redes sociales, diseño web, apps, automatización y analítica para pymes.',
             'h1' => 'Agencia de marketing digital para empresas de España',
-            'intro' => 'Posicionamiento web, campañas en Google Ads y gestión de redes sociales para pymes españolas. Nuestro equipo está en México y trabaja contigo en remoto.',
+            'intro' => 'Posicionamiento web, Google Ads, redes sociales, diseño web, apps, automatización y analítica para pymes españolas. Nuestro equipo está en México y trabaja contigo en remoto.',
             'cta' => 'Cuéntanos tu caso',
             'mensaje' => 'Hola RankPro, escribo desde España y quiero contaros mi caso.',
             'guias' => [],
@@ -48,11 +54,15 @@ class PaisEspana
                 [
                     'id' => 'servicios',
                     'titulo' => 'En qué podemos ayudarte',
-                    'texto' => ['Empezamos en España con tres servicios. Puedes contratar uno solo o combinarlos si se apoyan entre sí.'],
+                    'texto' => ['Siete servicios que se contratan por separado o juntos, cuando uno refuerza al otro. Si solo necesitas una pieza, empezamos por esa.'],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Que tu web aparezca cuando alguien busca lo que vendes: parte técnica, contenidos y autoridad.', 'ir' => 'agencia-seo', 'enlace' => 'Ver posicionamiento SEO'],
                         ['t' => 'Agencia SEM', 'd' => 'Campañas en Google Ads con la conversión bien medida antes de subir la inversión.', 'ir' => 'agencia-sem', 'enlace' => 'Ver campañas SEM'],
                         ['t' => 'Gestión de redes sociales', 'd' => 'Plan de contenidos, publicación y atención a la comunidad con un criterio claro.', 'ir' => 'gestion-redes-sociales', 'enlace' => 'Ver gestión de redes'],
+                        ['t' => 'Diseño web', 'd' => 'Webs corporativas, tiendas online y desarrollos a medida pensados para captar clientes.', 'ir' => 'diseno-web', 'enlace' => 'Ver diseño web'],
+                        ['t' => 'Desarrollo de apps', 'd' => 'Aplicaciones para tus clientes o para tu equipo, desde la idea hasta su publicación.', 'ir' => 'desarrollo-de-apps', 'enlace' => 'Ver desarrollo de apps'],
+                        ['t' => 'Automatización de procesos', 'd' => 'Flujos con n8n, chatbots de WhatsApp e IA para quitar tareas repetitivas.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Ver automatización'],
+                        ['t' => 'Analítica web', 'd' => 'GA4, Tag Manager y Looker Studio configurados para que puedas fiarte de tus datos.', 'ir' => 'analitica-web', 'enlace' => 'Ver analítica web'],
                     ],
                 ],
                 [
@@ -93,7 +103,7 @@ class PaisEspana
             'faqs' => [
                 ['p' => '¿Tenéis oficina en España?', 'r' => 'No. El equipo está en México y trabaja en remoto con empresas españolas, por videollamada y con seguimiento por escrito.'],
                 ['p' => '¿Cómo se gestiona la diferencia horaria?', 'r' => 'Se acuerda una franja para las reuniones y el resto del trabajo se coordina por escrito, sin depender de coincidir a la misma hora.'],
-                ['p' => '¿Puedo contratar un solo servicio?', 'r' => 'Sí. SEO, SEM y redes sociales se contratan por separado. Si uno depende de otro, te lo explicamos antes.'],
+                ['p' => '¿Puedo contratar un solo servicio?', 'r' => 'Sí. Cada servicio se contrata por separado. Si uno depende de otro, por ejemplo una campaña que necesita medir bien las conversiones, te lo explicamos antes.'],
                 ['p' => '¿Cuánto cuesta trabajar con vosotros?', 'r' => 'Depende del servicio y del alcance. Preparamos el presupuesto después de conocer tu situación.'],
             ],
             'cierre' => [

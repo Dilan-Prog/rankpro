@@ -4,7 +4,8 @@
  * El estado por defecto ("denied" en todo salvo security_storage) ya lo declara
  * components/analytics/gtm.blade.php ANTES de cargar GTM. Este modulo solo se
  * encarga de la decision de la persona: pintar el banner si no hay decision
- * vigente, y actualizar el consentimiento cuando la haya.
+ * vigente, actualizar el consentimiento cuando la haya y volver a abrir el
+ * banner desde el boton «Configurar cookies» del pie.
  *
  * Por que importa para SEO/medicion: sin Consent Mode, quien rechaza cookies
  * desaparece de GA4 por completo. Con Consent Mode, Google recibe pings sin
@@ -32,6 +33,13 @@ const SOLO_NECESARIO = {
     personalization_storage: 'denied',
     security_storage: 'granted',
 };
+
+/**
+ * Cookies que Google escribe en NUESTRO dominio al aceptar (GA4 y Google Ads).
+ * Las de dominios de Google (IDE en doubleclick.net) no se pueden borrar desde
+ * aqui; la politica de cookies lo explica.
+ */
+const COOKIES_DE_MEDICION = /^(_ga|_ga_.+|_gid|_gat.*|_gcl_.+)$/;
 
 const almacenamientoDisponible = () => {
     try {
@@ -67,12 +75,41 @@ const guardarDecision = (estado) => {
     }
 };
 
+/**
+ * Al retirar el consentimiento no basta con dejar de escribir: las cookies que
+ * ya estaban seguirian ahi hasta caducar (hasta 2 anos en _ga). Se borran en el
+ * host actual y en cada dominio padre, porque GA4 las escribe en el dominio
+ * raiz (.rankprosolutions.com.mx) aunque se visite www.
+ */
+const borrarCookiesDeMedicion = () => {
+    const partes = window.location.hostname.split('.');
+    const dominios = [''];
+
+    for (let i = 0; i < partes.length - 1; i += 1) {
+        dominios.push(`; domain=.${partes.slice(i).join('.')}`);
+    }
+
+    document.cookie.split(';').forEach((par) => {
+        const nombre = par.split('=')[0].trim();
+
+        if (COOKIES_DE_MEDICION.test(nombre)) {
+            dominios.forEach((dominio) => {
+                document.cookie = `${nombre}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${dominio}`;
+            });
+        }
+    });
+};
+
 const aplicar = (estado) => {
     // gtag() lo define el bloque inline de gtm.blade.php. Si GTM no esta activo
     // (entorno local, sin GTM_ID) no existe: guardamos la decision igual, para
     // que el banner no reaparezca, pero no hay nada que actualizar.
     if (typeof window.gtag === 'function') {
         window.gtag('consent', 'update', estado);
+    }
+
+    if (estado.analytics_storage !== 'granted') {
+        borrarCookiesDeMedicion();
     }
 
     window.dataLayer = window.dataLayer || [];
@@ -91,14 +128,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const dias = Number(banner.dataset.dias || 180);
 
-    if (decisionVigente(dias)) {
-        return; // Ya decidio y sigue vigente: no molestar.
-    }
-
     // Se muestra con clase, no con display inline, para que el CSS controle la
     // animacion y para que el banner no ocupe espacio en el HTML inicial.
-    banner.classList.add('is-visible');
-    banner.removeAttribute('hidden');
+    const mostrar = () => {
+        banner.removeAttribute('hidden');
+        banner.classList.add('is-visible');
+    };
 
     const cerrar = (estado) => {
         guardarDecision(estado);
@@ -109,4 +144,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     banner.querySelector('[data-cookie-aceptar]')?.addEventListener('click', () => cerrar(TODO_CONCEDIDO));
     banner.querySelector('[data-cookie-rechazar]')?.addEventListener('click', () => cerrar(SOLO_NECESARIO));
+
+    // «Configurar cookies» (pie): reabre el banner aunque haya decision vigente,
+    // para poder retirar el consentimiento con la misma facilidad con que se dio.
+    // El foco va al banner para que teclado y lector de pantalla lleguen a el.
+    document.querySelectorAll('[data-cookie-configurar]').forEach((boton) => {
+        boton.addEventListener('click', () => {
+            mostrar();
+            banner.focus();
+        });
+    });
+
+    if (!decisionVigente(dias)) {
+        mostrar();
+    }
 });

@@ -149,6 +149,32 @@
     color: var(--brand-light);
 }
 
+/* «Configurar cookies»: es un botón (abre el banner, no navega), pero se pinta
+   igual que los enlaces vecinos para que se encuentre donde se espera. */
+.site-footer__cookies {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: 0.8125rem;
+    color: var(--rp-on-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.site-footer__cookies:hover {
+    color: var(--brand-light);
+}
+
+.site-footer__cookies:focus-visible {
+    outline: 2px solid var(--brand-light);
+    outline-offset: 2px;
+}
+
 /* Acordeón: solo con JS (.con-acordeon). Sin él, las columnas salen abiertas y
    los enlaces siempre están en el HTML. */
 @media (max-width: 767px) {

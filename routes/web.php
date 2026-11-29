@@ -151,6 +151,13 @@ Route::get('/blog/{slug}', [BlogController::class, 'show'])
     ->where('slug', '[a-z0-9-]+')
     ->name('blog.show');
 
+// Legales propias de cada país (App\Support\PaisesLegal). Va ANTES del comodín
+// de abajo y restringida a sus slugs: si no, /es-es/aviso-legal llegaría a
+// PaginasController::pais, no estaría en Paises::paginas() y daría 404.
+Route::get('/{pais}/{legal}', [PaginasController::class, 'paisLegal'])
+    ->where(['pais' => \App\Support\PaisesLegal::patronPaises(), 'legal' => \App\Support\PaisesLegal::patronSlugs()])
+    ->name('paises.legal');
+
 // Versiones por país (App\Support\Paises): /es-es, /es-es/agencia-seo... México no lleva prefijo.
 Route::get('/{pais}/{slug?}', [PaginasController::class, 'pais'])
     ->where(['pais' => \App\Support\Paises::patron(), 'slug' => '[a-z-]+'])

@@ -54,7 +54,19 @@
             }
         }
         $footerColumns[2]['links'] = [['label' => 'Nosotros', 'url' => route('nosotros')]];
+
+        // Legales del país (App\Support\PaisesLegal) en vez de las de México:
+        // el aviso de privacidad mexicano (LFPDPPP) no cubre el RGPD ni la LSSI.
+        if (\App\Support\PaisesLegal::tiene($pais['slug'])) {
+            $footerColumns[3]['links'] = \App\Support\PaisesLegal::enlaces($pais['slug']);
+        }
     }
+
+    // «Configurar cookies» vuelve a abrir el banner (modules/consent.js): retirar
+    // el consentimiento debe ser tan fácil como darlo (art. 7.3 RGPD, Guía de
+    // cookies de la AEPD). Misma condición que el banner: sin medición no hay
+    // nada que configurar y el botón no haría nada.
+    $footerConfigurarCookies = \App\Support\Medicion::hayMedicion();
 
     // Selector de país: enlaces normales, sin redirigir por IP.
     $footerPaises = [['label' => 'RankPro México', 'url' => route('home')], ...\App\Support\Paises::enlaces()];
@@ -118,6 +130,9 @@
         <div class="site-footer__bottom-links">
             <a href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp</a>
             <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
+            @if ($footerConfigurarCookies)
+                <button type="button" class="site-footer__cookies" data-cookie-configurar aria-haspopup="dialog">Configurar cookies</button>
+            @endif
         </div>
     </div>
 </footer>

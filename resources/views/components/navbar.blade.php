@@ -62,18 +62,58 @@
         $inicioUrl = url(\App\Support\Paises::ruta($pais['slug']));
         $ctaUrl = 'mailto:administracion@rankprosolutions.com.mx';
         $ctaTexto = 'Escríbenos';
-        $navLinks = [];
+        $inicioPais = url(\App\Support\Paises::ruta($pais['slug']));
 
+        // Los servicios del país van en el megamenú: con siete, en fila
+        // desbordaban la barra a 1280 px. El resumen sale de la tarjeta que
+        // cada servicio tiene en el inicio del país, y el icono, del servicio
+        // mexicano equivalente, para no mantener dos listas.
+        $iconos = [];
+        foreach ($servicios as $s) {
+            $iconos[parse_url($s['url'], PHP_URL_PATH)] = $s;
+        }
+        $resumenes = [];
+        foreach ($pais['paginas']['']['secciones'] ?? [] as $seccion) {
+            foreach ($seccion['tarjetas'] ?? [] as $tarjeta) {
+                if (isset($tarjeta['ir'])) {
+                    $resumenes[$tarjeta['ir']] = $tarjeta['d'];
+                }
+            }
+        }
+
+        $hijosPais = [];
         foreach ($pais['paginas'] as $slugPagina => $p) {
-            $navLinks[] = [
-                'label' => $slugPagina === '' ? 'Inicio' : $p['nombre'],
+            if ($slugPagina === '') {
+                continue;
+            }
+            $mexicano = $iconos[$p['equivale']] ?? [];
+            $hijosPais[] = [
+                'slug' => $slugPagina,
+                'nombre' => $p['nombre'],
+                'resumen' => $resumenes[$slugPagina] ?? '',
+                'icon' => $mexicano['icon'] ?? '',
+                'gradient' => $mexicano['gradient'] ?? '',
                 'url' => url(\App\Support\Paises::ruta($pais['slug'], $slugPagina)),
-                'route' => '',
                 'activo' => ($pagina['slug'] ?? null) === $slugPagina,
             ];
         }
 
-        $navLinks[] = ['label' => 'Blog', 'url' => route('blog.index'), 'route' => 'blog.*'];
+        $navLinks = [
+            ['label' => 'Inicio', 'url' => $inicioPais, 'route' => '', 'activo' => ($pagina['slug'] ?? null) === ''],
+            [
+                'label' => 'Servicios',
+                'url' => $inicioPais.'#servicios',
+                'route' => '',
+                'activo' => in_array(true, array_column($hijosPais, 'activo'), true),
+                'children' => $hijosPais,
+                'children_route' => '',
+                'aside_title' => '¿No sabes por dónde empezar?',
+                'aside_text' => 'Cuéntanos qué vendes y cómo te llegan hoy los clientes, y te decimos qué servicio tiene sentido.',
+                'aside_cta' => ['label' => 'Escríbenos', 'url' => $ctaUrl],
+                'aside_link' => ['label' => 'Ver todos los servicios', 'url' => $inicioPais.'#servicios'],
+            ],
+            ['label' => 'Blog', 'url' => route('blog.index'), 'route' => 'blog.*'],
+        ];
     }
 @endphp
 
@@ -123,8 +163,8 @@
                                         @php
                                             // La ruta de servicio usa {slug} y la de clúster {cluster}:
                                             // se comparan los dos para marcar el elemento activo.
-                                            $esActual = request()->routeIs($link['children_route'])
-                                                && in_array($hijo['slug'], [request()->route('slug'), request()->route('cluster')], true);
+                                            $esActual = $hijo['activo'] ?? (request()->routeIs($link['children_route'])
+                                                && in_array($hijo['slug'], [request()->route('slug'), request()->route('cluster')], true));
                                         @endphp
                                         <li>
                                             <a href="{{ $hijo['url'] }}" class="megamenu__card"
@@ -146,8 +186,9 @@
                                 <div class="megamenu__aside">
                                     <p class="megamenu__aside-title">{{ $link['aside_title'] }}</p>
                                     <p class="megamenu__aside-text">{{ $link['aside_text'] }}</p>
-                                    <a href="{{ route('agendar.mostrar') }}" class="megamenu__aside-cta">
-                                        Agendar diagnóstico
+                                    {{-- Otro país no enlaza a la agenda (escrita para México). --}}
+                                    <a href="{{ $link['aside_cta']['url'] ?? route('agendar.mostrar') }}" class="megamenu__aside-cta">
+                                        {{ $link['aside_cta']['label'] ?? 'Agendar diagnóstico' }}
                                         <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
                                     </a>
                                     <a href="{{ $link['aside_link']['url'] }}" class="megamenu__aside-link">{{ $link['aside_link']['label'] }}</a>
@@ -183,7 +224,7 @@
                      El id se deriva de la etiqueta: Servicios y Blog no pueden
                      compartirlo o getElementById devolvería siempre el primero. --}}
                 <div class="navbar__mobile-group">
-                    <a href="{{ $link['url'] }}" class="navbar__mobile-link navbar__mobile-link--parent" @if (request()->routeIs($link['route'])) aria-current="page" @endif>{{ $link['label'] }}</a>
+                    <a href="{{ $link['url'] }}" class="navbar__mobile-link navbar__mobile-link--parent" @if ($link['activo'] ?? request()->routeIs($link['route'])) aria-current="page" @endif>{{ $link['label'] }}</a>
                     <button type="button"
                             class="navbar__mobile-toggle mobile-submenu-trigger"
                             aria-controls="{{ $submenuId }}"

@@ -43,6 +43,13 @@ class SeoTest extends TestCase
             }
         }
 
+        // Legales propias de cada país: indexables y en el sitemap, como las de México.
+        foreach (\App\Support\PaisesLegal::todos() as $pais => $paginas) {
+            foreach (array_keys($paginas) as $slug) {
+                $urls[] = \App\Support\Paises::ruta($pais, $slug);
+            }
+        }
+
         foreach (array_keys(Servicios::todos()) as $slug) {
             $urls[] = "/servicios/{$slug}";
         }

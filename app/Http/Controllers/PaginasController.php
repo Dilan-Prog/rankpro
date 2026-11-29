@@ -12,6 +12,7 @@ use App\Support\LandingsAutomatizacion;
 use App\Support\LandingsSocial;
 use App\Support\LandingsWeb;
 use App\Support\Paises;
+use App\Support\PaisesLegal;
 use App\Support\Servicios;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\View\View;
@@ -153,6 +154,23 @@ class PaginasController extends Controller
             'pais' => Paises::todos()[$pais],
             'pagina' => $pagina,
             'guias' => $this->guiasDelServicio($pagina),
+        ]);
+    }
+
+    /**
+     * Legal propia de un país. Se pasa `$pais` (no `$pagina`) para que el
+     * encabezado y el pie se pinten en la versión del país sin marcar ninguna
+     * página comercial como activa en el menú.
+     */
+    public function paisLegal(string $pais, string $legal): View
+    {
+        $datos = PaisesLegal::encontrar($pais, $legal);
+
+        abort_if($datos === null, 404);
+
+        return view($datos['vista'], [
+            'pais' => Paises::todos()[$pais],
+            'legal' => $datos,
         ]);
     }
 
