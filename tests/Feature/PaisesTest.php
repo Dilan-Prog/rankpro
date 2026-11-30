@@ -69,7 +69,7 @@ class PaisesTest extends TestCase
 
     public function test_rutas_desconocidas_dan_404_sin_hreflang(): void
     {
-        foreach (['/es-es/no-existe', '/es-co/no-existe', '/es-mx', '/es-ar', '/es-xx/agencia-seo'] as $ruta) {
+        foreach (['/es-es/no-existe', '/es-co/no-existe', '/es-mx', '/es-uy', '/es-xx/agencia-seo'] as $ruta) {
             $this->assertSame([], $this->hreflang($this->get($ruta)->assertNotFound()->getContent()));
         }
     }
