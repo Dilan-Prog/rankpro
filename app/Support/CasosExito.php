@@ -86,7 +86,10 @@ class CasosExito
                     // (ciclo de venta de unos 3 meses).
                     ['valor' => '8.6x', 'label' => 'Retorno de Google Ads, enero a septiembre de 2026', 'fuente' => 'crm'],
                     ['valor' => '$2.2 M', 'label' => 'MXN en ventas de Google Ads, enero a septiembre de 2026', 'fuente' => 'crm'],
-                    ['valor' => '+350', 'label' => 'Clientes cerrados en más de 3 años, aproximado', 'fuente' => 'estimacion'],
+                    // Search Console del 29 de julio de 2025 al 28 de noviembre de 2026 (16
+                    // meses, el máximo que guarda), sumando la tabla por día: 5,482 clics y
+                    // 254,456 impresiones; CTR 2.2 %, posición media 12.1.
+                    ['valor' => '5,482', 'label' => 'Clics orgánicos en 16 meses, de julio de 2025 a noviembre de 2026', 'fuente' => 'gsc'],
                 ],
                 'reto' => [
                     'titulo' => 'Ningún cliente llegaba desde internet',
@@ -103,6 +106,8 @@ class CasosExito
                     ],
                     'seo' => [
                         'Trabajo sostenido durante tres años: el sector industrial tarda en mover posiciones.',
+                        'Catálogo y contenidos que Google muestra en más de 250 mil búsquedas en 16 meses, con una posición media de 12.1.',
+                        'Presencia en las funciones de IA generativa de Google: más de 7,500 impresiones desde mayo de 2026.',
                     ],
                     'ads' => [
                         'Campañas de Google Ads con inversión creciente, sujeta a los resultados medidos.',
@@ -113,10 +118,11 @@ class CasosExito
                 ],
                 'resultados' => [
                     'titulo' => 'Hoy la mayoría de sus clientes nuevos llegan por Google',
-                    'parrafo' => 'De enero a septiembre de 2026, Google Ads generó $2.2 millones en ventas registradas: 8.6 pesos por cada peso invertido. Antes no había CRM, así que lo anterior es una estimación nuestra: unos $6 millones más en ventas y más de 350 clientes cerrados en más de tres años. La inversión fue de unos $100 mil en 2025 y cerca de $300 mil en 2026. En búsqueda, el acumulado llegó a 251 mil impresiones y 5,520 clics (Google Search Console).',
+                    'parrafo' => 'De enero a septiembre de 2026, Google Ads generó $2.2 millones en ventas registradas: 8.6 pesos por cada peso invertido. Antes no había CRM, así que lo anterior es una estimación nuestra: unos $6 millones más en ventas y más de 350 clientes cerrados en más de tres años. La inversión fue de unos $100 mil en 2025 y cerca de $300 mil en 2026. En búsqueda orgánica, de julio de 2025 a noviembre de 2026 sumó 5,482 clics y 254,456 impresiones (CTR del 2.2 %), unos 340 clics al mes de forma sostenida (Google Search Console).',
                     'puntos' => [
                         ['titulo' => '+300 % en clientes potenciales', 'texto' => 'generados digitalmente respecto al arranque del proyecto.'],
                         ['titulo' => 'El canal cambió:', 'texto' => 'de vender solo por cartera a que Google sea la entrada principal.'],
+                        ['titulo' => '+7,500 impresiones en IA generativa:', 'texto' => 'desde mayo de 2026 aparece también en las respuestas con IA de Google.'],
                     ],
                 ],
                 'evolucion' => [],
@@ -143,8 +149,11 @@ class CasosExito
                 'servicios' => ['desarrollo', 'seo', 'ads'],
                 'kpis' => [
                     ['valor' => '10 % → 50 %', 'label' => 'Ocupación sostenida', 'fuente' => 'cliente'],
-                    ['valor' => '1,330', 'label' => 'Impresiones en búsqueda', 'fuente' => 'gsc'],
-                    ['valor' => '3.1 %', 'label' => 'CTR en búsqueda', 'fuente' => 'gsc'],
+                    // Search Console del 12 de julio (primer día con datos) al 28 de noviembre
+                    // de 2026, sumando la tabla por día: 69 clics y 3,847 impresiones; CTR
+                    // 1.8 %, posición media 10.3. Agosto 777 impresiones, noviembre 1,342.
+                    ['valor' => '3,847', 'label' => 'Impresiones en búsqueda, de julio a noviembre de 2026', 'fuente' => 'gsc'],
+                    ['valor' => '+73 %', 'label' => 'Impresiones al mes, de agosto a noviembre de 2026', 'fuente' => 'gsc'],
                 ],
                 'reto' => [
                     'titulo' => 'Un hotel con nueve de cada diez habitaciones vacías',
@@ -159,6 +168,7 @@ class CasosExito
                     ],
                     'seo' => [
                         'Landing de hoteles en Aguascalientes y página propia para la demanda de la Feria de San Marcos, la mayor intención de búsqueda sin explotar.',
+                        'Búsquedas de su marca en las primeras posiciones: «hotel fratelli» tiene una posición media de 2.1.',
                         'Presencia en las funciones de IA generativa de Google: 64 impresiones en el periodo medido.',
                     ],
                     'ads' => [
@@ -167,14 +177,27 @@ class CasosExito
                 ],
                 'resultados' => [
                     'titulo' => 'Cinco de cada diez habitaciones, y se mantiene',
-                    'parrafo' => 'La ocupación subió del 10 % al 50 % y se sostiene constante. En búsqueda orgánica, el hotel pasó de no aparecer a 1,330 impresiones con un CTR del 3.1 % en el periodo medido.',
+                    'parrafo' => 'La ocupación subió del 10 % al 50 % y se sostiene constante. En búsqueda orgánica, de julio a noviembre de 2026 el hotel sumó 3,847 impresiones y 69 clics, con una posición media de 10.3, y sus impresiones mensuales crecieron un 73 % de agosto a noviembre. Las búsquedas de hoteles cerca de la Feria de San Marcos ya lo muestran, por ahora en la segunda página: es el siguiente paso.',
                     'puntos' => [
                         ['titulo' => 'Ocupación estable en 50 %', 'texto' => 'y constante desde que se alcanzó.'],
                         ['titulo' => 'Operación digitalizada:', 'texto' => 'el PMS centraliza reservas y huéspedes; el sitio y los anuncios le traen la demanda.'],
                         ['titulo' => '64 impresiones en IA generativa:', 'texto' => 'el hotel ya aparece en las respuestas con IA de Google.'],
                     ],
                 ],
-                'evolucion' => [],
+                'evolucion' => [
+                    [
+                        'titulo' => 'Impresiones orgánicas por mes',
+                        'subtitulo' => 'Julio (desde el día 12) a noviembre de 2026 (hasta el día 28)',
+                        'fuente' => 'gsc',
+                        'serie' => [
+                            ['label' => 'Jul', 'valor' => '331'],
+                            ['label' => 'Ago', 'valor' => '777'],
+                            ['label' => 'Sep', 'valor' => '584'],
+                            ['label' => 'Oct', 'valor' => '813'],
+                            ['label' => 'Nov', 'valor' => '1,342'],
+                        ],
+                    ],
+                ],
                 'cita' => [
                     'texto' => 'Pasamos de ocupar 1 de cada 10 habitaciones a ocupar 5. El SEO y los Ads nos dieron la visibilidad que nunca habíamos tenido.',
                     'autor' => 'Hotel Fratelli',
@@ -212,6 +235,8 @@ class CasosExito
                     'desarrollo' => [
                         'Sitio propio del hotel con fichas por tipo de habitación y precio "desde" visible.',
                         'Páginas de servicios, estacionamiento, reservaciones y contacto, con la reserva directa por WhatsApp.',
+                        // PageSpeed Insights, ordenador, 30 nov 2026 (captura del dueño).
+                        'Sitio rápido y bien construido según PageSpeed Insights de Google (ordenador, noviembre de 2026): 95 en rendimiento, 93 en accesibilidad, 96 en prácticas recomendadas y 100 en SEO, con el contenido principal cargado en 1.2 segundos.',
                     ],
                     'seo' => [
                         'Página de inicio orientada a las búsquedas de hotel en el Centro de Zacatecas, con preguntas frecuentes.',
@@ -269,6 +294,8 @@ class CasosExito
                         'Sitio y panel de administración a la medida: más de 30 módulos y más de 160 tablas, con ecommerce, servicios, ERP, administración y estadísticas.',
                         'Gestión de cotizaciones integrada, con folio, estado y vigencia por cliente.',
                         'Estructura de datos y marcado preparados para SEO y para los motores de respuesta con IA (AEO), y medición lista para campañas de Google Ads.',
+                        // PageSpeed Insights, ordenador, informe del 30 nov 2026 (0:09).
+                        'Rendimiento medido con PageSpeed Insights de Google (ordenador, noviembre de 2026): 92 en rendimiento, 92 en prácticas recomendadas y 100 en SEO, con el contenido principal cargado en 1.3 segundos pese a su catálogo.',
                     ],
                     'seo' => [
                         'Páginas de servicio por línea de producto: calderas, calentadores y tratamiento de agua, incluido el mantenimiento como página propia.',
@@ -328,6 +355,91 @@ class CasosExito
                 'cta' => [
                     'titulo' => '¿Necesitas más que una página web?',
                     'texto' => 'Si tu operación pide cotizaciones, catálogo y procesos, construimos la plataforma y la hacemos visible en Google y en su IA.',
+                ],
+            ],
+            [
+                'slug' => 'industria-simari',
+                'nombre' => 'Industria Simari',
+                'url' => 'https://industriasimari.com.mx/',
+                'iniciales' => 'IS',
+                'logo' => 'https://industriasimari.com.mx/build/assets/logo_SVG-DFRLlr3G.svg',
+                'sector' => 'industrial',
+                'ubicacion' => 'Aguascalientes, México',
+                'duracion' => null,
+                'titulo' => 'Un sitio nuevo que en ocho meses ya trae clientes industriales desde Google',
+                'resumen' => 'Diseña, instala y mantiene calderas, calentadores y sistemas de tratamiento de agua. Diseño web y SEO orgánico desde marzo de 2026.',
+                'servicios' => ['desarrollo', 'seo'],
+                'kpis' => [
+                    // Search Console del 26 de marzo (primer día con datos) al 28 de
+                    // noviembre de 2026, sumando la tabla por día: 172 clics y 6,667
+                    // impresiones; CTR 2.6 %, posición media 17. Abril 352 impresiones,
+                    // octubre 1,095.
+                    ['valor' => '172', 'label' => 'Clics orgánicos de marzo a noviembre de 2026', 'fuente' => 'gsc'],
+                    ['valor' => '6,667', 'label' => 'Impresiones en Google en el mismo periodo', 'fuente' => 'gsc'],
+                    ['valor' => '×3', 'label' => 'Impresiones al mes, de abril a octubre de 2026', 'fuente' => 'gsc'],
+                ],
+                'reto' => [
+                    'titulo' => 'Que lo encontraran quienes buscan proveedor',
+                    'parrafos' => [
+                        'Una empresa con muchas líneas de trabajo —calderas, calentadores solares, refacciones, tratamiento de agua, mantenimiento de chillers, calibración— necesitaba que cada una apareciera cuando una planta busca proveedor en Google, y no solo cuando ya conocían su nombre.',
+                    ],
+                ],
+                'solucion' => [
+                    'desarrollo' => [
+                        'Sitio nuevo con una página por producto y por servicio: calderas, calentadores solares, instrumentación, refacciones y tratamiento de agua, y nueve servicios con URL propia.',
+                        'Sección propia para la línea de equipos Masstercal y Rinnai que distribuye.',
+                    ],
+                    'seo' => [
+                        'Estructura pensada para búsquedas de servicio industrial: mantenimiento, desincrustación de calderas, calibración, chillers o ingeniería hidráulica.',
+                        'Contenido por sector atendido: industrial, alimentario, hotelero y metalmecánico.',
+                    ],
+                    'ads' => null,
+                    'automatizacion' => null,
+                ],
+                'resultados' => [
+                    'titulo' => 'Clientes industriales que llegan por el sitio',
+                    'parrafo' => 'Desde su lanzamiento en marzo de 2026, el sitio suma 172 clics y 6,667 impresiones orgánicas, con un CTR del 2.6 %. Las impresiones mensuales se triplicaron de abril a octubre y en los últimos tres meses llegaron 80 clics, frente a 59 en los tres anteriores. El cliente nos confirma que por el sitio ya llegaron clientes industriales valiosos.',
+                    'puntos' => [
+                        ['titulo' => 'De 352 a 1,095 impresiones al mes', 'texto' => 'entre abril y octubre de 2026.'],
+                        ['titulo' => 'Una URL por servicio:', 'texto' => 'cada línea de negocio compite por sus propias búsquedas.'],
+                    ],
+                ],
+                'evolucion' => [
+                    [
+                        'titulo' => 'Impresiones orgánicas por mes',
+                        'subtitulo' => 'Abril a noviembre de 2026 (noviembre hasta el día 28)',
+                        'fuente' => 'gsc',
+                        'serie' => [
+                            ['label' => 'Abr', 'valor' => '352'],
+                            ['label' => 'May', 'valor' => '420'],
+                            ['label' => 'Jun', 'valor' => '481'],
+                            ['label' => 'Jul', 'valor' => '950'],
+                            ['label' => 'Ago', 'valor' => '1,397'],
+                            ['label' => 'Sep', 'valor' => '1,053'],
+                            ['label' => 'Oct', 'valor' => '1,095'],
+                            ['label' => 'Nov', 'valor' => '917'],
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Clics orgánicos por mes',
+                        'subtitulo' => 'Abril a noviembre de 2026 (noviembre hasta el día 28)',
+                        'fuente' => 'gsc',
+                        'serie' => [
+                            ['label' => 'Abr', 'valor' => '18'],
+                            ['label' => 'May', 'valor' => '14'],
+                            ['label' => 'Jun', 'valor' => '16'],
+                            ['label' => 'Jul', 'valor' => '18'],
+                            ['label' => 'Ago', 'valor' => '26'],
+                            ['label' => 'Sep', 'valor' => '23'],
+                            ['label' => 'Oct', 'valor' => '36'],
+                            ['label' => 'Nov', 'valor' => '20'],
+                        ],
+                    ],
+                ],
+                'cita' => null,
+                'cta' => [
+                    'titulo' => '¿Tus servicios industriales no aparecen en Google?',
+                    'texto' => 'Revisamos contigo qué buscan las plantas de tu región y qué páginas te faltan para aparecer.',
                 ],
             ],
         ];

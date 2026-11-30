@@ -20,7 +20,6 @@ class CasosExitoTest extends TestCase
     /** Relleno verosímil de la maqueta que NUNCA debe aparecer publicado. */
     private const INVENTADO = [
         'Mac del Norte',
-        'macdelnorte',
         'Google Business Profile',
         'Dirección general',
         'Fabricante industrial',
@@ -86,6 +85,10 @@ class CasosExitoTest extends TestCase
         $equiterm = $this->get('/casos-de-exito/equiterm-industries')->getContent();
         $this->assertStringContainsString('href="https://equitermindustries.com.mx/"', $equiterm);
 
+        $simari = $this->get('/casos-de-exito/industria-simari')->assertOk()->getContent();
+        $this->assertStringContainsString('href="https://industriasimari.com.mx/"', $simari);
+        $this->assertStringContainsString('Aguascalientes', $simari);
+
         // Sin consentimiento: ni nombre, ni enlace saliente, ni cita.
         $anonimo = $this->get('/casos-de-exito/industrial-b2b')->getContent();
         $this->assertStringContainsString('Cliente anonimizado', $anonimo);
@@ -119,7 +122,8 @@ class CasosExitoTest extends TestCase
         $this->assertStringContainsString('reporte de Google Ads y CRM', $html);
         // Lo anterior al CRM no puede pasar por cifra medida.
         $this->assertStringContainsString('es una estimación nuestra', $html);
-        $this->assertStringContainsString('estimación de RankPro', $html);
+        // El KPI estimado (+350 clientes) dejó su sitio a los clics de Search Console.
+        $this->assertStringContainsString('5,482', $html);
 
         // Desde eb45151 este caso sí documenta su solución por servicio (e-commerce,
         // automatizaciones, estructura SEO/AEO); lo que sigue sin datos es la

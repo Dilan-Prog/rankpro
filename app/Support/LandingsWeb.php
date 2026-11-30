@@ -962,7 +962,7 @@ class LandingsWeb
                     'titulo' => 'Resultados publicados y qué demuestra cada uno',
                     'texto' => 'El del hotel se incluye solo por su posicionamiento; los otros dos son de otros giros.',
                     'puntos' => [
-                        ['slug' => 'hotel-fratelli', 't' => 'Hotel Fratelli: resultado en búsqueda', 'd' => 'Con SEO pasó de no aparecer a 1,330 impresiones y un CTR de 3.1 % en el periodo medido. Fuente: Google Search Console.'],
+                        ['slug' => 'hotel-fratelli', 't' => 'Hotel Fratelli: resultado en búsqueda', 'd' => 'Con SEO sumó 3,847 impresiones de julio a noviembre de 2026, y su marca sale en la posición 2.1. Fuente: Google Search Console.'],
                         ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries: desarrollo a la medida', 'd' => 'De 755 a 12,262 impresiones al mes entre junio y noviembre de 2026; su base era pequeña. Lo registra Search Console.'],
                         ['slug' => 'industrial-b2b', 't' => 'Industrial B2B: anuncios, sin revelar el nombre', 'd' => 'Google Ads le devolvió 8.6x de enero a septiembre de 2026. Consta en el reporte y en su CRM.'],
                     ],
