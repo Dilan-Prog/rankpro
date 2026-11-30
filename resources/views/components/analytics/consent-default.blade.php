@@ -32,4 +32,11 @@
     // la persona aun no haya decidido.
     gtag('set', 'ads_data_redaction', true);
     gtag('set', 'url_passthrough', true);
+
+    // Version del sitio ('mx', 'es', 'co'...): todos los eventos la llevan como
+    // version_pais para separar paises en GA4 sin filtrar por ruta. Va aqui, antes
+    // de cargar GTM, para que el primer page_view ya la tenga. En GTM se lee con
+    // la variable de capa de datos `version_pais`; en modo gtag la aplica el set.
+    dataLayer.push({ version_pais: @json(\App\Support\Paises::versionMedicion($pais ?? null)) });
+    gtag('set', { version_pais: @json(\App\Support\Paises::versionMedicion($pais ?? null)) });
 </script>

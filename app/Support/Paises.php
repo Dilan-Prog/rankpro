@@ -112,6 +112,21 @@ class Paises
         return str_replace('*', '', $texto);
     }
 
+    /**
+     * Código de la versión del sitio para la analítica: 'mx', 'es', 'co'…
+     *
+     * Viaja como parámetro `version_pais` en todos los eventos de GA4
+     * (components/analytics/consent-default). Sale del país que el servidor ya
+     * está pintando y no de la URL: México no lleva prefijo, y deducirlo con
+     * expresiones regulares en cada reporte se rompe en silencio al sumar un país.
+     *
+     * @param  array<string, mixed>|null  $pais  El de todos(), o null en las páginas de México.
+     */
+    public static function versionMedicion(?array $pais): string
+    {
+        return isset($pais['codigo']) ? strtolower($pais['codigo']) : 'mx';
+    }
+
     /** Expresión para restringir la ruta: solo países dados de alta. */
     public static function patron(): string
     {

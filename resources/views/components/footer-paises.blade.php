@@ -12,6 +12,8 @@
     - En teléfono cada país es un desplegable del mismo acordeón que las
       columnas del pie (clase .site-footer__col, modules/footer-acordeon.js).
     - Dar de alta un país en App\Support\Paises lo añade aquí solo.
+    - El WhatsApp de cada columna lleva data-ubicacion="footer-pais-{mx|es|co…}"
+      para saber desde qué columna escribieron (analytics.js).
     Estilos en resources/css/web/components/footer.css (.site-footer__paises).
 --}}
 @php
@@ -21,6 +23,7 @@
         'url' => route('home'),
         'lugar' => 'Cuernavaca, Morelos',
         'actual' => ! isset($pais),
+        'version' => \App\Support\Paises::versionMedicion(null),
     ]];
     foreach (\App\Support\Paises::todos() as $slugPais => $datosPais) {
         $footerPaises[] = [
@@ -29,6 +32,7 @@
             'url' => url(\App\Support\Paises::ruta($slugPais)),
             'lugar' => 'Atención en remoto desde México',
             'actual' => ($pais['slug'] ?? null) === $slugPais,
+            'version' => \App\Support\Paises::versionMedicion($datosPais),
         ];
     }
     $icoPie = [
@@ -65,7 +69,9 @@
                     </li>
                     <li>
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{!! $icoPie['wa'] !!}</svg>
-                        <a data-ubicacion="footer" href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp +52 55 6223 0266</a>
+                        {{-- footer-pais-{version}: dice qué columna se tocó; la página
+                             donde estaba la persona ya la da version_pais. --}}
+                        <a data-ubicacion="footer-pais-{{ $fp['version'] }}" href="https://wa.me/525562230266" target="_blank" rel="noopener nofollow">WhatsApp +52 55 6223 0266</a>
                     </li>
                     <li>
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{!! $icoPie['lugar'] !!}</svg>
