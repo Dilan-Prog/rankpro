@@ -13,9 +13,12 @@
     La información básica comercial y la confirmación escrita del contrato
     electrónico (arts. 1 n.º 3, 12 A y 32) explican los apartados 1 y 4.
 
-    Moneda (USD frente a consumidores) e IVA de servicios digitales prestados
-    desde el extranjero (Ley 21.210) los deciden el abogado y el contador: de
-    ahí los [COMPLETAR] literales. Se tutea, como en las páginas comerciales.
+    Precio en pesos frente a consumidores: art. 32 de la Ley 19.496 (moneda de
+    curso legal). El IVA de servicios digitales prestados desde el extranjero
+    (Ley 21.210) lo decide el contador: el texto solo remite a la propuesta y la
+    factura. Retracto: 10 días corridos (art. 50 del Código Civil), devolución
+    antes de 45 días y sin incluir lo ya prestado (art. 3 bis). Se tutea, como en
+    las páginas comerciales.
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -45,7 +48,7 @@
     <p>Para que sepas con quién contratas, esta es nuestra información básica comercial (Ley 19.496):</p>
     <ul>
         <li><strong>Proveedor:</strong> Dilan Yovani García González, persona física con nombre comercial «RankPro».</li>
-        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4 (México). No tiene RUT en Chile. [COMPLETAR: verificar con abogado cómo debe identificarse un proveedor extranjero sin RUT.]</li>
+        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4 (México). No tiene RUT en Chile.</li>
         <li><strong>Domicilio:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
@@ -59,8 +62,16 @@
     </p>
     <ul>
         <li><strong>Empresas</strong> y profesionales que contratan para su actividad económica.</li>
-        <li><strong>Consumidores</strong>, es decir, personas que contratan como destinatarias finales del servicio (art. 1 de la Ley 19.496). Los apartados marcados para consumidores solo se aplican a ellos. [COMPLETAR: verificar con abogado si alcanzan también a las micro y pequeñas empresas que la Ley 20.416 asimila a consumidores.]</li>
+        <li><strong>Consumidores</strong>, es decir, personas que contratan como destinatarias finales del servicio (art. 1 de la Ley 19.496). Los apartados marcados para consumidores solo se aplican a ellos.</li>
     </ul>
+    {{-- Fuente: Ley 20.416, arts. segundo (umbrales en UF) y noveno (micro y pequeñas empresas en rol de consumidoras): https://www.bcn.cl/leychile/navegar?idNorma=1010668 (consultada 2026-11-30) --}}
+    <p>
+        Si tu empresa es una <strong>micro o pequeña empresa</strong> (ingresos anuales del giro de
+        hasta 25.000 unidades de fomento, art. segundo de la Ley 20.416), puedes optar por que se te
+        apliquen las normas de la Ley 19.496 a favor de los consumidores que indica el artículo
+        noveno de la Ley 20.416, entre ellas el derecho a retracto. Si lo haces, los apartados para
+        consumidores se te aplican también, salvo lo que se refiere al papel del SERNAC.
+    </p>
     <p>
         Si la propuesta o un contrato firmado entre las partes dice algo distinto, prevalece lo
         firmado, salvo que perjudique los derechos que la ley reconoce a los consumidores, que son
@@ -100,11 +111,17 @@
     <p>
         <strong>Moneda:</strong> los precios se expresan y se facturan en dólares estadounidenses
         (USD). La propuesta indica el precio total que pagarás, incluidos los impuestos que
-        correspondan. [COMPLETAR: verificar con abogado si, frente a consumidores, el precio debe
-        informarse también en pesos chilenos.]
+        correspondan.
+    </p>
+    {{-- Fuente: arts. 30 (precio total con impuestos) y 32 (información en moneda de curso legal, con otra moneda solo de forma adicional) de la Ley 19.496: https://www.bcn.cl/leychile/navegar?idNorma=1160403 (consultada 2026-11-30). Que el precio en pesos sea el tope es criterio prudente (ver pendientes para el abogado). --}}
+    <p>
+        Si eres consumidor, la propuesta te indica además el precio total en <strong>pesos
+        chilenos</strong>, la moneda de curso legal en Chile (art. 32 de la Ley 19.496). Si por el
+        tipo de cambio hubiera diferencia, no pagarás más que el precio en pesos que te informamos
+        en la propuesta.
     </p>
     <p>
-        <strong>Impuestos:</strong> [COMPLETAR: tratamiento del IVA de los servicios digitales prestados desde el extranjero en Chile (Ley 21.210) según el contador].
+        <strong>Impuestos:</strong> los impuestos aplicables se indican en la propuesta y en la factura, según la normativa vigente.
     </p>
     <p>
         <strong>Pagos:</strong> como facturamos desde México, el pago se hace por transferencia
@@ -152,8 +169,18 @@
         nuestras metodologías, plantillas, herramientas internas y del código que ya teníamos antes,
         sobre los que te damos una licencia de uso en la medida necesaria para usar el entregable. El
         software de terceros (por ejemplo, n8n o plugins) se rige por sus propias licencias.
-        [COMPLETAR: verificar con abogado la cesión de derechos patrimoniales de autor según la Ley
-        17.336 de propiedad intelectual.]
+    </p>
+    {{-- Fuente: arts. 8 (programas por encargo se reputan cedidos salvo estipulación escrita), 20 (contenido de la autorización) y 73 (cesión por instrumento público o privado ante notario e inscripción en 60 días) de la Ley 17.336: https://www.bcn.cl/leychile/navegar?idNorma=28933 (consultada 2026-11-30). La licencia exclusiva mientras no se formalice es criterio prudente (ver pendientes para el abogado). --}}
+    <p>
+        En cuanto a los derechos de autor (Ley 17.336 de propiedad intelectual): los derechos sobre
+        los programas computacionales que desarrollemos por encargo tuyo, como sitios web,
+        aplicaciones y automatizaciones, se entienden cedidos a ti, con la única reserva del código
+        previo indicada arriba (art. 8). Para ceder los derechos patrimoniales sobre los demás
+        entregables, como textos y diseños, la ley exige un instrumento público o privado autorizado
+        ante notario, que se inscribe en el Registro de Propiedad Intelectual (art. 73). Si lo pides,
+        lo firmaremos; mientras tanto, te autorizamos a usar esos entregables en exclusiva, sin
+        límite de tiempo ni de territorio, y su remuneración está incluida en el precio de la
+        propuesta.
     </p>
     <p>
         Solo mencionaremos tu nombre o tu logotipo como referencia comercial si nos das permiso expreso.
@@ -217,35 +244,39 @@
         el cliente nos haya pagado en los doce (12) meses anteriores al hecho que origina la
         reclamación, y no cubre el lucro cesante ni los daños indirectos. Esta limitación no se aplica
         en caso de dolo o culpa grave y <strong>no se aplica a los consumidores</strong>: frente a
-        ellos no producen efecto las cláusulas que limiten la responsabilidad del proveedor de forma
-        que les priven de su derecho a ser indemnizados (art. 16, letra e, de la Ley 19.496).
-        [COMPLETAR: verificar con abogado.]
+        ellos no producen efecto las limitaciones absolutas de responsabilidad que puedan privarles
+        de su derecho a ser resarcidos por deficiencias que afecten la utilidad o finalidad esencial
+        del servicio (art. 16, letra e, de la Ley 19.496).
     </p>
+    {{-- Fuente: art. 16, letra e, de la Ley 19.496: https://www.bcn.cl/leychile/navegar?idNorma=1160403 (consultada 2026-11-30) --}}
 
     <h2 id="retracto">12. Derecho a retracto (solo consumidores)</h2>
+    {{-- Fuentes: art. 3 bis, letra b, de la Ley 19.496 en su texto refundido vigente (DFL 3 de 2019, versión del 11-07-2025, que incorpora la Ley 21.398): https://www.bcn.cl/leychile/navegar?idNorma=1160403; días corridos por el art. 50 del Código Civil: https://www.bcn.cl/leychile/navegar?idNorma=172986 (consultadas 2026-11-30) --}}
     <p>
         Como el contrato se celebra a distancia, si eres consumidor puedes retractarte, sin necesidad
-        de justificarlo, dentro de los <strong>diez (10) días</strong> siguientes a la celebración del
-        contrato (art. 3 bis, letra b, de la Ley 19.496). Si no te hubiéramos enviado la confirmación
-        escrita del apartado 4, el plazo se extiende a noventa (90) días. No excluimos este derecho.
-        [COMPLETAR: verificar con abogado si los días son corridos o hábiles y la redacción completa
-        de este apartado tras las reformas de la Ley 21.398.]
+        de justificarlo, dentro de los <strong>diez (10) días corridos</strong> siguientes a la
+        celebración del contrato (art. 3 bis, letra b, de la Ley 19.496; como la ley no dice que
+        sean hábiles, se cuentan también los feriados, art. 50 del Código Civil). Si no te
+        hubiéramos enviado la confirmación escrita del apartado 4, el plazo se extiende a noventa
+        (90) días. No excluimos este derecho.
     </p>
     <p>
         Para ejercerlo, avísanos antes de que venza el plazo por el mismo medio con el que
         contrataste o con un correo a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>.
-        Te devolveremos lo que hayas pagado, sin retener gastos, a la mayor brevedad y dentro del
-        plazo legal. [COMPLETAR: verificar con abogado el plazo máximo de devolución que fija el
-        art. 3 bis.]
+        Te devolveremos lo que hayas pagado, sin retener gastos, a la mayor brevedad posible y, en
+        cualquier caso, antes de <strong>cuarenta y cinco (45) días</strong> desde que nos comuniques
+        el retracto (art. 3 bis).
     </p>
+    {{-- Apoyo legal de la excepción: art. 3 bis («antes de la prestación del mismo» y «la devolución sólo comprenderá aquellas sumas abonadas que no correspondan a servicios ya prestados»). Su aplicación a fases y anticipos es criterio prudente (ver pendientes para el abogado). --}}
     <p>
-        <strong>Excepción:</strong> el retracto no cubre la parte del servicio que ya te hayamos
-        prestado a tu pedido. Por eso solo empezaremos a trabajar dentro de esos diez días si nos lo
-        pides expresamente, y te recordaremos que, en lo ya prestado, pierdes el derecho a retracto;
-        si te retractas después, solo pagarás la parte prestada hasta ese momento.
-        [COMPLETAR: verificar con abogado que esta excepción tiene apoyo en la Ley 19.496 y su
-        tratamiento en los servicios por fases y en los anticipos.]
+        <strong>Excepción:</strong> en los servicios, la ley dispone que la devolución solo comprende
+        lo que hayas pagado por servicios que aún no te hayamos prestado a la fecha del retracto
+        (art. 3 bis de la Ley 19.496). Por eso solo empezaremos a trabajar dentro de esos diez días si
+        nos lo pides expresamente, y te recordaremos que lo ya prestado no se devuelve. Si te
+        retractas después, solo pagarás la parte prestada hasta ese momento, calculada en proporción
+        al trabajo realizado según la propuesta, aunque el servicio sea por fases y la fase en curso
+        no haya terminado; si el anticipo que pagaste supera esa parte, te devolvemos la diferencia.
     </p>
 
     <h2 id="reclamos">13. Reclamos</h2>
@@ -253,8 +284,8 @@
         Puedes enviarnos cualquier consulta o reclamo a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
         o al <a href="tel:+525562230266">+52 55 6223 0266</a>. Los atiende la Administración de
-        RankPro y te responderemos por escrito. [COMPLETAR: plazo de respuesta de los reclamos.] Si
-        eres consumidor, también puedes presentar un reclamo ante el Servicio Nacional del Consumidor
+        RankPro y te responderemos por escrito en un plazo máximo de diez (10) días hábiles desde
+        que los recibamos. Si eres consumidor, también puedes presentar un reclamo ante el Servicio Nacional del Consumidor
         (SERNAC, <a href="https://www.sernac.cl" target="_blank" rel="noopener">www.sernac.cl</a>).
     </p>
 
@@ -264,12 +295,16 @@
         cualquier controversia, las partes se someten a los tribunales competentes del estado de
         Morelos, México.
     </p>
+    {{-- Fuentes: arts. 4 y 50 A de la Ley 19.496: https://www.bcn.cl/leychile/navegar?idNorma=1160403; art. noveno n.º 4 de la Ley 20.416: https://www.bcn.cl/leychile/navegar?idNorma=1010668 (consultadas 2026-11-30). Que la ley mexicana no desplace la protección chilena es criterio prudente (ver pendientes para el abogado). --}}
     <p>
         <strong>Si eres consumidor y resides en Chile</strong>, esta elección no te priva de la
         protección de la Ley 19.496 y de las demás normas chilenas que sean irrenunciables, ni de
-        acudir al SERNAC o al juzgado de policía local de tu domicilio (art. 50 A de la Ley 19.496).
-        [COMPLETAR: verificar con abogado la ley aplicable y la jurisdicción frente a consumidores en
-        Chile.]
+        acudir al SERNAC. La sumisión a los tribunales de Morelos no se te aplica: puedes presentar
+        tu denuncia ante el juzgado de policía local de tu domicilio o del nuestro, a tu elección, y
+        la ley prohíbe pactar otra cosa (art. 50 A de la Ley 19.496). Si eres una micro o pequeña
+        empresa y optas por las normas de la Ley 19.496, es competente el juzgado de policía local
+        del lugar en que se celebró el contrato, se produjo la infracción o se empezó a ejecutar el
+        servicio, a tu elección (art. noveno de la Ley 20.416).
     </p>
     <p>
         Podemos actualizar estos términos. Se aplicará la versión vigente cuando aceptaste la

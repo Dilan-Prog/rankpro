@@ -16,9 +16,12 @@
     enlaza, para no tener dos textos que se desfasen.
 
     El CCyC no excluye de la revocación los servicios ya empezados (a diferencia
-    de España o Colombia): cómo se liquida lo ya prestado queda en [COMPLETAR].
-    IVA de servicios digitales prestados desde el exterior y moneda de los
-    precios a consumidores: los decide el contador/abogado.
+    de España o Colombia, art. 1116): se aplica el criterio más protector, que
+    es devolver todo sin descontar lo ya prestado, igual que en la página del
+    botón. Lo confirma el abogado (ver pendientes-es-ar).
+    Moneda: la Res. 4/2025 SIyC permite a los servicios prestados desde el
+    exterior exhibir el precio en USD (art. 2 inc. h). Impuestos: frase neutra
+    hasta que decida el contador.
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -48,7 +51,7 @@
     <h2 id="proveedor">1. Identificación del proveedor</h2>
     <ul>
         <li><strong>Titular:</strong> Dilan Yovani García González, persona física, con el nombre comercial «RankPro».</li>
-        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4 (México). No tiene CUIT en Argentina. [COMPLETAR: verificar con abogado cómo debe identificarse un proveedor extranjero sin CUIT.]</li>
+        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4 (México). No está inscripto en Argentina, por lo que no tiene CUIT; se identifica con su RFC mexicano, su nombre completo y su domicilio en México.</li>
         <li><strong>Domicilio:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
@@ -105,12 +108,16 @@
     <h2 id="precios">5. Precios, impuestos y pagos</h2>
     <p>
         <strong>Moneda:</strong> los precios se expresan y se facturan en dólares estadounidenses
-        (USD). La propuesta indica el precio total que vas a pagar. [COMPLETAR: verificar con abogado
-        si, frente a consumidores, el precio debe informarse también en pesos argentinos.]
+        (USD), como permite la normativa de exhibición de precios para los servicios que se prestan
+        desde el exterior (art. 2, inciso h, de la Resolución 4/2025 de la Secretaría de Industria y
+        Comercio). La propuesta indica el precio total que vas a pagar. Si sos consumidor y nos lo
+        pedís, te indicamos también una referencia en pesos argentinos.
     </p>
+    {{-- Fuente: Res. 4/2025 SIyC, art. 2 inc. a) (pesos) e inc. h) (servicios prestados desde, hacia y en el exterior: USD); deroga la Res. 7/2002 (art. 6) https://www.boletinoficial.gob.ar/detalleAviso/primera/319787/20250117 (consultada 2026-11-30) --}}
     <p>
-        <strong>Impuestos:</strong> [COMPLETAR: tratamiento del IVA sobre servicios digitales prestados
-        desde el exterior y de las percepciones que aplique tu banco o tarjeta, según el contador].
+        <strong>Impuestos:</strong> los impuestos y percepciones aplicables se indican en la propuesta
+        y en la factura, según la normativa vigente. Las percepciones que aplique tu banco o la
+        emisora de tu tarjeta al pagar al exterior no dependen de RankPro.
     </p>
     <p>
         <strong>Pagos:</strong> como facturamos desde México, el pago se hace por transferencia
@@ -158,9 +165,16 @@
         nuestras metodologías, plantillas, herramientas internas y del código que ya teníamos antes,
         sobre los que te damos una licencia de uso en la medida necesaria para usar el entregable. El
         software de terceros (por ejemplo, n8n o plugins) se rige por sus propias licencias.
-        [COMPLETAR: verificar con abogado la cesión de derechos de autor según la Ley 11.723 de
-        Propiedad Intelectual.]
     </p>
+    <p>
+        La Ley 11.723 de Propiedad Intelectual protege también los programas de computación y exige
+        que la cesión de una obra se inscriba en el Registro Nacional de Propiedad Intelectual para
+        que tenga validez (arts. 1 y 53). Por eso, una vez pagado el entregable, si querés que te
+        cedamos formalmente los derechos patrimoniales sobre él (por ejemplo, para inscribirlo), te
+        firmamos sin costo el documento de cesión. El autor conserva siempre el derecho a que se
+        respete la integridad de la obra y a figurar como tal (art. 52).
+    </p>
+    {{-- Fuente: Ley 11.723, arts. 1, 51, 52 y 53 http://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/42755/texact.htm (consultada 2026-11-30) --}}
     <p>
         Solo vamos a mencionar tu nombre o tu logotipo como referencia comercial si nos das permiso expreso.
     </p>
@@ -202,9 +216,10 @@
         contrataste (por ejemplo, respondiendo al correo con el que aceptaste la propuesta) o
         escribiendo a <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>,
         y te vamos a mandar sin cargo una constancia de la baja dentro de las setenta y dos (72) horas
-        de recibido el pedido (art. 10 ter de la Ley 24.240). [COMPLETAR: verificar con abogado si,
-        además, el sitio debe tener un «botón de baja» propio.]
+        de recibido el pedido (art. 10 ter de la Ley 24.240). Para pedir la baja no tenés que
+        registrarte ni hacer ningún otro trámite.
     </p>
+    {{-- Fuente: art. 10 ter Ley 24.240 http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm . El «botón de baja» obligatorio (Res. 316/2018, texto de la Res. 271/2020) solo alcanza a los sectores de su Anexo (telefonía, internet, TV paga, prepagas, suscripciones a diarios y bases de datos, gimnasios, etc., más los añadidos por las Disp. 184/2020 y 745/2021); el marketing digital no figura: https://www.argentina.gob.ar/normativa/nacional/norma-341935/texto , https://www.argentina.gob.ar/normativa/nacional/norma-343956/texto , https://www.argentina.gob.ar/normativa/nacional/norma-355995/texto (consultadas 2026-11-30) --}}
     <p>
         Cualquiera de las partes puede terminar el contrato si la otra incumple sus obligaciones y no
         lo corrige en el plazo indicado en la propuesta, de entre treinta (30) y sesenta (60) días
@@ -230,9 +245,9 @@
         el cliente nos haya pagado en los doce (12) meses anteriores al hecho que origina el reclamo, y
         no cubre el lucro cesante ni los daños indirectos. Esta limitación no se aplica en caso de dolo
         o culpa grave y <strong>no se aplica a los consumidores</strong>: las cláusulas que limiten la
-        responsabilidad por daños frente a ellos se tienen por no escritas (art. 37 de la Ley 24.240).
-        [COMPLETAR: verificar con abogado.]
+        responsabilidad por daños frente a ellos se tienen por no convenidas (art. 37 de la Ley 24.240).
     </p>
+    {{-- Fuente: art. 37 Ley 24.240 («se tendrán por no convenidas» las cláusulas que «limiten la responsabilidad por daños») http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm (consultada 2026-11-30) --}}
 
     <h2 id="revocacion">12. Revocación de la aceptación (solo consumidores)</h2>
     <p>
@@ -248,10 +263,9 @@
     </p>
     <p>
         <strong>Servicios ya prestados:</strong> solo vamos a empezar a trabajar dentro de esos diez
-        días si nos lo pedís expresamente. [COMPLETAR: verificar con abogado si, cuando el consumidor
-        pidió empezar antes y revoca dentro del plazo, puede cobrarse la parte del servicio ya
-        prestada, dado que el Código Civil y Comercial no excluye expresamente los servicios ya
-        empezados (art. 1116).]
+        días si nos lo pedís expresamente. Aunque nos hayas pedido empezar antes, si revocás dentro
+        del plazo te devolvemos todo lo que pagaste, sin descontar el trabajo ya hecho (arts. 1115 y
+        1116 del Código Civil y Comercial).
     </p>
 
     <h2 id="reclamos">13. Consultas y reclamos</h2>
@@ -259,12 +273,13 @@
         Podés mandarnos cualquier consulta o reclamo a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
         o al <a href="tel:+525562230266">+52 55 6223 0266</a>. Las atiende la Administración de
-        RankPro y te respondemos por escrito. [COMPLETAR: plazo de respuesta de los reclamos.] Si sos
-        consumidor, también podés acudir a la autoridad de defensa del consumidor de tu jurisdicción o
-        a la Ventanilla Única Federal de Defensa del Consumidor
-        (<a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor" target="_blank" rel="noopener">www.argentina.gob.ar/produccion/defensadelconsumidor</a>).
-        [COMPLETAR: verificar con abogado el enlace y el organismo vigentes.]
+        RankPro y te respondemos por escrito dentro de los diez (10) días corridos desde que lo
+        recibimos. Si sos consumidor, también podés acudir a la autoridad de defensa del consumidor de
+        tu jurisdicción o iniciar un reclamo en línea en la Ventanilla Federal Única de Defensa del
+        Consumidor, que lo deriva al organismo que corresponda
+        (<a href="https://www.argentina.gob.ar/servicio/iniciar-un-reclamo-ante-defensa-del-consumidor" target="_blank" rel="noopener">www.argentina.gob.ar/servicio/iniciar-un-reclamo-ante-defensa-del-consumidor</a>).
     </p>
+    {{-- Fuente: https://www.argentina.gob.ar/servicio/iniciar-un-reclamo-ante-defensa-del-consumidor y https://www.argentina.gob.ar/produccion/defensadelconsumidor (consultadas 2026-11-30). El plazo de 10 días corridos para responder es un compromiso propio (la Ley 24.240 no fija uno general): ver pendientes-es-ar. --}}
 
     <h2 id="ley">14. Ley aplicable y tribunales</h2>
     <p>
@@ -275,11 +290,14 @@
     <p>
         <strong>Si sos consumidor y residís en Argentina</strong>, esta elección no te priva de la
         protección de la Ley 24.240 y de las demás normas argentinas de defensa del consumidor, que
-        son de orden público (art. 65), ni de demandar ante los tribunales de tu domicilio: frente al
-        consumidor no se admite el acuerdo de elección de foro (art. 2654 del Código Civil y
-        Comercial). [COMPLETAR: verificar con abogado la ley aplicable y la jurisdicción frente a
-        consumidores en Argentina (arts. 2654 y 2655 del Código Civil y Comercial).]
+        son de orden público (art. 65): a tu contrato se le aplica el derecho argentino de defensa del
+        consumidor (art. 2655 del Código Civil y Comercial). Tampoco te priva de demandar ante los
+        jueces que el art. 2654 del Código Civil y Comercial pone a tu elección, entre ellos los del
+        lugar donde hiciste lo necesario para contratar, que normalmente es tu domicilio en
+        Argentina. Si nosotros tuviéramos que reclamarte algo, solo podríamos hacerlo ante los jueces
+        de tu domicilio, y frente al consumidor no se admite el acuerdo de elección de foro.
     </p>
+    {{-- Fuente: arts. 2654 y 2655 CCyC https://codigocivilonline.com.ar/articulo-2654/ y https://codigocivilonline.com.ar/articulo-2655/ (texto oficial en http://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm ) (consultadas 2026-11-30). Que el 2655 lleve siempre al derecho argentino es el criterio prudente: ver pendientes-es-ar. --}}
     <p>
         Podemos actualizar estos términos. Se aplicará la versión vigente cuando aceptaste la
         propuesta, salvo que ambas partes acuerden otra cosa.

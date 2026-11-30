@@ -8,16 +8,20 @@
     plazo de conservación, derechos y cómo ejercerlos. Así la persona encuentra
     lo que la ley le dice que debe encontrar.
 
-    Puntos delicados, todos con [COMPLETAR: verificar con abogado]:
-     - Si la Ley 29733 alcanza a un titular sin establecimiento en Perú: el
-       nuevo Reglamento amplía su aplicación a quien trata datos de personas
-       en Perú al ofrecerles servicios, así que el texto asume que sí.
-     - Plazos ARCO: se citan los del reglamento de 2013 como referencia; hay que
-       confirmar los del Reglamento de 2024.
-     - Flujo transfronterizo a México y Estados Unidos (art. 15 de la ley) y si
-       hay que comunicarlo a la Autoridad.
-     - Inscripción del banco de datos en el Registro Nacional de Protección de
-       Datos Personales (art. 34 de la ley) para un titular extranjero.
+    Puntos delicados (resueltos con el texto del Reglamento; los de
+    interpretación se tomaron con el criterio más protector para el titular y
+    están en la lista para el abogado):
+     - Alcance: el art. VI.3.1 del Reglamento lo aplica a quien, sin estar
+       establecido en Perú, ofrece servicios a personas en Perú. Por eso se
+       aplica la ley y se designa representante «para el territorio peruano»
+       en esta misma política (art. VII.2.1).
+     - Plazos ARCO del art. 69 del Reglamento de 2024 (días = días hábiles,
+       art. III.8), con la ampliación del art. 71.
+     - Flujo transfronterizo a México y Estados Unidos: sin resolución de nivel
+       adecuado conocida, se apoya en las excepciones del art. 15 de la ley y
+       en garantías contractuales, y se comunica a la Autoridad (art. 21.2).
+     - Inscripción del banco de datos (art. 42 del Reglamento): se asume la
+       obligación aunque el titular sea extranjero.
 
     Se tutea, como en las páginas comerciales de Perú. Encargados: los mismos
     que en España y Colombia (Hostinger, panel propio como CRM, n8n
@@ -57,22 +61,33 @@
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
         <li><strong>Quién atiende tus solicitudes:</strong> la Administración de RankPro.</li>
+        <li><strong>Representante para el territorio peruano</strong> (art. VII del Reglamento de la Ley 29733): la Administración de RankPro, que es nuestro punto de contacto con la Autoridad Nacional de Protección de Datos Personales, en el correo y el teléfono de este apartado.</li>
     </ul>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (Reglamento, DS 016-2024-JUS, arts. VI.3.1, VII y 37) (consultada 2026-11-30) --}}
     <p>
         RankPro es una agencia de marketing digital con su equipo en México que presta servicios en
         remoto a empresas y personas de Perú. Cuando recogemos datos personales de personas que están
-        en Perú, los tratamos conforme a esta política. [COMPLETAR: verificar con abogado el alcance de
-        la Ley 29733 y de su Reglamento para un titular sin establecimiento en Perú, y si hace falta
-        designar un oficial de datos personales.]
+        en Perú, los tratamos conforme a esta política. Aunque no tenemos establecimiento en Perú,
+        aplicamos la Ley 29733 y su Reglamento, que se aplica también a quien, sin estar establecido en
+        el país, ofrece servicios a personas que están en él (art. VI.3.1 del Reglamento).
+    </p>
+    <p>
+        <strong>Oficial de datos personales.</strong> El Reglamento obliga a designarlo a quien trata
+        grandes volúmenes de datos, datos que pueden afectar a un gran número de personas o datos
+        sensibles, o tiene como actividad principal el tratamiento de datos sensibles (art. 37.1). No
+        estamos en esos supuestos, porque solo tratamos datos de contacto, de clientes y de facturación,
+        y no pedimos datos sensibles. La Administración de RankPro atiende tus solicitudes y las
+        consultas de la Autoridad.
     </p>
 
     <h2 id="marco">2. Marco legal y definiciones</h2>
     <p>
         Esta política aplica la Ley 29733, Ley de Protección de Datos Personales, y su Reglamento,
-        aprobado por Decreto Supremo 016-2024-JUS. [COMPLETAR: verificar con abogado la fecha de
-        entrada en vigor del Reglamento de 2024 y sus disposiciones transitorias.] Los términos que
-        usamos tienen el sentido que les da la ley:
+        aprobado por Decreto Supremo 016-2024-JUS, publicado en el diario oficial El Peruano el 30 de
+        noviembre de 2024 y vigente desde el 31 de marzo de 2025, que derogó el reglamento anterior
+        (Decreto Supremo 003-2013-JUS). Los términos que usamos tienen el sentido que les da la ley:
     </p>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (Primera Disposición Complementaria Final: 120 días calendario tras la publicación; Disposición Complementaria Derogatoria) y https://www.elperuano.pe/noticia/266995-minjusdh-el-lunes-31-regira-nuevo-reglamento-de-ley (consultada 2026-11-30) --}}
     <ul>
         <li><strong>Datos personales:</strong> toda información sobre una persona natural que la identifica o la hace identificable.</li>
         <li><strong>Tratamiento:</strong> cualquier operación sobre datos personales, como recogerlos, registrarlos, conservarlos, usarlos, comunicarlos o suprimirlos.</li>
@@ -121,13 +136,21 @@
         Antes de recoger tus datos te informamos de esta política. El consentimiento para finalidades
         que no son necesarias para el servicio, como el envío de información comercial o las cookies
         analíticas y publicitarias, es aparte y voluntario: puedes negarte sin que eso afecte a tu
-        consulta o al servicio. [COMPLETAR: verificar con abogado el mecanismo de consentimiento de cada
-        canal (formulario, WhatsApp, correo y llamadas) y si hace falta una casilla separada para el
-        envío de información comercial.]
+        consulta o al servicio.
     </p>
     <p>
-        Puedes revocar tu consentimiento en cualquier momento, sin efecto retroactivo, escribiéndonos
-        al correo del apartado 1.
+        Puedes darnos tu consentimiento por escrito (en un correo o un mensaje de WhatsApp),
+        verbalmente (en una llamada o videollamada) o con un clic en un canal digital (art. 5.1 del
+        Reglamento), y guardamos constancia de él, porque nos corresponde probarlo (art. 9). Para
+        enviarte información comercial te lo pedimos aparte, de forma directa y para esa finalidad
+        concreta: si no nos lo das, no volvemos a contactarte con ese fin (art. 26 del Reglamento).
+    </p>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. 5, 9, 10, 26 y III.8 «Días: días hábiles») (consultada 2026-11-30) --}}
+    <p>
+        Puedes revocar tu consentimiento u oponerte al envío de información comercial en cualquier
+        momento, sin dar razones, gratis y sin efecto retroactivo, escribiéndonos al correo del
+        apartado 1. Lo atenderemos en un máximo de diez (10) días hábiles (arts. 10 y 26.5 del
+        Reglamento).
     </p>
 
     <h2 id="sensibles">6. Datos sensibles y de menores</h2>
@@ -139,10 +162,15 @@
     </p>
     <p>
         <strong>Menores de edad.</strong> Nuestros servicios se dirigen a empresas, profesionales y
-        personas mayores de edad. No tratamos a sabiendas datos de menores. Si detectamos que los
-        recibimos sin el consentimiento de sus padres o tutores, los suprimiremos. [COMPLETAR: verificar
-        con abogado la edad a partir de la cual un menor puede consentir según el Reglamento de 2024.]
+        personas mayores de edad. No tratamos a sabiendas datos de menores. Según el Reglamento, los
+        mayores de catorce y menores de dieciocho años pueden consentir el tratamiento de sus datos si
+        la información se les da en un lenguaje comprensible para ellos; por debajo de los catorce
+        años hace falta el consentimiento de quien ejerce la patria potestad o la tutela (arts. 22 y 25
+        del Reglamento). Aun así, como nuestros servicios no se dirigen a menores, si detectamos que
+        recibimos datos de un menor de edad sin el consentimiento de sus padres o tutores, los
+        suprimiremos.
     </p>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. 22.2, 25.2 y 25.3) (consultada 2026-11-30) --}}
 
     <h2 id="encargados">7. Encargados y destinatarios</h2>
     <p>
@@ -173,17 +201,28 @@
         <li><strong>Estados Unidos y otros países:</strong> donde están los servidores de algunos de nuestros proveedores, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) y Meta (cuando activemos su píxel y solo si lo aceptas). Exigimos a estos proveedores que protejan los datos mediante sus condiciones contractuales.</li>
     </ul>
     <p>
-        [COMPLETAR: verificar con abogado si México y Estados Unidos ofrecen un nivel adecuado según la
-        Autoridad Nacional de Protección de Datos Personales, qué garantías hacen falta en cada caso y
-        si el flujo transfronterizo debe comunicarse a la Autoridad.]
+        El nivel adecuado de un país lo declara la Autoridad mediante resolución (art. 19 del
+        Reglamento). No nos consta una resolución que lo reconozca a México ni a Estados Unidos, así que
+        tratamos estos envíos como si esos países no tuvieran un nivel adecuado: se apoyan en que son
+        necesarios para ejecutar el contrato en el que eres parte y, en los demás casos, como cuando nos
+        consultas antes de contratar o aceptas las cookies, en tu consentimiento (art. 15, numerales 4 y
+        7, de la Ley 29733). Además, exigimos a nuestros proveedores, por contrato, obligaciones al menos
+        iguales a las que nos impone la ley peruana (art. 20 del Reglamento).
     </p>
+    <p>
+        El Reglamento exige poner el flujo transfronterizo en conocimiento de la Autoridad, que lo
+        inscribe en el Registro Nacional de Protección de Datos Personales (art. 21.2). Lo comunicaremos
+        junto con la inscripción de nuestro banco de datos (apartado 13).
+    </p>
+    {{-- Fuente: https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=23 (Ley 29733, art. 15) y https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. 18 a 21) (consultada 2026-11-30) --}}
 
     <h2 id="conservacion">9. Plazos de conservación</h2>
     <ul>
         <li><strong>Consultas que no terminan en contrato:</strong> cinco (5) años desde el último contacto, por si retomas la conversación.</li>
         <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine.</li>
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones tributarias y contables aplicables.</li>
-        <li><strong>Reclamos y quejas:</strong> [COMPLETAR: verificar con abogado el plazo mínimo de conservación de las hojas de reclamación que exige el reglamento del Libro de Reclamaciones].</li>
+        <li><strong>Reclamos y quejas:</strong> al menos dos (2) años desde que los presentas, el mínimo que exige el Reglamento del Libro de Reclamaciones (art. 12), incluida la constancia de nuestra respuesta. Si además eres cliente, se aplica el plazo de clientes cuando sea más largo.</li>
+        {{-- Fuente: https://busquedas.elperuano.pe/api/visor_html/1041477-1 (DS 006-2014-PCM, art. 12 del Reglamento del Libro de Reclamaciones) (consultada 2026-11-30) --}}
         <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
     <p>Pasados esos plazos, suprimimos los datos o los anonimizamos.</p>
@@ -218,31 +257,46 @@
         <li>si quieres rectificar datos, los datos correctos y, si hace falta, el documento que lo acredite.</li>
     </ul>
     <p>
-        Te responderemos dentro de los plazos legales. Como referencia, el reglamento anterior fijaba
-        ocho (8) días hábiles para el derecho de información, veinte (20) días hábiles para el de
-        acceso y diez (10) días hábiles para los de rectificación, cancelación y oposición, contados
-        desde el día siguiente a recibir la solicitud. [COMPLETAR: verificar con abogado los plazos de
-        respuesta y sus posibles prórrogas en el Reglamento aprobado por Decreto Supremo 016-2024-JUS.]
+        Te responderemos en un plazo máximo de ocho (8) días hábiles para el derecho de información,
+        veinte (20) días hábiles para el de acceso y diez (10) días hábiles para los de rectificación,
+        cancelación y oposición, contados desde el día siguiente a recibir tu solicitud (art. 69 del
+        Reglamento). Salvo el de información, estos plazos pueden ampliarse una sola vez y por otro
+        igual cuando las circunstancias lo justifiquen; si lo hacemos, te lo comunicaremos con su
+        justificación antes de que venza el plazo (art. 71). Si a tu solicitud le falta información, te
+        la pediremos dentro de los siete (7) días hábiles siguientes a recibirla, y el plazo de
+        respuesta queda en suspenso hasta que nos la envíes (art. 70).
     </p>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. 69, 70, 71 y III.8) (consultada 2026-11-30) --}}
 
     <h2 id="seguridad">12. Seguridad</h2>
     <p>
         Aplicamos medidas técnicas, organizativas y legales para evitar la pérdida, la alteración y el
         acceso o uso no autorizado de tus datos, como conexión cifrada (HTTPS), accesos con contraseña
         y permisos limitados al personal que los necesita, y exigimos lo mismo a nuestros encargados.
-        Si sufrimos un incidente de seguridad que afecte a tus datos, te lo comunicaremos y, cuando
-        corresponda, a la Autoridad. [COMPLETAR: verificar con abogado los plazos y la forma de notificar
-        incidentes de seguridad que exige el Reglamento de 2024.]
+        Documentamos cualquier incidente de seguridad, sus efectos y las medidas que tomamos (art. 35
+        del Reglamento).
     </p>
+    <p>
+        Si un incidente expone grandes volúmenes de datos, puede afectar a un gran número de personas,
+        afecta a datos sensibles o causa un perjuicio evidente a otros derechos o libertades, lo
+        notificaremos a la Autoridad Nacional de Protección de Datos Personales como máximo dentro de
+        las 48 horas siguientes a conocerlo y, si ocurre en el entorno digital, también al Centro
+        Nacional de Seguridad Digital (art. 34 del Reglamento). Si el incidente puede afectarte, te lo
+        comunicaremos también a ti dentro de las 48 horas, en un lenguaje sencillo, con las medidas que
+        hayamos tomado para mitigar sus efectos.
+    </p>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. 34 y 35) (consultada 2026-11-30) --}}
 
     <h2 id="registro">13. Registro Nacional de Protección de Datos Personales</h2>
     <p>
         La Ley 29733 (art. 34) obliga a inscribir los bancos de datos personales en el Registro
-        Nacional de Protección de Datos Personales que lleva la Autoridad.
-        [COMPLETAR: verificar con abogado si RankPro, como titular extranjero sin establecimiento en
-        Perú, debe inscribir su banco de datos de contactos y clientes y, si es así, el código de
-        inscripción.]
+        Nacional de Protección de Datos Personales que lleva la Autoridad, y el Reglamento obliga a
+        tramitar su creación, modificación o cancelación (art. 42). Aunque RankPro no está establecido
+        en Perú, asume esta obligación para su banco de datos de contactos y clientes, junto con la
+        comunicación del flujo transfronterizo del apartado 8. Publicaremos aquí el código de
+        inscripción cuando la Autoridad lo asigne.
     </p>
+    {{-- Fuente: https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=23 (Ley 29733, art. 34) y https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. 42 a 45) (consultada 2026-11-30) --}}
 
     <h2 id="cambios">14. Cambios en esta política</h2>
     <p>

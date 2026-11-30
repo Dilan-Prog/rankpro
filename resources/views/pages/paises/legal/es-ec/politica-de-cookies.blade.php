@@ -57,10 +57,15 @@
         Protección de Datos Personales, que exige un consentimiento libre, específico, informado e
         inequívoco. Por eso no activamos las cookies analíticas ni publicitarias hasta que las
         aceptas, y el tratamiento de esos datos se explica en nuestra
-        <a href="{{ $urlPolitica }}">política de protección de datos personales</a>.
-        [COMPLETAR: verificar con abogado si la Superintendencia de Protección de Datos Personales ha
-        publicado criterios sobre cookies que deban reflejarse aquí.]
+        <a href="{{ $urlPolitica }}">política de protección de datos personales</a>. El Reglamento
+        General de la ley aclara además que el silencio o la inacción, por sí solos, no presumen el
+        consentimiento (art. 5): por eso, si no eliges, las tratamos como rechazadas. A la fecha de
+        esta política, la Superintendencia de Protección de Datos Personales no ha publicado una
+        norma ni una guía específica sobre cookies; si lo hace, adaptaremos esta política.
     </p>
+    {{-- Fuente: Reglamento General LOPDP, art. 5, https://www.dspace.espol.edu.ec/bitstream/123456789/58917/3/REGLAMENTO%20DE%20LA%20LEY%20ORG%C3%81NICA%20DE%20PROTECCI%C3%93N%20DE%20DATOS%20PERSONALES.pdf (consultada 2026-11-30)
+         Fuente: resoluciones de la SPDP 2024-2026, ninguna sobre cookies, https://www.spdp.gob.ec/resoluciones/ (consultada 2026-11-30)
+         Fuente: guías de la SPDP (riesgos y evaluación de impacto; protección desde el diseño), ninguna sobre cookies, https://www.spdp.gob.ec/docs/guias/ (consultada 2026-11-30) --}}
 
     <h2 id="cookies">3. Cookies que usamos</h2>
     <p><strong>Técnicas (necesarias para el funcionamiento)</strong></p>
@@ -224,8 +229,10 @@
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
         <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo puedes borrarlas desde tu
-        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
+        navegador. Cuando activemos el píxel de Meta, al rechazar borraremos también su cookie
+        <code>_fbp</code> de nuestro dominio.
     </p>
+    {{-- Pendiente técnico: hoy COOKIES_DE_MEDICION (resources/js/modules/consent.js) no incluye _fbp. Debe añadirse antes de instalar el píxel; si no, esta frase deja de ser cierta. --}}
 
     <h2 id="navegador">6. Cómo borrar las cookies en tu navegador</h2>
     <p>

@@ -5,18 +5,18 @@
 
     Se redacta para el régimen nuevo (bases de licitud, derechos de acceso,
     rectificación, supresión, oposición, portabilidad y bloqueo, Agencia) porque
-    es el que rige o va a regir, y cumplirlo desde ya no tiene costo. Pero su
-    entrada en vigencia NO es segura: la ley fijaba el 1 de diciembre de 2026 y en
-    noviembre de 2026 el Congreso despachó un proyecto que la posterga (al 15 de
-    octubre de 2027, según la Cámara) y que aún no estaba publicado. Por eso el
-    texto no afirma una fecha y la deja en [COMPLETAR], y la reclamación ante la
-    Agencia convive con la vía judicial actual (art. 16 de la Ley 19.628).
+    es el que rige o va a regir, y cumplirlo desde ya no tiene costo. La ley fijaba
+    su vigencia el 1 de diciembre de 2026; la Ley 21.855 (Diario Oficial del 23 de
+    noviembre de 2026) la trasladó al 15 de octubre de 2027. Hasta esa fecha rige el
+    texto anterior de la Ley 19.628, y por eso la reclamación ante la Agencia
+    convive con la vía judicial actual (art. 16 de la Ley 19.628) y el plazo de
+    respuesta se da para los dos regímenes.
 
-    Puntos delicados, todos con [COMPLETAR: verificar con abogado]: aplicación
-    territorial a un responsable extranjero (art. 1 bis), representante en Chile
-    (art. 10, que un proyecto posterior propone eliminar), plazos de respuesta y
-    de reclamación, y la garantía de las transferencias a México y Estados Unidos,
-    que no tienen declaración de adecuación de la Agencia (art. 27 y 28).
+    Los puntos de interpretación (aplicación territorial antes de la vigencia,
+    medio de contacto del art. 10 para una persona natural extranjera, garantía
+    de las transferencias a México y Estados Unidos sin adecuación ni cláusulas
+    modelo de la Agencia) llevan el criterio más protector para el titular y
+    están en la lista de preguntas para el abogado.
 
     Encargados y plazos de conservación: los mismos que en Colombia y España.
     Se tutea, como en las páginas comerciales de Chile.
@@ -53,8 +53,10 @@
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
         <li><strong>Quién atiende tus solicitudes:</strong> la Administración de RankPro.</li>
-        <li><strong>Representante en Chile:</strong> [COMPLETAR: verificar con abogado si un responsable sin establecimiento en Chile debe designar un representante o un medio de contacto en Chile (art. 10 de la Ley 19.628 reformada) y, si es así, sus datos.]</li>
-        <li><strong>Delegado de protección de datos:</strong> no lo hemos designado; la ley lo prevé como voluntario. [COMPLETAR: verificar con abogado.]</li>
+        {{-- Art. 10 inc. 2 de la Ley 19.628 reformada: lo exige a las «personas jurídicas no constituidas en Chile»; se aplica igual a la persona natural por prudencia. Fuente: https://www.bcn.cl/leychile/navegar?idNorma=1209272 (consultada 2026-11-30) --}}
+        <li><strong>Representante y medio de contacto en Chile:</strong> no tenemos establecimiento ni representante en Chile. Para que ejerzas tus derechos y para recibir las comunicaciones y notificaciones de la Agencia de Protección de Datos Personales, el medio de contacto es el correo <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>, que informaremos a la Agencia cuando entre en funciones y mantendremos actualizado (art. 10 de la Ley 19.628 reformada).</li>
+        {{-- Fuente: art. 49 de la Ley 19.628 reformada (modelo de prevención voluntario, con delegado): https://www.bcn.cl/leychile/navegar?idNorma=141599 (versión diferida, consultada 2026-11-30) --}}
+        <li><strong>Delegado de protección de datos:</strong> no lo hemos designado. La ley lo contempla dentro de un modelo de prevención de infracciones que el responsable adopta de forma voluntaria (art. 49 de la Ley 19.628 reformada).</li>
     </ul>
 
     <h2 id="marco">2. Marco legal y ámbito</h2>
@@ -65,18 +67,20 @@
         <strong>Ley 21.719</strong>, que actualiza los derechos de los titulares y crea la Agencia de
         Protección de Datos Personales.
     </p>
+    {{-- Fuente: Ley 21.855, art. único n.º 2 (sustituye la fecha del art. primero transitorio de la Ley 21.719 por el 15 de octubre de 2027), Diario Oficial n.º 44.606 del 23-11-2026: https://www.bcn.cl/leychile/navegar?idLey=21855 y https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf (consultadas 2026-11-30) --}}
     <p>
-        La Ley 21.719 entra en vigencia en la fecha que fija la ley: [COMPLETAR: confirmar la fecha de
-        entrada en vigencia de la Ley 21.719. Era el 1 de diciembre de 2026, pero en noviembre de 2026
-        el Congreso despachó un proyecto que la posterga y que estaba pendiente de publicación en el
-        Diario Oficial]. Hasta esa fecha rige la Ley 19.628 en su texto anterior. Para no tener que
-        cambiar de reglas dos veces, aplicamos desde ya los estándares del régimen nuevo.
+        Las modificaciones de la Ley 21.719 entran en vigencia el <strong>15 de octubre de 2027</strong>,
+        fecha que fijó la Ley 21.855, publicada en el Diario Oficial el 23 de noviembre de 2026 (antes
+        estaba previsto el 1 de diciembre de 2026). Hasta esa fecha rige la Ley 19.628 en su texto
+        anterior. Para no tener que cambiar de reglas dos veces, aplicamos desde ya los estándares del
+        régimen nuevo.
     </p>
+    {{-- Fuente: art. 1 bis, letra c, de la Ley 19.628 reformada: https://www.bcn.cl/leychile/navegar?idNorma=1209272 (consultada 2026-11-30). Aplicarla antes de la vigencia es criterio prudente (ver pendientes para el abogado). --}}
     <p>
-        Entendemos que la ley nos alcanza aunque no tengamos establecimiento en Chile, porque
-        ofrecemos nuestros servicios a personas que están allí (art. 1 bis de la Ley 19.628
-        reformada). [COMPLETAR: verificar con abogado la aplicación territorial a un responsable
-        extranjero.]
+        La ley nos alcanza aunque no tengamos establecimiento en Chile, porque ofrecemos nuestros
+        servicios a personas que están allí (art. 1 bis, letra c, de la Ley 19.628 reformada). Antes
+        de su vigencia aplicamos igualmente la Ley 19.628 a los datos de las personas que están en
+        Chile.
     </p>
 
     <h2 id="datos">3. Qué datos tratamos</h2>
@@ -129,8 +133,12 @@
         Cuando la base es tu consentimiento, debe ser libre, informado, específico e inequívoco, y
         retirarlo es tan fácil como darlo; retirarlo no afecta a lo tratado antes. No vendemos tus
         datos ni los usamos para finalidades distintas de las que te informamos.
-        [COMPLETAR: verificar con abogado las bases de licitud de cada finalidad y el mecanismo de
-        consentimiento de cada canal: formulario, WhatsApp, correo y llamadas.]
+    </p>
+    {{-- Fuente de las bases: arts. 12 y 13 de la Ley 19.628 reformada: https://www.bcn.cl/leychile/navegar?idNorma=1209272 (consultada 2026-11-30). El mecanismo por canal es criterio prudente (ver pendientes para el abogado). --}}
+    <p>
+        Escribirnos por el formulario, WhatsApp, correo o teléfono no supone aceptar comunicaciones
+        comerciales: solo te enviaremos información sobre nuestros servicios si nos lo pides o lo
+        aceptas expresamente en ese canal, y en cada envío te diremos cómo dejar de recibirla.
     </p>
 
     <h2 id="sensibles">5. Datos sensibles y de menores</h2>
@@ -170,15 +178,17 @@
         para ejecutar un contrato contigo (arts. 27 y 28 de la Ley 19.628 reformada).
     </p>
     <ul>
-        <li><strong>México</strong> (RankPro): los datos que nos das directamente los tratamos en México para responderte y prestarte el servicio que pides. [COMPLETAR: verificar con abogado si es una transferencia en el sentido de la ley y con qué garantía se ampara: necesidad contractual, consentimiento o cláusulas contractuales.]</li>
-        <li><strong>Estados Unidos</strong> (Hostinger, para el alojamiento, el correo y n8n; Google, Microsoft, Zoom y, cuando lo activemos y solo si lo aceptas, Meta): se amparan en las cláusulas contractuales de protección de datos de cada proveedor. [COMPLETAR: verificar con abogado si esas cláusulas cumplen el art. 27 o si hay que usar las cláusulas modelo que apruebe la Agencia.]</li>
+        <li><strong>México</strong> (RankPro): los datos que nos das directamente los recogemos y tratamos en México, como responsables, para responderte y prestarte el servicio que pides. Les damos las mismas garantías que describe esta política y que exige la ley chilena, que nos obliga igual que si estuviéramos establecidos en Chile.</li>
+        <li><strong>Estados Unidos</strong> (Hostinger, para el alojamiento, el correo y n8n; Google, Microsoft, Zoom y, cuando lo activemos y solo si lo aceptas, Meta): se amparan en las cláusulas contractuales de protección de datos de cada proveedor, que establecen garantías adecuadas (arts. 27, letra b, y 28 de la Ley 19.628 reformada). Cuando la Agencia apruebe cláusulas modelo, comprobaremos que las de nuestros proveedores ofrecen al menos esas garantías o las adoptaremos.</li>
     </ul>
+    {{-- Fuente: arts. 27 y 28 de la Ley 19.628 reformada: https://www.bcn.cl/leychile/navegar?idNorma=141599 (versión diferida, consultada 2026-11-30). La calificación de México y de las cláusulas de los proveedores es criterio prudente (ver pendientes para el abogado). --}}
     <p>Puedes pedirnos información sobre las garantías aplicadas escribiendo al correo de contacto.</p>
 
     <h2 id="conservacion">8. Plazos de conservación</h2>
     <ul>
         <li><strong>Consultas que no terminan en contrato:</strong> cinco (5) años desde el último contacto, por si retomas la conversación.</li>
-        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine. [COMPLETAR: verificar con abogado.]</li>
+        {{-- Cinco años = prescripción de las acciones ordinarias, art. 2515 del Código Civil: https://www.bcn.cl/leychile/navegar?idNorma=172986 (consultada 2026-11-30) --}}
+        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine, que es el plazo en que prescriben en general las acciones derivadas del contrato (art. 2515 del Código Civil).</li>
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones tributarias y contables aplicables.</li>
         <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
@@ -204,21 +214,36 @@
         para responderte. Te pediremos que acredites tu identidad solo si tenemos dudas razonables
         sobre ella. También puede hacerlo tu representante, acreditando su representación.
     </p>
+    {{-- Fuentes: art. 11 de la Ley 19.628 reformada (30 días corridos, prórroga única hasta 30): https://www.bcn.cl/leychile/navegar?idNorma=1209272; art. 16 de la Ley 19.628 vigente (dos días hábiles): https://www.bcn.cl/leychile/navegar?idNorma=141599 (consultadas 2026-11-30). Comprometer los dos días hábiles es criterio prudente (ver pendientes para el abogado). --}}
     <p>
-        Te responderemos en un máximo de <strong>treinta (30) días corridos</strong> desde que
-        recibamos la solicitud, plazo que podremos prorrogar una sola vez por otros treinta días si
-        la complejidad del caso lo justifica, avisándote antes de que venza el primero.
-        [COMPLETAR: verificar con abogado el plazo de respuesta y su prórroga en la Ley 19.628
-        reformada (art. 11).]
+        Te confirmaremos que recibimos tu solicitud y te responderemos por escrito. Mientras rija el
+        texto actual de la Ley 19.628, es decir, hasta el 14 de octubre de 2027, nos pronunciaremos
+        dentro de <strong>dos (2) días hábiles</strong>, que es el plazo después del cual esa ley te
+        permite acudir al juez (art. 16).
+    </p>
+    <p>
+        Desde el 15 de octubre de 2027 te responderemos en un máximo de <strong>treinta (30) días
+        corridos</strong> desde que recibamos la solicitud, plazo que podremos prorrogar una sola vez
+        hasta por otros treinta (30) días corridos si la complejidad del caso lo justifica, avisándote
+        antes de que venza el primero (art. 11 de la Ley 19.628 reformada). Si nos pides que
+        bloqueemos tus datos mientras resolvemos, responderemos a esa petición en dos (2) días
+        hábiles (art. 11).
     </p>
 
     <h2 id="reclamacion">11. Reclamación ante la autoridad</h2>
+    {{-- Fuentes: arts. 11 y 41 de la Ley 19.628 reformada (30 días hábiles para reclamar): https://www.bcn.cl/leychile/navegar?idNorma=141599 (versión diferida); vigencia de la Agencia con la Ley 21.855: https://www.bcn.cl/leychile/navegar?idLey=21855; art. 16 vigente: https://www.bcn.cl/leychile/navegar?idNorma=141599 (consultadas 2026-11-30) --}}
     <p>
-        Si no te respondemos en plazo o no estás de acuerdo con nuestra respuesta, puedes presentar
-        un reclamo ante la <strong>Agencia de Protección de Datos Personales</strong> de Chile.
-        [COMPLETAR: plazo para reclamar ante la Agencia, su sitio web y desde cuándo está en
-        funciones.] Mientras la Agencia no esté operativa, puedes acudir a los tribunales por la vía
-        que prevé la Ley 19.628 vigente (art. 16). [COMPLETAR: verificar con abogado.]
+        Desde el 15 de octubre de 2027, fecha en que entra en vigencia la Ley 21.719 y la
+        <strong>Agencia de Protección de Datos Personales</strong> asume sus funciones, si te negamos
+        total o parcialmente tu solicitud o no te respondemos en plazo, puedes presentar un reclamo
+        ante la Agencia dentro de los <strong>treinta (30) días hábiles</strong> siguientes a nuestra
+        respuesta o al vencimiento del plazo para responder (arts. 11 y 41 de la Ley 19.628
+        reformada). Cuando la Agencia habilite su sitio web, lo indicaremos aquí.
+    </p>
+    <p>
+        Hasta esa fecha, si no nos pronunciamos dentro de dos (2) días hábiles o denegamos tu
+        solicitud, puedes recurrir al juez de letras en lo civil competente para pedir amparo de tus
+        derechos, por el procedimiento que prevé la Ley 19.628 vigente (art. 16).
     </p>
 
     <h2 id="seguridad">12. Seguridad y decisiones automatizadas</h2>

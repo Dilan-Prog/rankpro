@@ -7,14 +7,18 @@
     transferencias con garantías), así que la estructura copia la de España más
     que la de Colombia, con tuteo como las páginas comerciales de Ecuador.
 
-    Puntos delicados, todos con [COMPLETAR: verificar con abogado]:
-     - Ámbito territorial (art. 3) para un responsable sin establecimiento en
-       Ecuador que ofrece servicios a personas que están allí.
-     - Plazos de respuesta a los derechos: la ley fija quince días para varios
-       de ellos, pero hay que confirmarlo derecho por derecho.
-     - Mecanismo de las transferencias a México y Estados Unidos: no consta que
-       la Superintendencia haya declarado adecuado a ninguno de los dos.
-     - Delegado de protección de datos y registro ante la Superintendencia.
+    Puntos delicados (revisados con fuentes el 2026-11-30; los de criterio
+    quedan anotados para el abogado, ver los comentarios de cada apartado):
+     - Ámbito territorial: art. 3.3 LOPDP. Consecuencia abierta: el art. 3 del
+       Reglamento y la Res. SPDP-SPDP-2024-0002-R exigen apoderado especial en
+       Ecuador a los responsables extranjeros; no se menciona en el texto
+       porque RankPro no lo tiene.
+     - Plazos: término de 10 días del art. 62 y plazo de 15 días de los
+       arts. 13 a 16; se promete el que venza antes.
+     - Transferencias: el encargo no es transferencia (art. 34 LOPDP y art. 23
+       de la Res. SPDP-SPD-2026-0004-R); a México, art. 60.4. La SPDP no ha
+       declarado adecuado a ningún país a esta fecha.
+     - Delegado y Registro Nacional: no se afirma ni registro ni delegado.
 
     Encargados: los mismos que en España y Colombia (Hostinger, panel propio
     como CRM, n8n autoalojado, Meet/Teams/Zoom, Google; Meta solo si se acepta
@@ -60,10 +64,15 @@
         empresas y personas de Ecuador. Cuando tratamos datos de personas que están en Ecuador lo
         hacemos conforme a la Ley Orgánica de Protección de Datos Personales (LOPDP), publicada en el
         Registro Oficial, Suplemento 459, de 26 de mayo de 2021, y a su Reglamento General. La
-        autoridad de control es la Superintendencia de Protección de Datos Personales.
-        [COMPLETAR: verificar con abogado el alcance territorial de la LOPDP (art. 3) para un responsable sin
-        establecimiento en Ecuador.]
+        autoridad de control es la Superintendencia de Protección de Datos Personales
+        (<a href="https://www.spdp.gob.ec" target="_blank" rel="noopener">www.spdp.gob.ec</a>).
+        Aunque no tenemos establecimiento en Ecuador, la LOPDP se aplica a los datos que tratamos de
+        personas que residen allí, porque lo hacemos para ofrecerles nuestros servicios (art. 3,
+        numeral 3, de la LOPDP).
     </p>
+    {{-- Fuente: LOPDP, art. 3 (Registro Oficial Suplemento 459, 26-may-2021), https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Reglamento General LOPDP, arts. 2 y 3 (Decreto 904, RO 3.er Supl. 435, 13-nov-2023), https://www.dspace.espol.edu.ec/bitstream/123456789/58917/3/REGLAMENTO%20DE%20LA%20LEY%20ORG%C3%81NICA%20DE%20PROTECCI%C3%93N%20DE%20DATOS%20PERSONALES.pdf (consultada 2026-11-30)
+         Criterio para el abogado: se asume que la LOPDP aplica (lo más protector). Queda abierto el apoderado especial. --}}
     <p>
         Aplicamos los principios de la ley, entre ellos juridicidad, lealtad, transparencia,
         finalidad, pertinencia y minimización, proporcionalidad, confidencialidad, calidad y
@@ -112,7 +121,7 @@
                 </tr>
                 <tr>
                     <td>Enviarte información sobre nuestros servicios.</td>
-                    <td>Consentimiento, que solo pedimos de forma expresa y puedes revocar cuando quieras. Si ya eres cliente, interés legítimo para servicios parecidos a los que contrataste; puedes oponerte en cada envío o escribiéndonos.</td>
+                    <td>Consentimiento, que solo pedimos de forma expresa, también si ya eres cliente. Puedes revocarlo cuando quieras, en cada envío o escribiéndonos.</td>
                 </tr>
                 <tr>
                     <td>Medir el uso del sitio y de nuestras campañas con cookies analíticas y publicitarias.</td>
@@ -128,9 +137,13 @@
     <p>
         Cuando la base es tu consentimiento, debe ser libre, específico, informado e inequívoco, y
         puedes revocarlo en cualquier momento sin que afecte al tratamiento hecho antes (art. 8 de la
-        LOPDP). [COMPLETAR: verificar con abogado las bases de legitimación de cada finalidad,
-        en particular el interés legítimo para las comunicaciones comerciales a clientes.]
+        LOPDP). Cuando la base es nuestro interés legítimo, tratamos solo los datos estrictamente
+        necesarios para esa finalidad (art. 9 de la LOPDP) y puedes oponerte por motivos relacionados
+        con tu situación personal (art. 16).
     </p>
+    {{-- Fuente: LOPDP, arts. 7, 8, 9 y 16, https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Res. SPDP-SPD-2025-0041-R, interés legítimo (mercadotecnia directa solo con relación previa y ponderación documentada), resumen en https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-legal-alert-12nov-normativa-de-interes-legitimo-como-base-de-legitimacion-para-el-tratamiento-de-datos.pdf (consultada 2026-11-30)
+         Criterio para el abogado: las comunicaciones comerciales pasan a consentimiento también para clientes, porque no consta la evaluación de ponderación que exige esa resolución. --}}
     <p>
         Darnos tus datos de contacto es voluntario, pero sin ellos no podemos responderte ni preparar
         una propuesta. Los datos de facturación son necesarios para contratar. No vendemos tus datos
@@ -174,10 +187,15 @@
         la transferencia sea necesaria para ejecutar un contrato contigo.
     </p>
     <ul>
-        <li><strong>México:</strong> recibimos y tratamos en México los datos que nos das directamente (por correo, WhatsApp o el formulario), con las garantías que describe esta política. [COMPLETAR: verificar con abogado el mecanismo de la transferencia a México (nivel adecuado, garantías o excepción por ejecución del contrato) y si el envío que haces tú directamente es una transferencia en el sentido de la ley.]</li>
-        <li><strong>Proveedores de Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si lo aceptas): el envío se ampara en las condiciones contractuales de cada proveedor. [COMPLETAR: verificar con abogado el mecanismo de transferencia a Estados Unidos que exige la LOPDP.]</li>
+        <li><strong>México:</strong> recibimos y tratamos en México los datos que nos das directamente (por correo, WhatsApp o el formulario). Ese envío es necesario para atender tu solicitud, preparar la propuesta y ejecutar el contrato que nos pides (art. 60, numeral 4, de la LOPDP), y a esos datos les aplicamos la LOPDP y las garantías que describe esta política. A la fecha de esta política, la Superintendencia no ha declarado que México tenga un nivel adecuado de protección.</li>
+        <li><strong>Proveedores de Estados Unidos que actúan como encargados</strong>, como Hostinger (alojamiento, correo y n8n), Google (Analytics, solo si lo aceptas) y Microsoft, Google o Zoom (videollamadas): tratan los datos por cuenta nuestra y según nuestras instrucciones, bajo los contratos de encargo de cada proveedor, y la ley no considera ese acceso una transferencia (art. 34 de la LOPDP). Estados Unidos tampoco ha sido declarado con nivel adecuado de protección por la Superintendencia, por lo que su legislación puede no ofrecerte las mismas garantías que la ecuatoriana.</li>
+        <li><strong>Meta</strong> (WhatsApp y, cuando lo activemos, su píxel): trata tus datos también por cuenta propia. Si nos escribes por WhatsApp o aceptas su cookie en el banner, los datos llegan a Meta en Estados Unidos, que no cuenta con una declaración de nivel adecuado. Si prefieres evitarlo, escríbenos por correo y rechaza las cookies publicitarias.</li>
         <li><strong>Cuando una empresa ecuatoriana nos encarga tratar datos</strong> de sus propios clientes, firmamos con ella un contrato de encargo que fija nuestras obligaciones y las garantías de la transferencia.</li>
     </ul>
+    {{-- Fuente: LOPDP, arts. 34, 56, 57, 59 y 60, https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Res. SPDP-SPD-2026-0004-R, Norma general de transferencias (RO 225, 13-feb-2026), art. 23 (el encargo no es transferencia), art. 22 (CCM de la RIPD) y art. 64 (inscripción en el Registro Nacional), https://www.spdp.gob.ec/wp-content/uploads/2026/08/04.01.01-SPSP-SPD-2026-0004-R-Norma-general-de-transferencias-signed.pdf (consultada 2026-11-30)
+         Fuente: listado de resoluciones de la SPDP, sin declaraciones de nivel adecuado a la fecha, https://www.spdp.gob.ec/resoluciones/ (consultada 2026-11-30)
+         Criterio para el abogado: México por art. 60.4; EE. UU. como encargo; Meta como responsable propio, avisando del riesgo. --}}
     <p>
         Puedes pedirnos información sobre las garantías aplicadas escribiendo al correo de contacto.
     </p>
@@ -205,28 +223,45 @@
         persona, cuando sea necesario para no entregar tus datos a quien no corresponde.
     </p>
     <p>
-        Te responderemos en un plazo máximo de [COMPLETAR: verificar con abogado el plazo de respuesta
-        de la LOPDP y su Reglamento para cada derecho (la ley fija quince (15) días para varios de
-        ellos)].
+        Te responderemos y haremos lo que corresponda en un término máximo de diez (10) días hábiles
+        desde que recibamos tu solicitud (art. 62 de la LOPDP). En los derechos de acceso,
+        rectificación y actualización, eliminación y oposición, además, nunca pasarán más de quince
+        (15) días (arts. 13 a 16 de la LOPDP): se aplica el plazo que venza antes. Si necesitamos que
+        aclares o completes tu solicitud, te lo pediremos una sola vez, dentro de los cinco (5) días
+        hábiles siguientes a recibirla (art. 14 del Reglamento General).
     </p>
+    {{-- Fuente: LOPDP, arts. 13, 14, 15, 16 y 62, https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Reglamento General LOPDP, art. 14, https://www.dspace.espol.edu.ec/bitstream/123456789/58917/3/REGLAMENTO%20DE%20LA%20LEY%20ORG%C3%81NICA%20DE%20PROTECCI%C3%93N%20DE%20DATOS%20PERSONALES.pdf (consultada 2026-11-30) --}}
 
     <h2 id="reclamacion">10. Reclamación ante la Superintendencia</h2>
     <p>
-        Si crees que no hemos tratado bien tus datos o no hemos atendido tu solicitud, puedes
-        presentar un reclamo ante la Superintendencia de Protección de Datos Personales de Ecuador.
-        Te agradeceremos que antes nos lo cuentes a nosotros, por si podemos resolverlo.
-        [COMPLETAR: verificar con abogado el procedimiento y los plazos del reclamo ante la
-        Superintendencia y si hace falta dirigirse antes al responsable.]
+        Si no te respondemos en el término indicado o rechazamos tu solicitud, puedes presentar un
+        reclamo administrativo ante la Superintendencia de Protección de Datos Personales de Ecuador
+        (art. 64 de la LOPDP y art. 16 de su Reglamento General), por escrito en sus oficinas o con
+        los formularios electrónicos de su portal,
+        <a href="https://www.spdp.gob.ec" target="_blank" rel="noopener">www.spdp.gob.ec</a>. Para ese
+        reclamo conviene que conserves copia de la solicitud que nos enviaste. Además, cualquier
+        persona puede denunciar ante la Superintendencia una posible infracción, y conservas siempre
+        las acciones civiles, penales o constitucionales que te correspondan.
     </p>
+    {{-- Fuente: LOPDP, arts. 62 a 64, https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Res. SPDP-SPDP-2024-0013-R, Reglamento de denuncias y solicitudes, arts. 4, 5, 15 a 17, https://www.spdp.gob.ec/wp-content/uploads/2026/11/13-SPDP-SPDP-2024-0013-R-Reglamento-de-Denuncias-y-Solicitudes.pdf (consultada 2026-11-30; reformado por SPDP-SPD-2026-0038-R, no revisado) --}}
 
     <h2 id="delegado">11. Delegado de protección de datos</h2>
     <p>
-        No hemos designado un delegado de protección de datos porque, a nuestro entender, nuestra
-        actividad no está entre los supuestos en que la LOPDP lo exige (art. 48), como el tratamiento a
-        gran escala de datos sensibles o el seguimiento sistemático de personas.
-        [COMPLETAR: verificar con abogado si RankPro debe designar un delegado de protección de datos
-        y si debe inscribirse en el registro que lleve la Superintendencia.]
+        Hoy no tenemos un delegado de protección de datos designado. La LOPDP lo exige en los casos de
+        su artículo 48, como el tratamiento a gran escala de datos sensibles o el control permanente y
+        sistematizado de datos, y la Superintendencia ha añadido sectores concretos, entre ellos las
+        personas jurídicas que se dedican a la publicidad o a las tecnologías de la información. RankPro
+        es una persona natural y no trata datos sensibles. Si la Superintendencia nos indica que
+        debemos designarlo, o nuestra actividad cambia, lo designaremos y publicaremos aquí sus datos
+        de contacto. Mientras tanto, la Administración de RankPro atiende cualquier consulta sobre tus
+        datos en el correo de contacto.
     </p>
+    {{-- Fuente: LOPDP, art. 48, https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Res. SPDP-SPD-2025-0028-R, Reglamento del delegado, art. 10 (sectores obligados), resumen en https://www.ey.com/content/dam/ey-unified-site/ey-com/es-ec/technical/tax/documents/ey-legal-alert-13agos-proteccion-de-datos-reglamento-dpo.pdf (consultada 2026-11-30)
+         Fuente: Oficio SPDP-IRD-2026-0283-O sobre servicios de TI, resumen en https://nmslaw.com.ec/blog/2026/07/05/spdp-prestadores-servicios-ti-designar-dpd-ecuador/ (consultada 2026-11-30)
+         Criterio para el abogado: no se afirma que no sea obligatorio; solo se describe la situación. Registro Nacional (art. 51 LOPDP, art. 86 del Reglamento) sin mencionar. --}}
 
     <h2 id="otros">12. Decisiones automatizadas, menores y seguridad</h2>
     <p>
@@ -237,11 +272,14 @@
     </p>
     <p>
         <strong>Niñas, niños y adolescentes:</strong> nuestros servicios se dirigen a empresas,
-        profesionales y personas mayores de edad. No tratamos a sabiendas datos de menores de 18 años.
-        Si detectamos que los recibimos sin la autorización de su representante legal, los
-        eliminaremos. [COMPLETAR: verificar con abogado la edad desde la que un adolescente puede
-        consentir según la LOPDP.]
+        profesionales y personas mayores de edad. La LOPDP permite que los adolescentes den por sí
+        mismos su consentimiento desde los 15 años (art. 21 de la LOPDP y art. 19 de su Reglamento
+        General), pero, como no nos dirigimos a ellos, no tratamos a sabiendas datos de menores de 18
+        años. Si detectamos que los recibimos sin la autorización de su representante legal, los
+        eliminaremos.
     </p>
+    {{-- Fuente: LOPDP, art. 21, https://procuraduria.utpl.edu.ec/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf (consultada 2026-11-30)
+         Fuente: Reglamento General LOPDP, art. 19, https://www.dspace.espol.edu.ec/bitstream/123456789/58917/3/REGLAMENTO%20DE%20LA%20LEY%20ORG%C3%81NICA%20DE%20PROTECCI%C3%93N%20DE%20DATOS%20PERSONALES.pdf (consultada 2026-11-30) --}}
     <p>
         <strong>Seguridad:</strong> aplicamos medidas técnicas y organizativas adecuadas al riesgo,
         como conexión cifrada (HTTPS), accesos con contraseña y permisos limitados al personal que

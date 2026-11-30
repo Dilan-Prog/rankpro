@@ -57,9 +57,11 @@
         25.326 de Protección de los Datos Personales, que exige un consentimiento libre, expreso e
         informado. Por eso no activamos las cookies analíticas ni publicitarias hasta que las aceptás,
         y el tratamiento de esos datos se explica en nuestra <a href="{{ $urlPolitica }}">política de
-        privacidad</a>. [COMPLETAR: verificar con abogado si la AAIP ha publicado criterios sobre
-        cookies que deban reflejarse aquí.]
+        privacidad</a>. Seguimos también los criterios orientadores de la AAIP sobre el
+        consentimiento (Resolución AAIP 4/2019): te lo pedimos antes de activar esas cookies y
+        guardamos tu elección para poder acreditarla.
     </p>
+    {{-- Fuente: Res. AAIP 4/2019 (criterios orientadores; sus considerandos tratan videovigilancia, decisiones automatizadas, disociación, biométricos, consentimiento, cesiones entre organismos públicos y menores; no hay criterio específico de cookies) https://www.argentina.gob.ar/normativa/nacional/norma-318874/texto (consultada 2026-11-30). El anexo no se pudo leer (PDF 404): que el criterio de consentimiento sea el descrito es interpretación; ver pendientes-es-ar. --}}
 
     <h2 id="cookies">3. Cookies que usamos</h2>
     <p><strong>Técnicas (necesarias para el funcionamiento)</strong></p>
@@ -222,7 +224,8 @@
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
         <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo podés borrarlas desde tu
-        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
+        navegador. Cuando activemos el píxel de Meta, al rechazar borraremos también la cookie
+        <code>_fbp</code> que guarda en nuestro dominio.
     </p>
 
     <h2 id="navegador">6. Cómo borrar las cookies en tu navegador</h2>

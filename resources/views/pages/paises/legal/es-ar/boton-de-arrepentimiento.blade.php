@@ -3,20 +3,27 @@
     Secretaría de Comercio Interior, que desarrolla el art. 34 de la Ley 24.240
     y los arts. 1110 a 1116 del Código Civil y Comercial).
 
-    La resolución pide que quien vende por internet tenga un enlace visible y de
-    fácil acceso para revocar la aceptación, sin registro previo ni otro trámite,
-    y que el proveedor informe un código de identificación del pedido dentro de
-    las 24 horas por el mismo medio. Esta página es ese destino: explica el
-    plazo, qué mandar por correo, el código y la devolución.
+    La resolución pide que quien vende por internet tenga un enlace llamado
+    «Botón de arrepentimiento» para revocar la aceptación, sin registro previo
+    ni otro trámite, y que el proveedor informe un código de identificación del
+    pedido dentro de las 24 horas por el mismo medio (art. 1). El art. 2 exige
+    además que ese enlace sea «de acceso fácil y directo desde la página de
+    inicio» y ocupe «un lugar destacado, en cuanto a visibilidad y tamaño»: un
+    enlace solo en el pie probablemente no basta. Eso no se resuelve en esta
+    vista: queda como acción para quien integra (inicio de /es-ar).
+    Fuente: https://www.boletinoficial.gob.ar/detalleAviso/primera/235729/20201005 (consultada 2026-11-30)
 
-    Por qué solo correo y no un formulario: el sitio no tiene todavía un
-    formulario de revocación, y el correo cumple lo esencial (sin registro, por
-    escrito y con constancia). Si el abogado concluye que hace falta un
-    formulario, o que el enlace debe estar en la primera pantalla y no solo en
-    el pie, queda como [COMPLETAR].
+    Por qué correo y no formulario: la resolución no exige un formulario (pide
+    un enlace por el que se pueda solicitar la revocación, sin registro), y el
+    correo cumple lo esencial (por escrito, con constancia; art. 1112 CCyC).
 
-    Plazo de devolución: no lo fija la resolución ni lo dio el dueño; no se
-    inventa, queda como [COMPLETAR].
+    Plazo de devolución: ni la resolución ni el CCyC fijan días (el art. 1113
+    pide restitución «recíproca y simultánea»). Se pone el criterio prudente
+    de devolver sin demora y como máximo en 10 días corridos; lo confirma el
+    dueño con el abogado (ver pendientes-es-ar).
+
+    Servicios ya empezados: el art. 1116 CCyC no los excluye, así que se aplica
+    el criterio más protector: se devuelve todo, sin descontar lo ya hecho.
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -48,9 +55,11 @@
     </p>
     <p>
         El contrato se celebra el día en que aceptás la propuesta y pagás el anticipo, como explican
-        los <a href="{{ $urlTerminos }}">términos y condiciones</a>. [COMPLETAR: verificar con abogado
-        el cómputo del plazo, en particular si se prorroga cuando el último día es inhábil.]
+        los <a href="{{ $urlTerminos }}">términos y condiciones</a>. Si el último día del plazo es
+        inhábil, el plazo se extiende hasta el primer día hábil siguiente (art. 1110 del Código Civil
+        y Comercial).
     </p>
+    {{-- Fuente: art. 34 Ley 24.240 (10 días corridos desde la celebración o la entrega, lo último) http://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/638/texact.htm y art. 1110 CCyC (prórroga al primer día hábil) http://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm (consultadas 2026-11-30) --}}
 
     <h2 id="como">2. Cómo pedir la revocación</h2>
     <p>
@@ -73,9 +82,12 @@
         correo para que quede constancia escrita.
     </p>
     <p>
-        [COMPLETAR: verificar con abogado si la Resolución 424/2020 exige, además del correo, un
-        formulario en el sitio para pedir la revocación.]
+        No te vamos a pedir que te registres, que uses un formulario determinado ni que hagas ningún
+        otro trámite: cualquier aviso por escrito o por medios electrónicos en el que digas que
+        revocás la contratación es suficiente (art. 1112 del Código Civil y Comercial y Resolución
+        424/2020 de la Secretaría de Comercio Interior).
     </p>
+    {{-- Fuente: Res. 424/2020, arts. 1 y 2 (sin registración previa ni otro trámite; no exige formulario) https://www.boletinoficial.gob.ar/detalleAviso/primera/235729/20201005 ; art. 1112 CCyC http://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm (consultadas 2026-11-30) --}}
 
     <h2 id="codigo">3. Código de tu pedido</h2>
     <p>
@@ -94,7 +106,7 @@
     </p>
     <ul>
         <li><strong>Forma:</strong> por el mismo medio con el que pagaste (transferencia bancaria, PayPal o Stripe) y en la misma moneda, dólares estadounidenses (USD). Las comisiones de la devolución las asume RankPro.</li>
-        <li><strong>Plazo:</strong> [COMPLETAR: plazo máximo para devolver el dinero, a confirmar por el dueño y el abogado].</li>
+        <li><strong>Plazo:</strong> te devolvemos el dinero sin demora y, como máximo, dentro de los <strong>diez (10) días corridos</strong> desde que recibimos tu pedido de revocación.</li>
     </ul>
     <p>
         Si usaste una tarjeta o una pasarela de pago, el momento en que ves el dinero en tu cuenta
@@ -104,9 +116,10 @@
     <h2 id="servicios">5. Servicios ya empezados</h2>
     <p>
         Para no afectar tu derecho, solo empezamos a trabajar dentro de esos diez días si nos lo
-        pedís expresamente. [COMPLETAR: verificar con abogado si, cuando el consumidor pidió empezar
-        antes y revoca dentro del plazo, puede descontarse la parte del servicio ya prestada; el Código
-        Civil y Comercial no excluye expresamente los servicios ya empezados (art. 1116).]
+        pedís expresamente. Aunque nos hayas pedido empezar antes, si revocás dentro del plazo te
+        devolvemos todo lo que pagaste, sin descontar el trabajo ya hecho: la ley no excluye de este
+        derecho a los servicios ya empezados (art. 1116 del Código Civil y Comercial) y ejercerlo no
+        puede costarte nada (art. 1115).
     </p>
 
     <h2 id="baja">6. Arrepentimiento y baja</h2>
@@ -126,9 +139,8 @@
         escribinos igual y lo vemos.
     </p>
     <p>
-        [COMPLETAR: verificar con abogado si la Resolución 424/2020 obliga a un proveedor extranjero
-        sin establecimiento en Argentina y si el enlace al botón de arrepentimiento debe estar en la
-        primera pantalla del sitio además del pie.]
+        Aunque RankPro no tiene establecimiento en Argentina, aplicamos este derecho y este
+        procedimiento a todos los consumidores que nos contratan desde Argentina.
     </p>
     <p>
         Los datos que nos mandes para revocar los usamos solo para tramitar tu pedido, según la

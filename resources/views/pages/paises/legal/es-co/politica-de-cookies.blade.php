@@ -57,9 +57,11 @@
         1581 de 2012, que exige una autorización previa, expresa e informada. Por eso no activamos
         las cookies analíticas ni publicitarias hasta que usted las acepta, y el tratamiento de esos
         datos se explica en nuestra <a href="{{ $urlPolitica }}">política de tratamiento de datos
-        personales</a>. [COMPLETAR: verificar con abogado si la SIC ha publicado criterios sobre
-        cookies que deban reflejarse aquí.]
+        personales</a>.
     </p>
+    {{-- Criterio prudente (para el abogado): no se encontró en sic.gov.co una guía o circular
+         específica sobre cookies (búsqueda 2026-11-30); se aplica la regla general de autorización
+         previa, expresa e informada de la Ley 1581 (art. 9) a toda cookie no técnica. --}}
 
     <h2 id="cookies">3. Cookies que usamos</h2>
     <p><strong>Técnicas (necesarias para el funcionamiento)</strong></p>
@@ -222,8 +224,11 @@
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
         <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo puede borrarlas desde su
-        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
+        navegador. Cuando activemos el píxel de Meta, al rechazar borraremos también la cookie
+        <code>_fbp</code> que guarda en nuestro dominio.
     </p>
+    {{-- Pendiente técnico: hoy COOKIES_DE_MEDICION en resources/js/modules/consent.js no incluye
+         _fbp. Hay que añadirla antes de instalar el píxel para que esta frase sea cierta. --}}
 
     <h2 id="navegador">6. Cómo borrar las cookies en su navegador</h2>
     <p>

@@ -79,3 +79,23 @@
         clip-path: none;
     }
 }
+
+/* Enlace legal obligatorio (botón de arrepentimiento en Argentina, libro de
+   reclamaciones en Perú): con texto visible también en móvil y destacado, porque
+   la norma pide que se vea y sea fácil de encontrar, no solo que exista. */
+.topbar__link--legal {
+    margin-right: auto;
+    padding-inline: 0.625rem;
+    border: 1px solid var(--brand-light);
+    border-radius: 999px;
+    min-height: 28px;
+    margin-block: -0.25rem;
+    color: #ffffff;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.topbar__link--legal:hover {
+    background: var(--brand-light);
+    color: var(--rp-dark-900);
+}

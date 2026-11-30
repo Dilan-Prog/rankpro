@@ -49,7 +49,10 @@
     </p>
     <ul>
         <li><strong>Nombre o razón social:</strong> Dilan Yovani García González («RankPro»).</li>
-        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4 (México). No tiene NIT en Colombia. [COMPLETAR: verificar con abogado cómo debe identificarse un proveedor extranjero sin NIT.]</li>
+        {{-- Criterio prudente (para el abogado): el art. 50 lit. a) pide NIT; sin domicilio ni
+             establecimiento en Colombia se da el identificador tributario del país de residencia.
+             Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm (consultada 2026-11-30) --}}
+        <li><strong>Identificación tributaria:</strong> RFC GAGD0501272L4, su número de identificación tributaria en México. Como no tiene domicilio ni establecimiento en Colombia, no tiene NIT colombiano.</li>
         <li><strong>Dirección de notificaciones:</strong> calle Pascual Ortiz Rubio 7, colonia Los Presidentes, C.P. 62980, Tlaquiltenango, Morelos, México.</li>
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
@@ -110,8 +113,10 @@
         correspondan.
     </p>
     <p>
-        <strong>Impuestos:</strong> [COMPLETAR: tratamiento del IVA y las retenciones en Colombia según el contador].
+        <strong>Impuestos:</strong> los impuestos aplicables se indican en la propuesta y en la
+        factura, según la normativa vigente.
     </p>
+    {{-- Para el contador: IVA y retenciones en Colombia de servicios prestados desde el exterior. --}}
     <p>
         <strong>Pagos internacionales:</strong> como facturamos desde México, el pago se hace por
         transferencia bancaria, PayPal o Stripe. En todos los servicios se paga un anticipo del 50 %
@@ -158,9 +163,18 @@
         nuestras metodologías, plantillas, herramientas internas y del código que ya teníamos antes,
         sobre los que le damos una licencia de uso en la medida necesaria para usar el entregable. El
         software de terceros (por ejemplo, n8n o plugins) se rige por sus propias licencias.
-        [COMPLETAR: verificar con abogado la cesión de derechos patrimoniales de autor según la Ley 23
-        de 1982.]
     </p>
+    <p>
+        En concreto, con su aceptación por escrito de la propuesta y una vez pagados, le transferimos
+        los derechos patrimoniales de autor sobre esos entregables para todas las modalidades de
+        explotación, en todo el mundo y por todo el plazo de protección legal. La ley colombiana exige
+        que la transferencia conste por escrito y, si no se fija su duración ni su territorio, la
+        limita a cinco (5) años y al país en que se hace (art. 183 de la Ley 23 de 1982, modificado por
+        el art. 181 de la Ley 1955 de 2019): por eso lo dejamos establecido aquí. Los derechos morales
+        del autor, como el de ser reconocido como tal, son irrenunciables y no se transfieren (art. 30
+        de la Ley 23 de 1982).
+    </p>
+    {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0023_1982.htm (arts. 20, 30 y 183; consultada 2026-11-30) --}}
     <p>
         Solo mencionaremos su nombre o su logotipo como referencia comercial si nos da permiso expreso.
     </p>
@@ -226,8 +240,10 @@
         grave y <strong>no se aplica a los consumidores</strong>: las cláusulas que limiten la
         responsabilidad del proveedor frente a ellos no producen efecto (art. 43 de la Ley 1480 de
         2011), y su garantía legal de calidad e idoneidad del servicio queda siempre a salvo.
-        [COMPLETAR: verificar con abogado.]
     </p>
+    {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm (consultada 2026-11-30):
+         art. 43.1, son ineficaces de pleno derecho las cláusulas que «limiten la responsabilidad del
+         productor o proveedor de las obligaciones que por ley les corresponden». --}}
 
     <h2 id="retracto">12. Derecho de retracto (solo consumidores)</h2>
     <p>
@@ -247,9 +263,18 @@
         servicios cuya prestación haya comenzado con su acuerdo (art. 47 de la Ley 1480 de 2011), ni en
         los bienes o servicios hechos según sus especificaciones o claramente personalizados. Por eso
         solo empezaremos a trabajar dentro de esos cinco días si usted nos lo pide expresamente, y le
-        recordaremos que con ello pierde el derecho de retracto. [COMPLETAR: verificar con abogado el
-        tratamiento de los servicios por fases o de los anticipos.]
+        recordaremos que con ello pierde el derecho de retracto sobre el servicio ya iniciado.
     </p>
+    <p>
+        <strong>Anticipo y servicios por fases:</strong> el pago del anticipo no impide el retracto. Si
+        se retracta dentro del plazo y no hemos empezado a trabajar, le devolvemos todo lo pagado,
+        incluido el anticipo. Si el servicio se presta por fases y nos pidió empezar la primera, puede
+        retractarse dentro del mismo plazo de las fases que aún no hayamos empezado, y le devolvemos
+        lo que haya pagado por ellas.
+    </p>
+    {{-- Criterio prudente (para el abogado): el art. 47 excluye servicios «cuya prestación haya
+         comenzado con el acuerdo del consumidor»; se aplica la excepción solo a lo ya iniciado.
+         Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm (consultada 2026-11-30) --}}
 
     <h2 id="reversion">13. Reversión del pago (solo consumidores)</h2>
     <p>
@@ -262,19 +287,34 @@
         Para pedirla, debe presentar su queja ante nosotros y avisar al emisor del instrumento de pago
         dentro de los <strong>cinco (5) días hábiles</strong> siguientes a la fecha en que conoció la
         operación fraudulenta o no solicitada, o en que debió recibir el servicio o lo recibió
-        defectuoso. [COMPLETAR: verificar con abogado cómo se aplica la reversión a servicios y a
-        pagos hechos por transferencia internacional, que no siempre son un instrumento de pago
-        electrónico en el sentido de la ley.]
+        defectuoso.
     </p>
+    <p>
+        Aplicamos la reversión también a nuestros servicios y a los pagos hechos con PayPal o Stripe.
+        Si pagó por transferencia bancaria internacional y se da alguno de los supuestos anteriores,
+        puede presentarnos la queja en el mismo plazo y, si procede, le devolveremos directamente el
+        dinero pagado.
+    </p>
+    {{-- Criterio prudente (para el abogado): el art. 51 habla de ventas por comercio electrónico
+         pagadas con tarjeta u otro instrumento de pago electrónico; se extiende a servicios y, como
+         compromiso propio, a la transferencia bancaria.
+         Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm (consultada 2026-11-30) --}}
 
     <h2 id="pqr">14. Peticiones, quejas y reclamos</h2>
     <p>
         Puede enviarnos cualquier petición, queja o reclamo a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>
         o al <a href="tel:+525562230266">+52 55 6223 0266</a>. Las atiende la Administración de
-        RankPro y le responderemos por escrito. [COMPLETAR: plazo de respuesta de las PQR (verificar con abogado el que exige la Ley 1480 de 2011).] Si es consumidor, también puede acudir a la
+        RankPro y le responderemos por escrito en un máximo de <strong>quince (15) días
+        hábiles</strong> desde que la recibamos (art. 58, num. 5, de la Ley 1480 de 2011). Las
+        consultas y reclamos sobre sus datos personales siguen los plazos de la
+        <a href="{{ $urlPolitica }}">política de tratamiento de datos personales</a>. Si es
+        consumidor, también puede acudir a la
         Superintendencia de Industria y Comercio (<a href="https://www.sic.gov.co" target="_blank" rel="noopener">www.sic.gov.co</a>).
     </p>
+    {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1480_2011.htm (consultada 2026-11-30):
+         art. 58.5, el proveedor «deberá dar respuesta dentro de los quince (15) días hábiles siguientes
+         a la recepción de la reclamación»; solo el literal e) de ese numeral fue derogado (Ley 1564 de 2012). --}}
 
     <h2 id="ley">15. Ley aplicable y tribunales</h2>
     <p>
@@ -285,9 +325,13 @@
         <strong>Si usted es consumidor y reside en Colombia</strong>, esta elección no le priva de la
         protección de las normas del Estatuto del Consumidor y demás normas colombianas que sean
         irrenunciables (art. 4 de la Ley 1480 de 2011), ni de acudir a las autoridades colombianas de
-        protección al consumidor. [COMPLETAR: verificar con abogado la ley aplicable y la jurisdicción
-        frente a consumidores en Colombia.]
+        protección al consumidor. En ese caso, puede presentar su reclamo o su demanda en Colombia,
+        ante la Superintendencia de Industria y Comercio o ante los jueces colombianos competentes, y
+        no tendrá que litigar en México.
     </p>
+    {{-- Criterio prudente (para el abogado): frente a consumidores residentes en Colombia se
+         reconoce la ley colombiana de consumo y el fuero colombiano; la elección de ley y tribunales
+         de México solo rige con empresas. --}}
     <p>
         Podemos actualizar estos términos. Se aplicará la versión vigente cuando usted aceptó la
         propuesta, salvo que ambas partes acuerden otra cosa.

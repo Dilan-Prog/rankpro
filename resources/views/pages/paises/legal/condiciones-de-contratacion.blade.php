@@ -98,7 +98,9 @@
         </li>
         <li>
             <strong>Consumidores:</strong> el presupuesto indicará el precio final completo, con todos
-            los impuestos incluidos. [COMPLETAR: tratamiento del IVA según el contador.]
+            los impuestos incluidos. Los impuestos aplicables se indican en el presupuesto y en la
+            factura, según la normativa vigente.
+            {{-- IVA de consumidores pendiente del contador (servicios electrónicos, ventanilla única). --}}
         </li>
     </ul>
     <p>

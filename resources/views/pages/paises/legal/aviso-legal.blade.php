@@ -37,10 +37,14 @@
         <li><strong>Correo electrónico:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono y WhatsApp:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a> (México; las llamadas desde España son internacionales).</li>
     </ul>
+    {{-- Fuente: art. 10.1.c, d y g de la LSSI, https://www.boe.es/buscar/act.php?id=BOE-A-2002-13758 (consultada 2026-11-30).
+         Que el marketing digital no exija autorización ni sea profesión regulada es criterio
+         nuestro (no hay norma que lo regule), pendiente de confirmar por abogado. --}}
     <p>
         La actividad de RankPro (servicios de marketing digital) no es una profesión regulada ni
         requiere autorización administrativa previa, y RankPro no está adherida a ningún código de
-        conducta. [COMPLETAR: verificar con abogado que la actividad no requiere autorización y confirmar que RankPro no está adherida a ningún código de conducta.]
+        conducta, por lo que no hay datos que indicar sobre esos puntos (artículo 10.1, letras c, d
+        y g, de la LSSI).
     </p>
 
     <h2 id="objeto">2. Objeto del sitio</h2>

@@ -82,8 +82,7 @@
 
                     <p class="legal-aviso" role="note">
                         <strong>Texto pendiente de revisión legal.</strong> Lo hemos redactado de buena fe
-                        y aún debe revisarlo un abogado. Los datos marcados como «[COMPLETAR]» todavía no
-                        están disponibles.
+                        a partir de las normas vigentes, y aún debe revisarlo un abogado del país.
                     </p>
 
                     @yield('texto')

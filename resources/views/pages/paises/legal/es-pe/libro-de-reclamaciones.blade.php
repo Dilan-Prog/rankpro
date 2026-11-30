@@ -3,15 +3,19 @@
     Protección y Defensa del Consumidor, y su Reglamento del Libro de
     Reclamaciones, Decreto Supremo 011-2011-PCM y sus modificaciones).
 
-    Por qué es una página y no un formulario: RankPro no tiene establecimiento
-    en Perú y el sitio no tiene un formulario que genere hojas de reclamación
-    con número correlativo. Mientras el abogado no confirme si la obligación
-    del Libro de Reclamaciones virtual alcanza a un proveedor extranjero, se
-    explica cómo reclamar por correo pidiendo los mismos datos que la Hoja de
-    Reclamación, y queda un [COMPLETAR] visible por si hace falta el formulario.
+    Por qué es una página y no (todavía) un formulario: el art. 150 del Código
+    (Ley 32495, 2025) exige libro a «toda plataforma digital de comercio
+    electrónico», y el Reglamento (DS 006-2014-PCM, art. 4-B) pide al
+    «proveedor virtual» (definido como proveedor CON RUC, art. 3.6) el libro
+    virtual en la página de inicio, con copia automática por correo y fecha y
+    hora. RankPro no tiene RUC ni vende en línea, pero se aplica el criterio
+    prudente: se asumen esas reglas y, mientras no exista el formulario web,
+    el canal es el correo, que es el mínimo que el art. 24.5 del Código (DL
+    1729, 2026) exige a los proveedores no domiciliados. El formulario queda
+    como acción para quien integra (ver pendientes-es-pe.md).
 
-    El plazo de respuesta (15 días hábiles improrrogables, art. 24 del Código
-    tras la Ley 31435) se marca para verificar, igual que el resto de reglas.
+    Plazo: 15 días hábiles improrrogables (art. 24.1 del Código, Ley 31435;
+    arts. 6 y 6-B del Reglamento, DS 101-2022-PCM), para reclamos y quejas.
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -39,11 +43,16 @@
         pensabas contratar nuestros servicios desde Perú.
     </p>
     <p>
-        [COMPLETAR: verificar con abogado si la obligación de tener un Libro de Reclamaciones virtual
-        alcanza a un proveedor sin establecimiento en Perú y, si es así, si hace falta un formulario
-        web que genere hojas de reclamación con número correlativo y envíe una copia automática al
-        consumidor.]
+        El Código exige libro de reclamaciones, físico o virtual, a los establecimientos comerciales y a
+        toda plataforma digital de comercio electrónico (art. 150), y su Reglamento regula el libro
+        virtual de quienes venden por internet. RankPro no tiene establecimiento ni RUC en Perú, pero
+        aplica estas reglas como si estuviera obligado: cada reclamo o queja recibe un número
+        correlativo, te enviamos una copia con la fecha y la hora en que lo presentaste, lo respondemos
+        dentro del plazo legal y lo conservamos al menos dos (2) años. Además, como proveedor no
+        domiciliado en Perú, mantenemos operativo el correo del apartado 3 para que puedas hacernos
+        preguntas, reclamos y sugerencias (art. 24.5 del Código).
     </p>
+    {{-- Fuente: https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=17 (Código, arts. 24.5 y 150, texto actualizado al 12/02/2026) y https://busquedas.elperuano.pe/api/visor_html/1041477-1 (DS 006-2014-PCM: arts. 3.6, 4-B, 5 y 12 del Reglamento del Libro de Reclamaciones) (consultada 2026-11-30) --}}
 
     <h2 id="reclamo-queja">2. Reclamo o queja: cuál presentar</h2>
     <ul>
@@ -84,16 +93,19 @@
 
     <h2 id="plazo">5. Constancia y plazo de respuesta</h2>
     <p>
-        Cuando recibamos tu reclamo o queja te enviaremos por correo una constancia con la fecha de
-        recepción y un número de registro con el formato <code>LR-AAAA-NNN</code>: el año y un número
+        Cuando recibamos tu reclamo o queja te enviaremos por correo una copia con la fecha y la hora
+        de recepción y un número de registro con el formato <code>LR-AAAA-NNN</code>: el año y un número
         correlativo que empieza en 001 cada año (por ejemplo, <code>LR-2026-001</code>).
     </p>
     <p>
         Te responderemos por escrito, al correo que nos indiques, en un plazo máximo de
-        <strong>quince (15) días hábiles</strong> improrrogables contados desde que lo recibamos.
-        [COMPLETAR: verificar con abogado el plazo vigente del art. 24 de la Ley 29571, modificado por
-        la Ley 31435, y si se cuenta desde el día de recepción o desde el siguiente.]
+        <strong>quince (15) días hábiles</strong> improrrogables contados desde el día en que lo
+        recibamos, tanto si es un reclamo como si es una queja (art. 24.1 del Código, modificado por la
+        Ley 31435, y arts. 6 y 6-B del Reglamento del Libro de Reclamaciones). No condicionamos la
+        atención de tu reclamo a que pagues antes el servicio ni ninguna otra cantidad (art. 24.3 del
+        Código).
     </p>
+    {{-- Fuente: https://leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/31435-TXM.pdf (Ley 31435, art. 24.1) y https://busquedas.elperuano.pe/api/visor_html/2095978-1 (DS 101-2022-PCM, arts. 6 y 6-B) (consultada 2026-11-30) --}}
 
     <h2 id="indecopi">6. Indecopi</h2>
     <p>

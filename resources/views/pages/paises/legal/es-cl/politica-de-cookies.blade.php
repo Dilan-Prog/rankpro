@@ -59,8 +59,13 @@
         consentimiento libre, informado, específico e inequívoco cuando no hay otra base de licitud.
         Por eso no activamos las cookies analíticas ni publicitarias hasta que las aceptas, y el
         tratamiento de esos datos se explica en nuestra <a href="{{ $urlPolitica }}">política de
-        privacidad</a>. [COMPLETAR: verificar con abogado si la Agencia de Protección de Datos
-        Personales ha publicado criterios sobre cookies que deban reflejarse aquí.]
+        privacidad</a>.
+    </p>
+    {{-- Fuente: la Agencia se crea en el art. primero de la Ley 21.719, que entra en vigencia el 15-10-2027 según la Ley 21.855: https://www.bcn.cl/leychile/navegar?idLey=21855 (consultada 2026-11-30) --}}
+    <p>
+        La Agencia de Protección de Datos Personales asumirá sus funciones cuando entre en vigencia
+        la Ley 21.719, el 15 de octubre de 2027. Si publica criterios o instrucciones sobre cookies,
+        adaptaremos esta política a ellos.
     </p>
 
     <h2 id="cookies">3. Cookies que usamos</h2>
@@ -224,8 +229,10 @@
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
         <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo puedes borrarlas desde tu
-        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
+        navegador. Cuando activemos el píxel de Meta, indicaremos aquí qué ocurre con su cookie
+        <code>_fbp</code> al rechazar.
     </p>
+    {{-- Pendiente técnico: al instalar el píxel de Meta, añadir _fbp a COOKIES_DE_MEDICION en resources/js/modules/consent.js (hoy no la incluye) y nombrarla en la lista de arriba. --}}
 
     <h2 id="navegador">6. Cómo borrar las cookies en tu navegador</h2>
     <p>

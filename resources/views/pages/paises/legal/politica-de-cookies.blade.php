@@ -225,7 +225,10 @@
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
         <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo puedes borrarlas desde tu
-        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
+        navegador. Cuando activemos el píxel de Meta, al rechazar borraremos también
+        <code>_fbp</code>, que se guarda en nuestro dominio.
+        {{-- Compromiso de desarrollo: al instalar el píxel de Meta, el borrado al rechazar
+             (components/analytics) debe incluir _fbp. Si no se implementa, quitar esta frase. --}}
     </p>
 
     <h2 id="navegador">5. Cómo borrar las cookies en tu navegador</h2>

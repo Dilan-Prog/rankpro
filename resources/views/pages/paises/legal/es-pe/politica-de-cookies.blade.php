@@ -57,10 +57,13 @@
         información que recoge es un dato personal y se rige por la Ley 29733 de Protección de Datos
         Personales y su Reglamento. Por eso solo instalamos las cookies analíticas y publicitarias si
         das tu consentimiento previo, informado, expreso e inequívoco en el banner, y puedes retirarlo
-        cuando quieras. [COMPLETAR: verificar con abogado si el Reglamento aprobado por Decreto Supremo
-        016-2024-JUS o la Autoridad Nacional de Protección de Datos Personales fijan reglas propias
-        para las cookies.]
+        cuando quieras. El Reglamento aprobado por Decreto Supremo 016-2024-JUS no tiene reglas propias
+        para las cookies, pero incluye expresamente los «identificadores en línea» entre los datos
+        personales (art. III.4), y considera expreso el consentimiento que se da con un clic
+        (art. 5.1). Si la Autoridad Nacional de Protección de Datos Personales publica criterios propios
+        sobre cookies, adaptaremos esta política.
     </p>
+    {{-- Fuente: https://www.smv.gob.pe/Uploads/DS016_2024_JUS.pdf (arts. III.4 y 5.1; el texto no menciona las cookies) (consultada 2026-11-30) --}}
 
     <h2 id="cookies">3. Cookies que usamos</h2>
     <p><strong>Técnicas (no necesitan consentimiento)</strong></p>
@@ -229,8 +232,10 @@
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
         <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo puedes borrarlas desde tu
-        navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
+        navegador. Cuando activemos el píxel de Meta, al rechazar borraremos también la cookie
+        <code>_fbp</code> de nuestro dominio.
     </p>
+    {{-- Pendiente de código (no legal): al instalar el píxel de Meta, el rechazo debe borrar _fbp; ver pendientes-es-pe.md. --}}
 
     <h2 id="navegador">6. Cómo borrar las cookies en tu navegador</h2>
     <p>

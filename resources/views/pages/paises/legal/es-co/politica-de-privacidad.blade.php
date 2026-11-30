@@ -62,9 +62,14 @@
     <p>
         RankPro es una agencia de marketing digital con su equipo en México que presta servicios en
         remoto a empresas y personas de Colombia. Cuando recogemos datos personales de personas que
-        están en Colombia, los tratamos conforme a esta política. [COMPLETAR: verificar con abogado
-        el alcance de la Ley 1581 de 2012 (art. 2) para un responsable sin establecimiento en Colombia.]
+        están en Colombia, los tratamos conforme a esta política. Aunque no tenemos establecimiento en
+        Colombia, aplicamos a esos datos la Ley 1581 de 2012 y sus decretos reglamentarios, y usted
+        puede ejercer ante nosotros todos los derechos que le reconocen y acudir a la
+        Superintendencia de Industria y Comercio.
     </p>
+    {{-- Criterio prudente (para el abogado): el art. 2 de la Ley 1581 la extiende al responsable «no
+         establecido en territorio nacional» cuando le sea aplicable por normas y tratados; se asume
+         que se aplica. Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_1581_2012.htm (consultada 2026-11-30) --}}
 
     <h2 id="marco">2. Marco legal y definiciones</h2>
     <p>
@@ -125,9 +130,18 @@
     <p>
         No necesitamos autorización en los casos del art. 10 de la Ley 1581 de 2012, por ejemplo
         cuando una entidad pública nos pide la información en ejercicio de sus funciones o cuando se
-        trata de datos de naturaleza pública. [COMPLETAR: verificar con abogado el mecanismo de
-        autorización de cada canal: formulario, WhatsApp, correo y llamadas.]
+        trata de datos de naturaleza pública.
     </p>
+    <p>
+        Cuando nos escribe por el formulario, por WhatsApp o por correo, o nos llama, la autorización
+        que se deduce de esa conducta solo cubre responder su consulta y prepararle una propuesta.
+        Para cualquier otra finalidad, como enviarle información sobre nuestros servicios, le
+        pediremos una autorización expresa aparte. Nunca entendemos su silencio como autorización
+        (Decreto 1377 de 2013, art. 7).
+    </p>
+    {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1377_2013.htm (consultada 2026-11-30)
+         Criterio prudente (para el abogado): la conducta inequívoca se limita a la finalidad que el
+         titular busca al escribir; el resto requiere autorización expresa. --}}
     <p>
         Usted puede revocar la autorización en cualquier momento, salvo que exista un deber legal o
         contractual de conservar los datos, escribiéndonos al correo indicado en el apartado 10.
@@ -176,8 +190,15 @@
         necesario para ejecutar un contrato entre el titular y el responsable.
     </p>
     <ul>
-        <li><strong>México</strong> figura en la lista de países con nivel adecuado de protección que publicó la SIC (Circular Externa 005 de 2017). [COMPLETAR: verificar con abogado que la lista sigue vigente y si el envío de datos que usted nos da directamente es una transferencia en el sentido de la ley.]</li>
-        <li><strong>Proveedores en Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si usted lo acepta): el envío a nuestros encargados es una transmisión y se ampara en un contrato de transmisión de datos (arts. 24 y 25 del Decreto 1377 de 2013) o en las condiciones contractuales del proveedor. [COMPLETAR: verificar con abogado.]</li>
+        {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/circular_superindustria_0005_2017.htm y
+             https://normas.cra.gov.co/gestor/docs/circular_superindustria_0008_2017.htm (consultadas 2026-11-30):
+             la lista del numeral 3.2 (Título V de la Circular Única) incluye México y Estados Unidos de América;
+             la 008/2017 solo añadió Japón. No se encontró norma posterior que los excluya.
+             Criterio prudente (para el abogado): aunque el dato lo entregue el titular directamente al
+             responsable en México, se trata con las garantías de una transferencia internacional. --}}
+        <li><strong>México</strong> figura en la lista de países con nivel adecuado de protección que publicó la SIC (Circular Externa 005 de 2017, modificada por la Circular Externa 008 de 2017). Aunque usted nos entregue sus datos directamente, tratamos su envío a México con las mismas garantías que una transferencia internacional.</li>
+        {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1377_2013.htm (arts. 24 y 25; consultada 2026-11-30) --}}
+        <li><strong>Proveedores en Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si usted lo acepta): Estados Unidos también figura en esa lista de la SIC. El envío a nuestros encargados es una transmisión y se ampara en un contrato de transmisión de datos (arts. 24 y 25 del Decreto 1377 de 2013) o en las condiciones contractuales del proveedor, que les obligan a tratar los datos solo por nuestra cuenta, a protegerlos y a guardar confidencialidad.</li>
         <li><strong>Cuando una empresa colombiana nos encarga tratar datos</strong> de sus propios clientes, firmamos con ella un contrato de transmisión que fija nuestras obligaciones como encargados.</li>
     </ul>
     <p>
@@ -247,7 +268,8 @@
     </p>
     <ul>
         <li><strong>Consultas que no terminan en contrato:</strong> cinco (5) años desde el último contacto, por si retoma la conversación.</li>
-        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine. [COMPLETAR: verificar con abogado.]</li>
+        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine, para atender posibles reclamaciones. Pasado ese plazo, suprimimos sus datos, salvo los de facturación del punto siguiente.</li>
+        {{-- Criterio prudente (para el abogado): plazo corto y cerrado, con supresión al vencer. --}}
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones tributarias y contables aplicables.</li>
         <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
@@ -256,10 +278,13 @@
     <p>
         El Registro Nacional de Bases de Datos (RNBD) que administra la SIC es obligatorio para las
         sociedades y entidades sin ánimo de lucro con activos totales superiores a 100.000 UVT y para
-        las personas jurídicas de naturaleza pública (Decreto 090 de 2018).
-        [COMPLETAR: verificar con abogado si RankPro debe inscribir sus bases de datos en el RNBD
-        según los umbrales vigentes y, si es así, la fecha de inscripción.]
+        las personas jurídicas de naturaleza pública (Decreto 090 de 2018). RankPro es una persona
+        natural, por lo que no está obligada a inscribir sus bases de datos en el RNBD. Esto no la
+        exime de cumplir los demás deberes de la Ley 1581 de 2012 que se describen en esta política.
     </p>
+    {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_0090_2018.htm (consultada 2026-11-30):
+         art. 2.2.2.26.1.2 solo obliga a sociedades y ESAL con activos > 100.000 UVT y a personas
+         jurídicas de naturaleza pública; los considerandos dicen que «serán excluidas las personas naturales». --}}
 
     <h2 id="vigencia">14. Vigencia y cambios</h2>
     <p>

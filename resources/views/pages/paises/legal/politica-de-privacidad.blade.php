@@ -4,7 +4,8 @@
     El RGPD se aplica aunque RankPro esté en México porque ofrece servicios a
     personas que están en la UE (art. 3.2.a). Consecuencias que explican el texto:
      - Hace falta un representante en la UE (art. 27) salvo la excepción del 27.2,
-       que debe valorar un abogado: de momento, «designación pendiente».
+       que no aplicamos (criterio prudente: el tratamiento no es ocasional);
+       de momento, «estamos designando», a la espera de nombre y dirección.
      - México no tiene decisión de adecuación de la Comisión Europea.
 
     Encargados: los que se ven en el código (Google por GTM/GA4, WhatsApp por
@@ -13,8 +14,8 @@
     Google Meet/Teams/Zoom y el panel propio como CRM. El contenedor de GTM
     publicado solo carga GA4 (revisado el 2026-11-30): Google Ads y Meta solo
     entran como destinatarios si se activan y se aceptan sus cookies. Hostinger
-    va con el resto de proveedores de Estados Unidos; la garantía concreta de esa
-    transferencia sigue pendiente de abogado.
+    no está en el Marco de Privacidad de Datos: su transferencia va con las
+    cláusulas contractuales tipo de su DPA (ver la fuente en el apartado 7).
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -46,7 +47,12 @@
         <li><strong>Correo de contacto para privacidad:</strong> <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a></li>
         <li><strong>Teléfono:</strong> <a href="tel:+525562230266">+52 55 6223 0266</a></li>
         <li><strong>Quién atiende tus solicitudes:</strong> Administración de RankPro.</li>
-        <li><strong>Delegado de protección de datos:</strong> no lo hemos designado porque nuestra actividad no está entre los supuestos en que es obligatorio (art. 37 del RGPD y art. 34 de la LOPDGDD). [COMPLETAR: verificar con abogado que no es obligatorio designarlo.]</li>
+        {{-- Fuente: art. 34.1 de la LOPDGDD, https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673 (consultada 2026-11-30).
+             La letra k (publicidad y prospección comercial con tratamientos basados en
+             preferencias o perfiles) es la que podría alcanzar a una agencia: el criterio de que
+             RankPro no la cumple (no elabora perfiles propios; los de Google/Meta los hacen las
+             plataformas) está pendiente de abogado. --}}
+        <li><strong>Delegado de protección de datos:</strong> no lo hemos designado porque nuestra actividad no está entre los supuestos en que es obligatorio (art. 37 del RGPD y art. 34 de la LOPDGDD): no tratamos datos a gran escala ni elaboramos perfiles de las personas a partir de sus preferencias. Cualquier cuestión sobre tus datos la atiende la Administración de RankPro en el correo indicado.</li>
     </ul>
     <p>
         RankPro está establecida en México. Como ofrecemos nuestros servicios a personas y empresas
@@ -61,9 +67,21 @@
         un representante en ella, al que también puedes dirigirte para cualquier cuestión sobre tus
         datos.
     </p>
-    <p><strong>[COMPLETAR: representante en la UE (art. 27 del RGPD) pendiente de designar: nombre, dirección postal en la UE y correo del representante, o verificar con abogado si aplica la excepción del art. 27.2.]</strong></p>
+    {{-- Fuente: art. 27 del RGPD, https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32016R0679,
+         y Directrices 3/2018 del CEPD sobre el ámbito territorial,
+         https://www.edpb.europa.eu/system/files/documents/files/file1/edpb_guidelines_3_2018_territorial_scope_es.pdf (consultadas 2026-11-30).
+         Criterio prudente (pendiente de abogado): con una versión del sitio dirigida a España el
+         tratamiento no es «ocasional», así que no nos acogemos a la excepción del art. 27.2.
+         Cuando se designe, sustituir este párrafo por nombre, dirección en España y correo. --}}
     <p>
-        Mientras tanto, puedes escribirnos directamente al correo indicado arriba.
+        Nuestro tratamiento de datos de personas en España no es ocasional, así que no nos acogemos
+        a la excepción del artículo 27.2 del RGPD. Estamos designando a nuestro representante, que
+        estará en España, y publicaremos aquí su nombre, su dirección postal y su correo en cuanto
+        lo hagamos.
+    </p>
+    <p>
+        Mientras tanto, puedes escribirnos directamente al correo indicado arriba, y también puedes
+        dirigirte a la Agencia Española de Protección de Datos como se explica en el apartado 8.
     </p>
 
     <h2 id="datos">3. Qué datos tratamos</h2>
@@ -165,7 +183,16 @@
         <li><strong>Cuando nos los das tú directamente</strong> (por correo, WhatsApp o el formulario), los recibimos y tratamos en México, con las mismas garantías del RGPD que describe esta política.</li>
         <li><strong>Cuando un exportador establecido en la Unión nos envía datos</strong>, por ejemplo tu empresa cuando nos encarga tratar datos de sus clientes, la transferencia se ampara en las cláusulas contractuales tipo aprobadas por la Comisión Europea (Decisión de Ejecución (UE) 2021/914), que firmamos con el exportador.</li>
         <li><strong>De forma excepcional</strong>, y solo cuando no sea posible lo anterior, nos apoyamos en el artículo 49 del RGPD, por ejemplo cuando la transferencia sea necesaria para ejecutar el contrato que has celebrado con nosotros o las medidas precontractuales que nos has pedido (art. 49.1.b).</li>
-        <li><strong>Proveedores con datos en Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google LLC, Microsoft y Zoom (videollamadas) o Meta Platforms, Inc. (cuando activemos su píxel y solo si lo aceptas): están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-US Data Privacy Framework), que cuenta con decisión de adecuación de la Comisión desde el 10 de julio de 2023. [COMPLETAR: comprobar la adhesión vigente de cada proveedor en dataprivacyframework.gov.] [COMPLETAR: verificar con abogado la garantía de la transferencia de Hostinger a Estados Unidos (Marco de Privacidad de Datos o cláusulas contractuales tipo).]</li>
+        {{-- Fuentes (consultadas 2026-11-30):
+             Decisión de adecuación (UE) 2023/1795: https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj
+             Google LLC: https://policies.google.com/privacy/frameworks
+             Microsoft Corporation: https://www.microsoft.com/en-us/privacy/privacystatement
+             Zoom: https://www.zoom.com/en/trust/gdpr/
+             Meta Platforms, Inc.: https://privacycenter.instagram.com/policies/data_privacy_framework
+             Hostinger (no aparece en el DPF; su DPA usa CCT 2021/914, módulos 2 y 3): https://www.hostinger.com/legal/dpa
+             La lista de dataprivacyframework.gov no se pudo leer de forma automática: la adhesión
+             se toma de la documentación de cada proveedor; conviene revisarla en la lista oficial. --}}
+        <li><strong>Proveedores con datos en Estados Unidos.</strong> Google LLC, Microsoft Corporation y Zoom (videollamadas) y Meta Platforms, Inc. (cuando activemos su píxel y solo si lo aceptas) declaran estar adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-US Data Privacy Framework), que cuenta con decisión de adecuación de la Comisión Europea (Decisión de Ejecución (UE) 2023/1795, de 10 de julio de 2023). Hostinger (alojamiento, correo y n8n) no está adherido a ese marco: la transferencia se ampara en las cláusulas contractuales tipo de la Comisión Europea (Decisión de Ejecución (UE) 2021/914) que incluye su acuerdo de tratamiento de datos.</li>
     </ul>
     <p>
         Puedes pedirnos una copia de las garantías aplicadas escribiendo al correo de contacto.

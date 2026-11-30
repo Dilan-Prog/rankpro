@@ -70,7 +70,11 @@
     </p>
     <p>
         Al escribirnos después de leer este aviso, usted nos autoriza a tratar sus datos para las
-        finalidades indicadas. [COMPLETAR: verificar con abogado si basta esta conducta inequívoca o si
-        hace falta una casilla de autorización en cada canal.]
+        finalidades de responder su consulta y prepararle una propuesta. Para las demás finalidades,
+        como enviarle información sobre nuestros servicios, le pediremos una autorización expresa
+        aparte. Su silencio nunca se entenderá como autorización.
     </p>
+    {{-- Fuente: https://cancilleria.gov.co/sites/default/files/Normograma/docs/decreto_1377_2013.htm (art. 7, conductas inequívocas; consultada 2026-11-30)
+         Criterio prudente (para el abogado): la conducta inequívoca se limita a la finalidad que el
+         titular busca al escribir. Mismo criterio que el apartado 5 de la política. --}}
 @endsection

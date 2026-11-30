@@ -9,18 +9,17 @@
     respuesta, derechos) y añade lo que la ley exige en otros artículos:
     consentimiento (art. 5), sensibles (art. 7), cesión y transferencias
     (arts. 11 y 12), derechos (arts. 14 a 16), seguridad (art. 9) y registro
-    (art. 21). La leyenda de la Disposición 10/2008 va literal en su propio
-    apartado porque la norma exige incluirla en las políticas y formularios.
+    (art. 21). La leyenda obligatoria va literal en su propio apartado: hoy es
+    la del art. 3 de la Resolución AAIP 14/2018, que derogó la Disposición
+    10/2008 y exige exhibir la información del art. 6 antes de recoger datos.
 
-    Puntos delicados, todos con [COMPLETAR: verificar con abogado]:
-     - Si la Ley 25.326 se aplica a un responsable sin establecimiento en
-       Argentina que recoge datos de personas que están allí.
-     - México y Estados Unidos NO figuran entre los países con protección
-       adecuada que reconoce la AAIP (Disposición 60/2016 y sus actualizaciones):
-       por eso el texto se apoya en el consentimiento expreso (art. 12 del
-       Decreto 1558/2001) y en cláusulas contractuales con los encargados.
-     - La inscripción en el Registro Nacional de Bases de Datos (art. 21) para
-       un responsable extranjero.
+    Criterios (fuentes y dudas en pendientes-es-ar, sección del abogado):
+     - La AAIP dice que quien trata datos de personas en Argentina sin estar
+       establecido allí debe inscribirse para cumplir la Ley 25.326: se aplica
+       la ley entera y se inscriben las bases (acción del dueño).
+     - México y Estados Unidos NO figuran entre los países adecuados
+       (Disposición 60/2016 y Resolución AAIP 34/2019): la transferencia se
+       apoya en el consentimiento expreso y en garantías contractuales.
 
     Se usa el voseo («vos», «podés») como el resto de /es-ar. Encargados: los
     mismos que en España y Colombia (Hostinger, panel propio como CRM, n8n
@@ -44,7 +43,7 @@
     <li><a href="#transferencias">Transferencias internacionales</a></li>
     <li><a href="#derechos">Tus derechos</a></li>
     <li><a href="#ejercicio">Cómo ejercer tus derechos</a></li>
-    <li><a href="#leyenda">Información obligatoria (Disposición 10/2008)</a></li>
+    <li><a href="#leyenda">Información obligatoria (Resolución AAIP 14/2018)</a></li>
     <li><a href="#seguridad">Seguridad y conservación</a></li>
     <li><a href="#registro">Registro de bases de datos</a></li>
     <li><a href="#cambios">Cambios en esta política</a></li>
@@ -62,9 +61,11 @@
     <p>
         RankPro es una agencia de marketing digital con su equipo en México que presta servicios en
         remoto a empresas y personas de Argentina. Cuando recogemos datos personales de personas que
-        están en Argentina, los tratamos conforme a esta política. [COMPLETAR: verificar con abogado
-        el alcance de la Ley 25.326 para un responsable sin establecimiento en Argentina.]
+        están en Argentina, los tratamos conforme a esta política y a la Ley 25.326, aunque no
+        tengamos establecimiento en Argentina: la AAIP considera que quien trata datos de personas de
+        Argentina sin estar establecido en el país también debe cumplir esa ley.
     </p>
+    {{-- Fuente: https://www.argentina.gob.ar/aaip/datospersonales/tramites («no se encuentran establecidas en el territorio, deben inscribirse con el fin de dar cumplimiento a la Ley 25326») (consultada 2026-11-30) --}}
 
     <h2 id="marco">2. Marco legal y definiciones</h2>
     <p>
@@ -81,6 +82,7 @@
     <p>
         La autoridad de control de la ley es la Agencia de Acceso a la Información Pública (AAIP).
     </p>
+    {{-- Fuente: Res. AAIP 14/2018 (la AAIP es el Órgano de Control de la Ley 25.326) https://www.argentina.gob.ar/normativa/nacional/norma-307621/texto (consultada 2026-11-30) --}}
 
     <h2 id="datos">3. Qué datos tratamos</h2>
     <ul>
@@ -113,8 +115,12 @@
         Solo tratamos tus datos con tu <strong>consentimiento libre, expreso e informado</strong>
         (art. 5 de la Ley 25.326). Antes de que nos los des te informamos para qué los vamos a usar,
         quién los recibe y cuáles son tus derechos, con esta política y con el aviso que acompaña a
-        cada formulario. [COMPLETAR: verificar con abogado el mecanismo de consentimiento de cada
-        canal (formulario, WhatsApp, correo y llamadas) y si basta con escribirnos tras leer el aviso.]
+        cada formulario. El consentimiento tiene que ser expreso: no lo deducimos de que nos escribas.
+        En el formulario de agenda te pedimos solo los datos necesarios para la cita y los usamos
+        únicamente para gestionarla. Si nos escribís por correo o WhatsApp, o nos llamás, usamos tus datos solo para responderte y, si
+        lo pedís, prepararte una propuesta; en nuestra primera respuesta te enlazamos esta política y
+        te pedimos que confirmes tu consentimiento antes de usarlos para cualquier otra finalidad o de
+        guardarlos en nuestro panel de clientes.
     </p>
     <p>
         No necesitamos tu consentimiento cuando los datos son necesarios para cumplir un contrato que
@@ -161,14 +167,14 @@
         mediante cláusulas contractuales entre quien envía y quien recibe los datos.
     </p>
     <ul>
-        <li><strong>México y Estados Unidos</strong> no figuran, hasta donde sabemos, entre los países que la AAIP considera con protección adecuada. [COMPLETAR: verificar con abogado la lista vigente de la AAIP (Disposición 60/2016 y sus actualizaciones) y qué mecanismo usar: consentimiento expreso, cláusulas contractuales modelo aprobadas por la AAIP u otro.]</li>
-        <li><strong>Proveedores en Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si lo aceptás): el envío se ampara en las condiciones contractuales de protección de datos de cada proveedor. [COMPLETAR: verificar con abogado si esas condiciones bastan para la Ley 25.326.]</li>
+        <li><strong>México y Estados Unidos</strong> no figuran entre los países que la AAIP considera con protección adecuada (Disposición 60/2016 y Resolución AAIP 34/2019). Por eso la transferencia se basa, ante todo, en tu <strong>consentimiento expreso</strong>.</li>
+        <li><strong>Proveedores en Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si lo aceptás): además de tu consentimiento, el envío se ampara en las condiciones contractuales de protección de datos de cada proveedor, que les obligan a tratar los datos solo por nuestra cuenta y a protegerlos.</li>
     </ul>
+    {{-- Fuente: https://www.argentina.gob.ar/aaip/datospersonales/transferencias-internacionales (países adecuados según Disp. 60/2016 y Res. AAIP 34/2019; mecanismos: consentimiento expreso, cláusulas modelo de la Disp. 60/2016 y de la Res. AAIP 198/2023, normas corporativas vinculantes) y https://www.argentina.gob.ar/normativa/nacional/disposición-60-2016-267922/texto (consultadas 2026-11-30) --}}
     <p>
-        Al darnos tus datos después de leer esta política, consentís expresamente que se traten en
-        México y por los proveedores indicados. [COMPLETAR: verificar con abogado si hace falta una
-        casilla de consentimiento específica en los formularios.] Podés pedirnos información sobre las
-        garantías aplicadas escribiendo al correo de contacto.
+        Te pedimos ese consentimiento de forma expresa y separada, con la confirmación que te pedimos
+        en nuestra primera respuesta (apartado 5). Si no lo das, solo usamos tus datos para responder a tu consulta.
+        Podés pedirnos información sobre las garantías aplicadas escribiendo al correo de contacto.
     </p>
 
     <h2 id="derechos">9. Tus derechos</h2>
@@ -204,20 +210,20 @@
         y lo borramos al cerrar el pedido.
     </p>
 
-    <h2 id="leyenda">11. Información obligatoria (Disposición 10/2008)</h2>
+    <h2 id="leyenda">11. Información obligatoria (Resolución AAIP 14/2018)</h2>
     <p>
-        <strong>El titular de los datos personales tiene la facultad de ejercer el derecho de acceso a
-        los mismos en forma gratuita a intervalos no inferiores a seis meses, salvo que se acredite un
-        interés legítimo al efecto conforme lo establecido en el artículo 14, inciso 3 de la Ley
-        Nº 25.326. La Agencia de Acceso a la Información Pública, órgano de control de la Ley
-        Nº 25.326, tiene la atribución de atender las denuncias y reclamos que se interpongan con
-        relación al incumplimiento de las normas sobre protección de datos personales.</strong>
+        <strong>LA AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de
+        la Ley N° 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan
+        quienes resulten afectados en sus derechos por incumplimiento de las normas vigentes en
+        materia de protección de datos personales.</strong>
     </p>
+    {{-- Fuente: Res. AAIP 14/2018, art. 1 (deroga la Disp. 10/2008), art. 2 (exhibir la información del art. 6 de la Ley 25.326 antes de recoger los datos) y art. 3 (texto literal de la leyenda) https://www.argentina.gob.ar/normativa/nacional/norma-307621/texto (consultada 2026-11-30) --}}
     <p>
-        [COMPLETAR: verificar con abogado el texto vigente de la leyenda: la Disposición 10/2008
-        nombra a la antigua Dirección Nacional de Protección de Datos Personales, cuyas funciones
-        asumió la AAIP; confirmar si debe figurar también en cada formulario del sitio.]
-        Podés contactar a la AAIP en <a href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener">www.argentina.gob.ar/aaip</a>.
+        Recordá además que podés ejercer tu derecho de acceso en forma gratuita a intervalos no
+        inferiores a seis meses, salvo que acredites un interés legítimo para hacerlo antes (art. 14,
+        inciso 3, de la Ley 25.326). Esta información y la leyenda anterior están siempre disponibles
+        en esta página, enlazada desde el pie de todo el sitio. Podés contactar a la AAIP en
+        <a href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener">www.argentina.gob.ar/aaip</a>.
     </p>
 
     <h2 id="seguridad">12. Seguridad y conservación</h2>
@@ -229,7 +235,7 @@
     </p>
     <ul>
         <li><strong>Consultas que no terminan en contrato:</strong> cinco (5) años desde el último contacto, por si retomás la conversación.</li>
-        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine. [COMPLETAR: verificar con abogado.]</li>
+        <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine, que es el plazo genérico de prescripción de las acciones en Argentina (art. 2560 del Código Civil y Comercial).</li>
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones fiscales y contables aplicables.</li>
         <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
@@ -237,11 +243,13 @@
     <h2 id="registro">13. Registro de bases de datos</h2>
     <p>
         La Ley 25.326 (art. 21) obliga a inscribir en el Registro Nacional de Bases de Datos que lleva
-        la AAIP las bases de datos públicas y las privadas destinadas a proporcionar informes; la
-        reglamentación y la práctica de la AAIP extienden la inscripción a otras bases privadas.
-        [COMPLETAR: verificar con abogado si RankPro, como responsable extranjero sin establecimiento
-        en Argentina, debe inscribir sus bases de datos y, si es así, el número de inscripción.]
+        la AAIP las bases de datos públicas y las privadas destinadas a proporcionar informes, y la
+        AAIP pide inscribir los archivos y bases que permitan obtener información sobre las personas,
+        también a quienes tratan datos de personas de Argentina sin estar establecidos en el país.
+        Por eso RankPro va a inscribir sus bases de datos en el Registro Nacional de Bases de Datos
+        Personales y publicará aquí el número de inscripción en cuanto la AAIP lo asigne.
     </p>
+    {{-- Fuente: https://www.argentina.gob.ar/aaip/datospersonales/tramites (consultada 2026-11-30); trámite: https://www.argentina.gob.ar/aaip/datospersonales/registra-base-datos-privada . Consultas de responsables no establecidos: registrobasesdedatos@aaip.gob.ar --}}
 
     <h2 id="cambios">14. Cambios en esta política</h2>
     <p>

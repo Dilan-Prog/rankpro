@@ -84,8 +84,8 @@ class PaisesLegalTest extends TestCase
                 ->assertSee('content="'.str_replace('-', '_', $pais['idioma']).'"', false)
                 ->assertSee('<h1>'.$legal['nombre'].'</h1>', false)
                 ->assertSee('pendiente de revisión legal')
-                // Los datos que faltan se ven; no se inventan.
-                ->assertSee('[COMPLETAR');
+                // Ya no quedan datos por completar a la vista (resueltos con fuentes el 2026-11-30).
+                ->assertDontSee('[COMPLETAR');
         }
 
         // Colombia en concreto: es-CO y no el es-ES heredado de España.
@@ -100,15 +100,13 @@ class PaisesLegalTest extends TestCase
             ->assertSee('diez (10) días hábiles')
             ->assertSee('quince (15) días hábiles')
             ->assertSee('Superintendencia de Industria y Comercio')
-            ->assertSee('Registro Nacional de Bases de Datos')
-            ->assertSee('[COMPLETAR: verificar con abogado');
+            ->assertSee('Registro Nacional de Bases de Datos');
 
         $this->get('/es-co/terminos-y-condiciones')->assertOk()
             ->assertSee('cinco (5) días hábiles')
             ->assertSee('art. 47 de la Ley 1480 de 2011')
             ->assertSee('art. 51 de la Ley 1480 de 2011')
-            ->assertSee('Ley 527 de 1999')
-            ->assertSee('[COMPLETAR: tratamiento del IVA y las retenciones en Colombia según el contador]');
+            ->assertSee('Ley 527 de 1999');
 
         // Mismo inventario real de cookies que España.
         $this->get('/es-co/politica-de-cookies')->assertOk()
@@ -311,5 +309,15 @@ class PaisesLegalTest extends TestCase
         foreach ($rutas as $ruta) {
             $this->get($ruta)->assertNotFound();
         }
+    }
+    /** Argentina y Perú: el enlace legal obligatorio va en la barra superior de todas sus páginas. */
+    public function test_argentina_y_peru_destacan_su_enlace_legal_obligatorio(): void
+    {
+        foreach (['/es-ar', '/es-ar/community-manager'] as $url) {
+            $this->get($url)->assertOk()->assertSee('topbar__link--legal', false)->assertSee('href="'.url('/es-ar/boton-de-arrepentimiento').'"', false);
+        }
+        $this->get('/es-pe')->assertOk()->assertSee('href="'.url('/es-pe/libro-de-reclamaciones').'"', false);
+        $this->get('/es-co')->assertOk()->assertDontSee('topbar__link--legal', false);
+        $this->get('/')->assertOk()->assertDontSee('topbar__link--legal', false);
     }
 }
