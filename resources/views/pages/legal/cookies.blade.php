@@ -113,7 +113,9 @@
                     {{-- Tabla verificada contra produccion el 2026-11-29: Set-Cookie del servidor
                          (XSRF-TOKEN, laravel_session), consent.js (rankpro_consent) y el
                          contenedor GTM publicado (solo GA4 G-30QMSCD8G5; sin Google Ads ni Meta).
-                         Si se anade una etiqueta en GTM, hay que anadir aqui sus cookies. --}}
+                         Si se anade una etiqueta en GTM, hay que anadir aqui sus cookies.
+                         Microsoft Clarity (proyecto zlhmrw2fro) se anadio antes de publicar su etiqueta
+                         en GTM; nombres y duraciones segun la documentacion de cookies de Clarity. --}}
                     <p>Estas son las cookies y elementos de almacenamiento que instala hoy este sitio:</p>
                     <div class="legal-tabla" role="region" aria-label="Cookies del sitio" tabindex="0">
                         <table>
@@ -162,6 +164,27 @@
                                     <td>Guarda el estado de la sesión (inicio, número de visita y origen). Solo si la aceptas.</td>
                                     <td>Hasta 2 años*</td>
                                 </tr>
+                                <tr>
+                                    <td><code>_clck</code></td>
+                                    <td>Microsoft Clarity (tercero)</td>
+                                    <td>Analítica</td>
+                                    <td>Guarda un identificador anónimo de Clarity y sus preferencias para reconocer visitas repetidas. Solo si la aceptas.</td>
+                                    <td>1 año*</td>
+                                </tr>
+                                <tr>
+                                    <td><code>_clsk</code></td>
+                                    <td>Microsoft Clarity (tercero)</td>
+                                    <td>Analítica</td>
+                                    <td>Une las páginas que ves en una misma visita para formar una sola grabación de sesión. Solo si la aceptas.</td>
+                                    <td>1 día</td>
+                                </tr>
+                                <tr>
+                                    <td><code>CLID</code>, <code>MUID</code>, <code>ANONCHK</code>, <code>MR</code>, <code>SM</code></td>
+                                    <td>Microsoft (tercero, dominios de Microsoft como <code>clarity.ms</code> y <code>bing.com</code>)</td>
+                                    <td>Analítica</td>
+                                    <td>Las instala Microsoft al cargar Clarity para identificar el navegador en sus servicios y sincronizar ese identificador entre sus dominios. Solo si aceptas las cookies analíticas.</td>
+                                    <td>De la sesión hasta 1 año*</td>
+                                </tr>
                             </tbody>
                         </table>
                     </div>
@@ -182,6 +205,7 @@
                     <ul>
                         <li><strong>Google Analytics</strong>, para medición y estadísticas de uso del sitio.</li>
                         <li><strong>Google Tag Manager</strong>, para administrar las etiquetas de medición. No instala cookies propias.</li>
+                        <li><strong>Microsoft Clarity</strong>, para mapas de calor y grabaciones de sesión que muestran cómo se usa cada página (clics, desplazamiento y movimiento). Clarity oculta lo que escribes en los formularios y solo se carga si aceptas las cookies analíticas.</li>
                     </ul>
                     <p>
                         Las tipografías del sitio se sirven desde nuestro propio servidor, sin pasar por

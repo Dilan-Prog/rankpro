@@ -162,6 +162,7 @@
                     <ul>
                         <li><strong>Google Analytics 4</strong> (Google LLC, Estados Unidos): estadísticas de uso del sitio y medición de contactos.</li>
                         <li><strong>Google Tag Manager</strong> (Google LLC, Estados Unidos): administración de las etiquetas de medición.</li>
+                        <li><strong>Microsoft Clarity</strong> (Microsoft Corporation, Estados Unidos): mapas de calor y grabaciones de sesión anónimas para entender cómo se usa el sitio. Oculta lo que se escribe en los formularios y solo se carga si aceptas las cookies analíticas.</li>
                     <li><strong>Hostinger</strong>: alojamiento del sitio web, del panel de gestión de RankPro (donde se guardan los datos de contacto y de clientes) y del correo electrónico.</li>
                         <li><strong>n8n</strong>: automatización de procesos, instalada en nuestro propio servidor (no en la nube de n8n).</li>
                         <li><strong>Google Meet, Microsoft Teams o Zoom</strong>: videollamadas, según prefiera cada cliente.</li>
@@ -206,7 +207,8 @@
                     <p>
                         Nuestro sitio utiliza cookies y tecnologías similares para recordar tus preferencias,
                         medir el uso del sitio y, en su caso, mostrar publicidad relevante. Las cookies de
-                        medición de Google Analytics (<code>_ga</code> y <code>_ga_*</code>) solo se instalan
+                        medición de Google Analytics (<code>_ga</code> y <code>_ga_*</code>) y de Microsoft
+                        Clarity (<code>_clck</code>, <code>_clsk</code> y las de dominios de Microsoft) solo se instalan
                         si las aceptas en el aviso de cookies que aparece en tu primera visita; si eliges
                         “Solo lo necesario”, se usan únicamente las cookies técnicas de sesión y seguridad.
                     </p>
