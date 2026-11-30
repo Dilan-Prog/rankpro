@@ -35,11 +35,12 @@ const SOLO_NECESARIO = {
 };
 
 /**
- * Cookies que Google escribe en NUESTRO dominio al aceptar (GA4 y Google Ads).
- * Las de dominios de Google (IDE en doubleclick.net) no se pueden borrar desde
+ * Cookies que Google y Microsoft Clarity escriben en NUESTRO dominio al aceptar
+ * (GA4, Google Ads, Clarity: _clck y _clsk). Las de dominios ajenos (IDE en
+ * doubleclick.net, MUID/CLID en dominios de Microsoft) no se pueden borrar desde
  * aqui; la politica de cookies lo explica.
  */
-const COOKIES_DE_MEDICION = /^(_ga|_ga_.+|_gid|_gat.*|_gcl_.+)$/;
+const COOKIES_DE_MEDICION = /^(_ga|_ga_.+|_gid|_gat.*|_gcl_.+|_clck|_clsk)$/;
 
 const almacenamientoDisponible = () => {
     try {
