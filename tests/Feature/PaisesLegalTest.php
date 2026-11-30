@@ -24,7 +24,7 @@ class PaisesLegalTest extends TestCase
     private const LEGALES_MEXICO = ['legal.terminos', 'legal.privacidad', 'legal.cookies'];
 
     /** Una página de servicio por país, para comprobar el pie fuera de la portada. */
-    private const PAGINA_SERVICIO = ['es-es' => 'agencia-seo', 'es-co' => 'agencia-seo'];
+    private const PAGINA_SERVICIO = ['es-es' => 'agencia-seo', 'es-co' => 'agencia-seo', 'es-ec' => 'agencia-seo', 'es-ar' => 'agencia-seo', 'es-cl' => 'agencia-seo', 'es-pe' => 'agencia-seo'];
 
     /** @return list<array{0: string, 1: array<string, string>, 2: array<string, mixed>}> */
     private function legales(?string $soloPais = null): array
