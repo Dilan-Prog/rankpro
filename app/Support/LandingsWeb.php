@@ -98,7 +98,7 @@ class LandingsWeb
                     'texto' => 'Los citamos por el método; no los presentamos como clientes de Cancún.',
                     'puntos' => [
                         ['slug' => 'hotel-fratelli', 't' => 'Hotel Fratelli (Aguascalientes)', 'd' => 'Ocupación de 10 % a 50 % con un proyecto que sumó sistema de gestión, SEO y anuncios. Fuente: datos del cliente.'],
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries, sitio a la medida', 'd' => '+790 % en clics en tres meses; partía de una base pequeña. Fuente: Google Search Console.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries, sitio a la medida', 'd' => 'De 20 clics en junio a 243 en noviembre de 2026; partía de una base pequeña. Fuente: Google Search Console.'],
                         ['slug' => 'industrial-b2b', 't' => 'Industrial B2B, cliente anonimizado', 'd' => '8.6x de retorno en Google Ads, de enero a septiembre de 2026. Fuente: reporte de Google Ads y CRM.'],
                     ],
                 ],
@@ -221,7 +221,7 @@ class LandingsWeb
                     'titulo' => 'Proyectos B2B que puedes revisar',
                     'texto' => 'Son ejemplos de cómo resolvemos este tipo de venta, sin atribuirles una ubicación en Nuevo León.',
                     'puntos' => [
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm: plataforma y cotizaciones', 'd' => 'Sitio y panel a la medida con gestión de cotizaciones por folio, estado y vigencia. Sus clics crecieron 790 % en tres meses desde una base pequeña (Google Search Console).'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm: plataforma y cotizaciones', 'd' => 'Sitio y panel a la medida con gestión de cotizaciones por folio, estado y vigencia. Sus clics pasaron de 20 en junio a 243 en noviembre de 2026, desde una base pequeña (Google Search Console).'],
                         ['slug' => 'industrial-b2b', 't' => 'Ecommerce industrial sin nombre público', 'd' => 'Catálogo estructurado por línea de producto. Google Ads devolvió 8.6 pesos de venta por cada peso entre enero y septiembre de 2026 (reporte de la cuenta y CRM).'],
                     ],
                 ],
@@ -343,7 +343,7 @@ class LandingsWeb
                     'titulo' => 'Dos proyectos que avanzaron por pasos',
                     'texto' => 'Ninguno se presenta como cliente poblano; sirven para ver cómo se escala.',
                     'puntos' => [
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm: inversión conservadora y progresiva', 'd' => 'Comenzó con cautela y hoy suma más de 30 módulos. En un trimestre, sus clics aumentaron 790 % partiendo de muy pocos, según Google Search Console.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm: inversión conservadora y progresiva', 'd' => 'Comenzó con cautela y hoy suma más de 30 módulos. Sus clics pasaron de 20 en junio a 243 en noviembre de 2026, partiendo de muy pocos, según Google Search Console.'],
                         ['slug' => 'hotel-fratelli', 't' => 'Hotel Fratelli, en Aguascalientes', 'd' => 'Digitalizó su operación y sumó SEO y anuncios; su ocupación fue de 10 % a 50 %, dato del hotel.'],
                     ],
                 ],
@@ -466,7 +466,7 @@ class LandingsWeb
                     'titulo' => 'Software propio que ya está en operación',
                     'texto' => 'No los mostramos como clientes tapatíos, sino como evidencia de lo que sabemos construir.',
                     'puntos' => [
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm: de sitio a plataforma', 'd' => 'Ecommerce, ERP, administración y estadísticas en un mismo desarrollo. Fuente: proyecto RankPro. En Search Console, +790 % de clics en tres meses, con un punto de partida bajo.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm: de sitio a plataforma', 'd' => 'Ecommerce, ERP, administración y estadísticas en un mismo desarrollo. Fuente: proyecto RankPro. En Search Console pasó de 20 clics en junio a 243 en noviembre de 2026, con un punto de partida bajo.'],
                         ['slug' => 'industrial-b2b', 't' => 'Ecommerce y automatización, cliente reservado', 'd' => 'Procesos conectados a la tienda. Entre enero y septiembre de 2026, su publicidad en Google retornó 8.6 veces lo invertido, según el reporte y el CRM.'],
                     ],
                 ],
@@ -590,7 +590,7 @@ class LandingsWeb
                     'titulo' => 'Trabajo publicado con fuente',
                     'texto' => 'Estos proyectos no se atribuyen a Tijuana: muestran cómo medimos.',
                     'puntos' => [
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm, proveedor industrial y hotelero', 'd' => 'Sitio propio con cotizaciones integradas; los clics subieron 790 % en un trimestre, desde una cifra inicial baja. Medido en Google Search Console.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm, proveedor industrial y hotelero', 'd' => 'Sitio propio con cotizaciones integradas; sus clics mensuales se multiplicaron por doce entre junio y noviembre de 2026, desde una cifra inicial baja. Medido en Google Search Console.'],
                         ['slug' => 'industrial-b2b', 't' => 'Proveedor B2B con identidad reservada', 'd' => 'Por cada peso en Google Ads vendió 8.6, de enero a septiembre de 2026. Datos del reporte de la cuenta y del CRM.'],
                     ],
                 ],
@@ -712,7 +712,7 @@ class LandingsWeb
                     'titulo' => 'Sitios que puedes abrir y evaluar',
                     'texto' => 'No afirmamos que sean de la capital; valen como muestra de método y de medición.',
                     'puntos' => [
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries, páginas por línea', 'd' => 'Calderas, calentadores y tratamiento de agua con URL propia. Avance de 790 % en clics durante tres meses, con base inicial chica, en Search Console.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries, páginas por línea', 'd' => 'Calderas, calentadores y tratamiento de agua con URL propia. 751 clics orgánicos en seis meses, con base inicial chica, según Search Console.'],
                         ['slug' => 'industrial-b2b', 't' => 'Ecommerce B2B con nombre protegido', 'd' => 'Su cuenta de Google Ads dio un retorno de 8.6 entre enero y septiembre de 2026; lo respaldan el reporte y el CRM.'],
                     ],
                 ],
@@ -835,7 +835,7 @@ class LandingsWeb
                     'titulo' => 'Resultados que puedes verificar',
                     'texto' => 'Se incluyen por el método y no se presentan como clientes de Querétaro.',
                     'puntos' => [
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries, hecho a la medida', 'd' => 'Clics: +790 % en tres meses, con una base pequeña al inicio. La fuente es Google Search Console.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries, hecho a la medida', 'd' => 'Clics: +421 % en los últimos tres meses frente a los tres anteriores, con una base pequeña al inicio. La fuente es Google Search Console.'],
                         ['slug' => 'industrial-b2b', 't' => 'Industrial B2B, nombre reservado', 'd' => 'Retorno de 8.6x en Google Ads durante enero-septiembre de 2026, según el reporte de la cuenta y el CRM.'],
                     ],
                 ],
@@ -963,7 +963,7 @@ class LandingsWeb
                     'texto' => 'El del hotel se incluye solo por su posicionamiento; los otros dos son de otros giros.',
                     'puntos' => [
                         ['slug' => 'hotel-fratelli', 't' => 'Hotel Fratelli: resultado en búsqueda', 'd' => 'Con SEO pasó de no aparecer a 1,330 impresiones y un CTR de 3.1 % en el periodo medido. Fuente: Google Search Console.'],
-                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries: desarrollo a la medida', 'd' => 'Creció 790 % en clics a lo largo de tres meses; su base era pequeña. Lo registra Search Console.'],
+                        ['slug' => 'equiterm-industries', 't' => 'Equiterm Industries: desarrollo a la medida', 'd' => 'De 755 a 12,262 impresiones al mes entre junio y noviembre de 2026; su base era pequeña. Lo registra Search Console.'],
                         ['slug' => 'industrial-b2b', 't' => 'Industrial B2B: anuncios, sin revelar el nombre', 'd' => 'Google Ads le devolvió 8.6x de enero a septiembre de 2026. Consta en el reporte y en su CRM.'],
                     ],
                 ],

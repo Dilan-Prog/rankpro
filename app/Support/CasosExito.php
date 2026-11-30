@@ -245,13 +245,17 @@ class CasosExito
                 'sector' => 'mixto',
                 'ubicacion' => 'Aguascalientes, México',
                 'duracion' => null,
-                'titulo' => 'Un sitio hecho a la medida que en tres meses multiplicó por nueve sus clics',
+                'titulo' => 'Un sitio hecho a la medida que multiplicó por doce sus clics mensuales en Google',
                 'resumen' => 'Comercializadora de calderas, calentadores y tratamiento de agua. Sitio y panel a la medida, SEO preparado para la IA de Google y automatizaciones.',
                 'servicios' => ['desarrollo', 'seo', 'ads', 'automatizacion'],
                 'kpis' => [
-                    ['valor' => '+790 %', 'label' => 'Clics en los últimos 3 meses', 'fuente' => 'gsc'],
-                    ['valor' => '+1,156 %', 'label' => 'Impresiones en los últimos 3 meses', 'fuente' => 'gsc'],
-                    ['valor' => '889', 'label' => 'Impresiones en funciones de IA generativa de Google', 'fuente' => 'gsc'],
+                    // Search Console, 29 de mayo al 28 de noviembre de 2026, sumando la
+                    // tabla por día (cuadra con los totales: 751 clics y 28,697 impresiones).
+                    // Últimos 92 días: 630 clics y 24,376 impresiones; los 92 anteriores:
+                    // 121 clics y 4,321 impresiones.
+                    ['valor' => '751', 'label' => 'Clics orgánicos en 6 meses (mayo a noviembre de 2026)', 'fuente' => 'gsc'],
+                    ['valor' => '+421 %', 'label' => 'Clics en los últimos 3 meses frente a los 3 anteriores', 'fuente' => 'gsc'],
+                    ['valor' => '5,240', 'label' => 'Impresiones en funciones de IA generativa de Google en 6 meses', 'fuente' => 'gsc'],
                 ],
                 'reto' => [
                     'titulo' => 'Crecer en digital sin comprometer el presupuesto',
@@ -268,7 +272,8 @@ class CasosExito
                     ],
                     'seo' => [
                         'Páginas de servicio por línea de producto: calderas, calentadores y tratamiento de agua, incluido el mantenimiento como página propia.',
-                        'Presencia en las funciones de IA generativa de Google: 889 impresiones en el periodo medido.',
+                        'Fichas y contenidos por número de parte y marca (Honeywell, McDonnell & Miller, Clack): búsquedas muy concretas de compradores que ya saben qué pieza necesitan.',
+                        'Presencia en las funciones de IA generativa de Google: 5,240 impresiones en seis meses.',
                     ],
                     'ads' => [],
                     'automatizacion' => [
@@ -280,14 +285,41 @@ class CasosExito
                 ],
                 'resultados' => [
                     'titulo' => 'Crecimiento sostenido, con la curva hacia arriba',
-                    'parrafo' => 'En los últimos tres meses los clics crecieron un 790 % y las impresiones un 1,156 %. Desde el inicio acumula 6,950 impresiones y 211 clics, con una curva ascendente clara en ambos, y ya aparece en las respuestas con IA de Google. Los contactos de empresas que antes no la encontraban llegan mes a mes.',
+                    'parrafo' => 'En seis meses, de mayo a noviembre de 2026, el sitio sumó 751 clics y 28,697 impresiones orgánicas, con un CTR medio del 2.6 %. Pasó de 20 clics en junio a 243 en noviembre, y en los últimos tres meses los clics crecieron un 421 % y las impresiones un 464 % frente a los tres anteriores. Además, ya aparece en las respuestas con IA de Google. Los contactos de empresas que antes no la encontraban llegan mes a mes.',
                     'puntos' => [
                         ['titulo' => '+30 módulos y +160 tablas', 'texto' => 'de plataforma propia sosteniendo la operación, no solo la web.'],
-                        ['titulo' => '889 impresiones en IA generativa:', 'texto' => 'la estructura del sitio ya la entienden los motores de respuesta.'],
-                        ['titulo' => 'Página de mantenimiento de calderas', 'texto' => 'entre las de mayor crecimiento en clics (+200 % en el periodo).'],
+                        ['titulo' => '5,240 impresiones en IA generativa:', 'texto' => 'la estructura del sitio ya la entienden los motores de respuesta.'],
+                        ['titulo' => 'De 755 a 12,262 impresiones al mes', 'texto' => 'entre junio y noviembre: Google lo muestra en cientos de búsquedas de piezas, equipos y mantenimiento.'],
                     ],
                 ],
-                'evolucion' => [],
+                'evolucion' => [
+                    [
+                        'titulo' => 'Clics orgánicos por mes',
+                        'subtitulo' => 'Junio a noviembre de 2026 (noviembre hasta el día 28)',
+                        'fuente' => 'gsc',
+                        'serie' => [
+                            ['label' => 'Jun', 'valor' => '20'],
+                            ['label' => 'Jul', 'valor' => '23'],
+                            ['label' => 'Ago', 'valor' => '84'],
+                            ['label' => 'Sep', 'valor' => '168'],
+                            ['label' => 'Oct', 'valor' => '212'],
+                            ['label' => 'Nov', 'valor' => '243'],
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Impresiones orgánicas por mes',
+                        'subtitulo' => 'Junio a noviembre de 2026 (noviembre hasta el día 28)',
+                        'fuente' => 'gsc',
+                        'serie' => [
+                            ['label' => 'Jun', 'valor' => '755'],
+                            ['label' => 'Jul', 'valor' => '914'],
+                            ['label' => 'Ago', 'valor' => '3,019'],
+                            ['label' => 'Sep', 'valor' => '4,794'],
+                            ['label' => 'Oct', 'valor' => '6,908'],
+                            ['label' => 'Nov', 'valor' => '12,262'],
+                        ],
+                    ],
+                ],
                 'cita' => [
                     'texto' => 'Con una inversión controlada, empezamos a recibir contactos de empresas que antes no nos encontraban.',
                     'autor' => 'Equiterm Industries',

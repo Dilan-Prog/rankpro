@@ -510,7 +510,7 @@
                 <div class="cv-rejilla cv-rejilla--2">
                     <div class="cv-card-soft">
                         <h3>Equiterm Industries, sitio hecho a la medida</h3>
-                        <p>+790 % en clics en tres meses; partía de una base pequeña. Fuente: Google Search Console.</p>
+                        <p>De 20 clics en junio a 243 en noviembre de 2026; partía de una base pequeña. Fuente: Google Search Console.</p>
                         <p><a href="{{ route('casos.show', 'equiterm-industries') }}">Ver el caso de Equiterm</a></p>
                     </div>
                     <div class="cv-card-soft">

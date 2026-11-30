@@ -79,7 +79,7 @@ class CiudadesSeo
                     'titulo' => 'Con qué criterio entramos a un mercado saturado',
                     'parrafos' => [
                         'No tenemos todavía un caso con nombre de una empresa de la capital que podamos enseñarte, y preferimos decirlo. Lo que sí aplicamos es una regla: no perseguir el término más grande hasta haber ganado los específicos.',
-                        'Esa lógica de estructura por línea de servicio es la de Equiterm Industries, que creció 790 % en clics en tres meses según Google Search Console. Es una comercializadora industrial y hotelera, así que tómalo como método y no como promesa para tu giro.',
+                        'Esa lógica de estructura por línea de servicio es la de Equiterm Industries, que pasó de 20 clics en junio a 243 en noviembre de 2026 según Google Search Console. Es una comercializadora industrial y hotelera, así que tómalo como método y no como promesa para tu giro.',
                     ],
                     'caso' => 'equiterm-industries',
                     'enlace' => 'Ver cómo se trabajó Equiterm',
@@ -244,7 +244,7 @@ class CiudadesSeo
                     'titulo' => 'Casos publicados y cómo leerlos desde tu giro',
                     'parrafos' => [
                         'Ninguno de los casos que publicamos se presenta como cliente tapatío. Los usamos para explicar decisiones: qué páginas se crearon, en qué orden y con qué se midió.',
-                        'Si vendes varias líneas, el más cercano es Equiterm: calderas, calentadores y tratamiento de agua con una página por producto. La fuente de su +790 % de clics en tres meses es Google Search Console, y partía de una base pequeña.',
+                        'Si vendes varias líneas, el más cercano es Equiterm: calderas, calentadores y tratamiento de agua con una página por producto. Pasó de 20 clics en junio a 243 en noviembre de 2026 (Google Search Console), desde una base pequeña.',
                     ],
                     'caso' => 'equiterm-industries',
                     'enlace' => 'Revisar la estructura por línea',
