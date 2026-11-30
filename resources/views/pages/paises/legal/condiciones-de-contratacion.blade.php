@@ -188,8 +188,8 @@
     </p>
     <p>
         Cualquiera de las partes puede terminar el contrato si la otra incumple sus obligaciones y no
-        lo corrige en los [COMPLETAR: días para corregir un incumplimiento tras el aviso por escrito]
-        días siguientes a recibir un aviso por escrito. Al terminar, entregamos el trabajo pagado y
+        lo corrige en el plazo indicado en la propuesta, de entre 30 y 60 días naturales según el
+        servicio, desde que recibe el aviso por escrito. Al terminar, entregamos el trabajo pagado y
         los accesos, y el cliente abona lo prestado hasta esa fecha.
     </p>
     <p>
@@ -269,7 +269,7 @@
         protección de las normas imperativas españolas (artículo 6 del Reglamento (CE) n.º 593/2008,
         Roma I), y puedes acudir a los tribunales de tu domicilio, que son también los únicos ante los
         que podemos demandarte nosotros (artículo 18 del Reglamento (UE) n.º 1215/2012). RankPro no
-        está adherida a ningún sistema de arbitraje de consumo. [COMPLETAR: confirmar que RankPro no está adherida a ningún sistema de arbitraje de consumo.] Para
+        está adherida a ningún sistema de arbitraje de consumo. Para
         cualquier reclamación, escríbenos primero a
         <a href="mailto:administracion@rankprosolutions.com.mx">administracion@rankprosolutions.com.mx</a>;
         también puedes acudir a los servicios de consumo de tu comunidad autónoma o de tu ayuntamiento.

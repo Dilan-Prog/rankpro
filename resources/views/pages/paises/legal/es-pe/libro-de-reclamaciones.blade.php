@@ -85,8 +85,8 @@
     <h2 id="plazo">5. Constancia y plazo de respuesta</h2>
     <p>
         Cuando recibamos tu reclamo o queja te enviaremos por correo una constancia con la fecha de
-        recepción y un número de registro. [COMPLETAR: definir el formato del número correlativo de
-        registro.]
+        recepción y un número de registro con el formato <code>LR-AAAA-NNN</code>: el año y un número
+        correlativo que empieza en 001 cada año (por ejemplo, <code>LR-2026-001</code>).
     </p>
     <p>
         Te responderemos por escrito, al correo que nos indiques, en un plazo máximo de

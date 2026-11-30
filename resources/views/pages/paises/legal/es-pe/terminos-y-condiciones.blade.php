@@ -195,8 +195,8 @@
     </p>
     <p>
         Cualquiera de las partes puede terminar el contrato si la otra incumple sus obligaciones y no
-        lo corrige en los [COMPLETAR: días para corregir un incumplimiento tras el aviso por escrito]
-        días siguientes a recibir un aviso por escrito. Al terminar, entregamos el trabajo pagado y
+        lo corrige en el plazo indicado en la propuesta, de entre treinta (30) y sesenta (60) días
+        calendario según el servicio, desde que recibe el aviso por escrito. Al terminar, entregamos el trabajo pagado y
         los accesos, y el cliente paga lo prestado hasta esa fecha.
     </p>
     <p>

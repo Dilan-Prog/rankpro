@@ -122,7 +122,7 @@
                     <td>De terceros, en nuestro dominio</td>
                 </tr>
                 <tr>
-                    <td><code>_ga_&lt;ID&gt;</code></td>
+                    <td><code>_ga_30QMSCD8G5</code></td>
                     <td>Google (Google Analytics 4)</td>
                     <td>Mantener el estado de la sesión de medición.</td>
                     <td>2 años</td>
@@ -148,21 +148,21 @@
                 <tr>
                     <td><code>_gcl_au</code></td>
                     <td>Google (Google Ads)</td>
-                    <td>Medir qué visitas de nuestros anuncios terminan en un contacto (conversiones).</td>
+                    <td>Medir qué visitas de nuestros anuncios terminan en un contacto (conversiones). <strong>Solo si activamos la medición de Google Ads; hoy no se usan.</strong></td>
                     <td>90 días</td>
                     <td>De terceros, en nuestro dominio</td>
                 </tr>
                 <tr>
                     <td><code>_gcl_aw</code></td>
                     <td>Google (Google Ads)</td>
-                    <td>Guardar el identificador del clic en un anuncio para atribuirle la conversión.</td>
+                    <td>Guardar el identificador del clic en un anuncio para atribuirle la conversión. <strong>Solo si activamos la medición de Google Ads; hoy no se usan.</strong></td>
                     <td>90 días</td>
                     <td>De terceros, en nuestro dominio</td>
                 </tr>
                 <tr>
                     <td><code>IDE</code>, <code>test_cookie</code></td>
                     <td>Google (doubleclick.net)</td>
-                    <td>Remarketing: mostrar anuncios a quien ya visitó el sitio y medir su eficacia.</td>
+                    <td>Remarketing: mostrar anuncios a quien ya visitó el sitio y medir su eficacia. <strong>Solo si activamos la medición de Google Ads; hoy no se usan.</strong></td>
                     <td>13 meses (<code>IDE</code>) y 15 minutos (<code>test_cookie</code>)</td>
                     <td>De terceros, en dominio de Google</td>
                 </tr>
@@ -184,8 +184,9 @@
         </table>
     </div>
     <p>
-        <strong>[COMPLETAR: revisar en producción las etiquetas publicadas en el contenedor de Google
-        Tag Manager y añadir aquí las cookies de cualquier otra herramienta que incluya.]</strong>
+        Revisamos el contenedor de Google Tag Manager el 30 de noviembre de 2026: la versión
+        publicada solo carga Google Analytics 4. Si añadimos otra herramienta, actualizaremos esta
+        lista con sus cookies.
     </p>
     <p>
         Las duraciones de Google y de Meta son las habituales que indican los propios proveedores y
@@ -226,7 +227,7 @@
         que está al pie de todas las páginas: vuelve a abrir el banner y puedes elegir de nuevo.
         Si antes aceptaste y ahora rechazas, dejamos de usar las cookies analíticas y publicitarias y
         borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
-        <code>_ga_&lt;ID&gt;</code>, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
+        <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
         propios dominios, como <code>IDE</code> o <code>fr</code>, solo puedes borrarlas desde tu
         navegador. [COMPLETAR: al instalar el píxel de Meta, comprobar que al rechazar se borra también <code>_fbp</code> y añadirla a esta lista.]
     </p>

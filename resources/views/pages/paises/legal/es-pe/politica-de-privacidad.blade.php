@@ -151,14 +151,13 @@
         cuenta nuestra y protegerlos:
     </p>
     <ul>
-        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
+        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en Estados Unidos. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
         <li><strong>Correo electrónico:</strong> Hostinger, que nos presta también el correo de rankprosolutions.com.mx.</li>
-        <li><strong>Google</strong> (Google Tag Manager, Google Analytics 4 y Google Ads), solo si aceptas las cookies. Google LLC tiene su sede en Estados Unidos.</li>
+        <li><strong>Google</strong> (Google Tag Manager y Google Analytics 4), solo si aceptas las cookies. Hoy no usamos Google Ads para medir: si activamos su medición, también se cargará solo si aceptas las cookies. Google LLC tiene su sede en Estados Unidos.</li>
         <li><strong>WhatsApp</strong>, si eliges escribirnos por ahí. El servicio lo presta una empresa del grupo Meta, que además trata tus datos por su cuenta según su propia política de privacidad.</li>
         <li><strong>Meta Platforms</strong> (píxel de Meta), solo si aceptas su cookie en el banner. Todavía no está instalado: lo activaremos próximamente y, cuando lo hagamos, solo se cargará si lo aceptas. El detalle está en la <a href="{{ $urlCookies }}">política de cookies</a>.</li>
-        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor (no usamos el servicio n8n Cloud). [COMPLETAR: confirmar si ese servidor es el de Hostinger o de otro proveedor, y en qué país está.]</li>
+        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor, el mismo de Hostinger en Estados Unidos (no usamos el servicio n8n Cloud).</li>
         <li><strong>Videollamadas:</strong> Google Meet, Microsoft Teams o Zoom, según lo que prefiera el cliente.</li>
-        <li><strong>Contabilidad y asesoría:</strong> [COMPLETAR: despacho contable o asesoría, si tiene acceso a datos de clientes].</li>
     </ul>
 
     <h2 id="flujo">8. Flujo transfronterizo de datos</h2>
@@ -171,7 +170,7 @@
     </p>
     <ul>
         <li><strong>México:</strong> es donde está nuestro equipo y donde tratamos tus datos para responderte y prestarte el servicio.</li>
-        <li><strong>Estados Unidos y otros países:</strong> donde están los servidores de algunos de nuestros proveedores, como Google, Microsoft y Zoom (videollamadas), Meta (cuando activemos su píxel y solo si lo aceptas) y, según se confirme, Hostinger. Exigimos a estos proveedores que protejan los datos mediante sus condiciones contractuales.</li>
+        <li><strong>Estados Unidos y otros países:</strong> donde están los servidores de algunos de nuestros proveedores, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) y Meta (cuando activemos su píxel y solo si lo aceptas). Exigimos a estos proveedores que protejan los datos mediante sus condiciones contractuales.</li>
     </ul>
     <p>
         [COMPLETAR: verificar con abogado si México y Estados Unidos ofrecen un nivel adecuado según la
@@ -185,7 +184,7 @@
         <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine.</li>
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones tributarias y contables aplicables.</li>
         <li><strong>Reclamos y quejas:</strong> [COMPLETAR: verificar con abogado el plazo mínimo de conservación de las hojas de reclamación que exige el reglamento del Libro de Reclamaciones].</li>
-        <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan [COMPLETAR: plazo de retención configurado en GA4, 2 o 14 meses].</li>
+        <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
     <p>Pasados esos plazos, suprimimos los datos o los anonimizamos.</p>
 

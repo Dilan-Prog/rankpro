@@ -143,7 +143,7 @@
         <li><strong>Clientes:</strong> mientras dure la relación y, después, durante cinco (5) años desde que termine.</li>
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco (5) años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones tributarias y contables aplicables.</li>
         <li><strong>Comunicaciones comerciales:</strong> hasta que te opongas o revoques el consentimiento.</li>
-        <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan [COMPLETAR: plazo de retención configurado en GA4, 2 o 14 meses].</li>
+        <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
     <p>
         Pasados esos plazos, eliminamos los datos o los anonimizamos.
@@ -156,14 +156,13 @@
         obliga a usarlos únicamente por cuenta nuestra y a protegerlos:
     </p>
     <ul>
-        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
+        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en Estados Unidos. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
         <li><strong>Correo electrónico:</strong> Hostinger, que nos presta también el correo de rankprosolutions.com.mx.</li>
-        <li><strong>Google</strong> (Google Tag Manager, Google Analytics 4 y Google Ads), solo si aceptas las cookies. Google LLC tiene su sede en Estados Unidos.</li>
+        <li><strong>Google</strong> (Google Tag Manager y Google Analytics 4), solo si aceptas las cookies. Hoy no usamos Google Ads para medir: si activamos su medición, también se cargará solo si aceptas las cookies. Google LLC tiene su sede en Estados Unidos.</li>
         <li><strong>WhatsApp</strong>, si eliges escribirnos por ahí. El servicio lo presta una empresa del grupo Meta, que además trata tus datos como responsable según su propia política de privacidad.</li>
         <li><strong>Meta Platforms</strong> (píxel de Meta), solo si aceptas su cookie en el banner. Todavía no está instalado: lo activaremos próximamente y, cuando lo hagamos, solo se cargará si lo aceptas. El detalle está en la <a href="{{ $urlCookies }}">política de cookies</a>.</li>
-        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor (no usamos el servicio n8n Cloud). [COMPLETAR: confirmar si ese servidor es el de Hostinger o de otro proveedor, y en qué país está.]</li>
+        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor, el mismo de Hostinger en Estados Unidos (no usamos el servicio n8n Cloud).</li>
         <li><strong>Videollamadas:</strong> Google Meet, Microsoft Teams o Zoom, según lo que prefiera el cliente.</li>
-        <li><strong>Contabilidad y asesoría:</strong> [COMPLETAR: despacho contable o asesoría, si tiene acceso a datos de clientes].</li>
     </ul>
 
     <h2 id="transferencias">7. Transferencias internacionales</h2>
@@ -176,8 +175,7 @@
     </p>
     <ul>
         <li><strong>México:</strong> recibimos y tratamos en México los datos que nos das directamente (por correo, WhatsApp o el formulario), con las garantías que describe esta política. [COMPLETAR: verificar con abogado el mecanismo de la transferencia a México (nivel adecuado, garantías o excepción por ejecución del contrato) y si el envío que haces tú directamente es una transferencia en el sentido de la ley.]</li>
-        <li><strong>Alojamiento y correo (Hostinger):</strong> [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea].</li>
-        <li><strong>Proveedores de Estados Unidos</strong>, como Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si lo aceptas): el envío se ampara en las condiciones contractuales de cada proveedor. [COMPLETAR: verificar con abogado el mecanismo de transferencia a Estados Unidos que exige la LOPDP.]</li>
+        <li><strong>Proveedores de Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google, Microsoft y Zoom (videollamadas) o Meta (cuando activemos su píxel y solo si lo aceptas): el envío se ampara en las condiciones contractuales de cada proveedor. [COMPLETAR: verificar con abogado el mecanismo de transferencia a Estados Unidos que exige la LOPDP.]</li>
         <li><strong>Cuando una empresa ecuatoriana nos encarga tratar datos</strong> de sus propios clientes, firmamos con ella un contrato de encargo que fija nuestras obligaciones y las garantías de la transferencia.</li>
     </ul>
     <p>

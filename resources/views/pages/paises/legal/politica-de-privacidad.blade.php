@@ -7,13 +7,14 @@
        que debe valorar un abogado: de momento, «designación pendiente».
      - México no tiene decisión de adecuación de la Comisión Europea.
 
-    Encargados: los que se ven en el código (Google por GTM/GA4/Ads, WhatsApp por
+    Encargados: los que se ven en el código (Google por GTM/GA4, WhatsApp por
     los enlaces wa.me) y los que ha confirmado el dueño: Hostinger (hosting y
-    correo), n8n autoalojado, Google Meet/Teams/Zoom y el panel propio como CRM.
-    Meta solo entra como destinatario si se acepta su cookie: el píxel aún no
-    está instalado. El país de los servidores de Hostinger sigue sin confirmar
-    («en EU» puede ser Estados Unidos o la Unión Europea), y de eso depende la
-    garantía de la transferencia: por eso queda en [COMPLETAR].
+    correo, servidores en Estados Unidos), n8n autoalojado en ese mismo servidor,
+    Google Meet/Teams/Zoom y el panel propio como CRM. El contenedor de GTM
+    publicado solo carga GA4 (revisado el 2026-11-30): Google Ads y Meta solo
+    entran como destinatarios si se activan y se aceptan sus cookies. Hostinger
+    va con el resto de proveedores de Estados Unidos; la garantía concreta de esa
+    transferencia sigue pendiente de abogado.
 --}}
 @extends('pages.paises.legal._marco')
 
@@ -130,7 +131,7 @@
         <li><strong>Clientes:</strong> mientras dure la relación y, después, bloqueados durante cinco años desde que termine.</li>
         <li><strong>Facturación y contabilidad:</strong> los mismos cinco años desde el fin de la relación o, si es más largo, el plazo que exijan las obligaciones fiscales y contables aplicables.</li>
         <li><strong>Comunicaciones comerciales:</strong> hasta que te opongas o retires el consentimiento.</li>
-        <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan [COMPLETAR: plazo de retención configurado en GA4, 2 o 14 meses].</li>
+        <li><strong>Cookies:</strong> la duración indicada en la <a href="{{ $urlCookies }}">política de cookies</a>. Los datos de Google Analytics se conservan 14 meses.</li>
     </ul>
     <p>
         Pasados esos plazos, suprimimos los datos o los anonimizamos. «Bloquear» significa que solo
@@ -146,14 +147,13 @@
         del RGPD:
     </p>
     <ul>
-        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
+        <li><strong>Alojamiento web y servidor:</strong> Hostinger, cuyos servidores están en Estados Unidos. En ese mismo alojamiento funciona el panel propio de RankPro, el software con el que gestionamos los contactos y los clientes: no usamos un CRM de terceros.</li>
         <li><strong>Correo electrónico:</strong> Hostinger, que nos presta también el correo de rankprosolutions.com.mx.</li>
-        <li><strong>Google</strong> (Google Tag Manager, Google Analytics 4 y Google Ads), solo con tu consentimiento para las cookies. Para usuarios del Espacio Económico Europeo el proveedor es Google Ireland Limited, que puede transferir datos a Google LLC (EE. UU.).</li>
+        <li><strong>Google</strong> (Google Tag Manager y Google Analytics 4), solo con tu consentimiento para las cookies. Hoy no usamos Google Ads para medir: si activamos su medición, también se cargará solo con tu consentimiento. Para usuarios del Espacio Económico Europeo el proveedor es Google Ireland Limited, que puede transferir datos a Google LLC (EE. UU.).</li>
         <li><strong>WhatsApp</strong>, si eliges escribirnos por ahí. Para usuarios europeos el servicio lo presta WhatsApp Ireland Limited, del grupo Meta, que trata además tus datos como responsable según su propia política de privacidad.</li>
         <li><strong>Meta Platforms</strong> (píxel de Meta), solo si aceptas su cookie en el banner. Todavía no está instalado: lo activaremos próximamente y, cuando lo hagamos, solo se cargará si lo aceptas. El detalle está en la <a href="{{ $urlCookies }}">política de cookies</a>.</li>
-        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor (no usamos el servicio n8n Cloud). [COMPLETAR: confirmar si ese servidor es el de Hostinger o de otro proveedor, y en qué país está.]</li>
+        <li><strong>n8n</strong>, la herramienta con la que automatizamos procesos internos y de clientes. Está instalada en nuestro propio servidor, el mismo de Hostinger en Estados Unidos (no usamos el servicio n8n Cloud).</li>
         <li><strong>Videollamadas:</strong> Google Meet, Microsoft Teams o Zoom, según lo que prefiera el cliente.</li>
-        <li><strong>Contabilidad y asesoría:</strong> [COMPLETAR: despacho contable o asesoría, si tiene acceso a datos de clientes].</li>
     </ul>
 
     <h2 id="transferencias">7. Transferencias internacionales</h2>
@@ -165,8 +165,7 @@
         <li><strong>Cuando nos los das tú directamente</strong> (por correo, WhatsApp o el formulario), los recibimos y tratamos en México, con las mismas garantías del RGPD que describe esta política.</li>
         <li><strong>Cuando un exportador establecido en la Unión nos envía datos</strong>, por ejemplo tu empresa cuando nos encarga tratar datos de sus clientes, la transferencia se ampara en las cláusulas contractuales tipo aprobadas por la Comisión Europea (Decisión de Ejecución (UE) 2021/914), que firmamos con el exportador.</li>
         <li><strong>De forma excepcional</strong>, y solo cuando no sea posible lo anterior, nos apoyamos en el artículo 49 del RGPD, por ejemplo cuando la transferencia sea necesaria para ejecutar el contrato que has celebrado con nosotros o las medidas precontractuales que nos has pedido (art. 49.1.b).</li>
-        <li><strong>Alojamiento y correo (Hostinger):</strong> [COMPLETAR: confirmar si los servidores de Hostinger están en Estados Unidos o en la Unión Europea]. [COMPLETAR: si están en Estados Unidos, verificar con abogado la garantía de la transferencia (Marco de Privacidad de Datos o cláusulas contractuales tipo).]</li>
-        <li><strong>Proveedores de Estados Unidos</strong>, como Google LLC, Microsoft y Zoom (videollamadas) o Meta Platforms, Inc. (cuando activemos su píxel y solo si lo aceptas): están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-US Data Privacy Framework), que cuenta con decisión de adecuación de la Comisión desde el 10 de julio de 2023. [COMPLETAR: comprobar la adhesión vigente de cada proveedor en dataprivacyframework.gov.]</li>
+        <li><strong>Proveedores con datos en Estados Unidos</strong>, como Hostinger (alojamiento, correo y n8n), Google LLC, Microsoft y Zoom (videollamadas) o Meta Platforms, Inc. (cuando activemos su píxel y solo si lo aceptas): están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-US Data Privacy Framework), que cuenta con decisión de adecuación de la Comisión desde el 10 de julio de 2023. [COMPLETAR: comprobar la adhesión vigente de cada proveedor en dataprivacyframework.gov.] [COMPLETAR: verificar con abogado la garantía de la transferencia de Hostinger a Estados Unidos (Marco de Privacidad de Datos o cláusulas contractuales tipo).]</li>
     </ul>
     <p>
         Puedes pedirnos una copia de las garantías aplicadas escribiendo al correo de contacto.
