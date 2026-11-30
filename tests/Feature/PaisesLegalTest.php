@@ -141,6 +141,24 @@ class PaisesLegalTest extends TestCase
         }
     }
 
+    /**
+     * El contenedor de GTM publica GA4 y Microsoft Clarity en todo el sitio, también
+     * en los países. Si una política de cookies no lista las de Clarity, informa mal
+     * de lo que se instala y el consentimiento deja de ser informado.
+     */
+    public function test_las_politicas_de_cada_pais_declaran_clarity(): void
+    {
+        foreach (array_keys(PaisesLegal::todos()) as $pais) {
+            $this->get(PaisesLegal::url($pais, 'politica-de-cookies'))->assertOk()
+                ->assertSee('<code>_clck</code>', false)
+                ->assertSee('<code>_clsk</code>', false)
+                ->assertSee('Microsoft Clarity')
+                ->assertDontSee('solo carga Google Analytics 4');
+            $this->get(PaisesLegal::url($pais, 'politica-de-privacidad'))->assertOk()
+                ->assertSee('<strong>Microsoft Clarity</strong>', false);
+        }
+    }
+
     public function test_las_legales_no_aparecen_en_el_hreflang(): void
     {
         foreach ($this->legales() as [$ruta]) {

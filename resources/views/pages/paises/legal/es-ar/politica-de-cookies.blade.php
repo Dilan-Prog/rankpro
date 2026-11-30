@@ -129,6 +129,27 @@
                     <td>2 años</td>
                     <td>De terceros, en nuestro dominio</td>
                 </tr>
+                <tr>
+                    <td><code>_clck</code></td>
+                    <td>Microsoft (Microsoft Clarity)</td>
+                    <td>Reconocer visitas repetidas con un identificador anónimo de Clarity.</td>
+                    <td>1 año</td>
+                    <td>De terceros, en nuestro dominio</td>
+                </tr>
+                <tr>
+                    <td><code>_clsk</code></td>
+                    <td>Microsoft (Microsoft Clarity)</td>
+                    <td>Unir las páginas de una misma visita en una sola grabación de sesión.</td>
+                    <td>1 día</td>
+                    <td>De terceros, en nuestro dominio</td>
+                </tr>
+                <tr>
+                    <td><code>CLID</code>, <code>MUID</code>, <code>ANONCHK</code>, <code>MR</code>, <code>SM</code></td>
+                    <td>Microsoft (dominios como <code>clarity.ms</code> y <code>bing.com</code>)</td>
+                    <td>Identificar el navegador en los servicios de Microsoft y sincronizar ese identificador entre sus dominios.</td>
+                    <td>De la sesión hasta 1 año</td>
+                    <td>De terceros, en dominios de Microsoft</td>
+                </tr>
             </tbody>
         </table>
     </div>
@@ -185,12 +206,13 @@
         </table>
     </div>
     <p>
-        Revisamos el contenedor de Google Tag Manager el 30 de noviembre de 2026: la versión
-        publicada solo carga Google Analytics 4. Si añadimos otra herramienta, actualizaremos esta
+        Revisamos el contenedor de Google Tag Manager el 29 de noviembre de 2026: la versión
+        publicada carga Google Analytics 4 y Microsoft Clarity, este último para ver mapas de calor y
+        grabaciones anónimas de las visitas (oculta lo que se escribe en los formularios). Si añadimos otra herramienta, actualizaremos esta
         lista con sus cookies.
     </p>
     <p>
-        Las duraciones de Google y de Meta son las habituales que indican los propios proveedores y
+        Las duraciones de Google, Microsoft y Meta son las habituales que indican los propios proveedores y
         pueden cambiar. Podés consultar cómo usa Google las cookies en su política de privacidad
         (policies.google.com), y Meta en su política de cookies, e impedir la medición de Google
         Analytics en todos los sitios con su complemento de inhabilitación para navegadores.
@@ -221,9 +243,9 @@
         Podés cambiar de opinión cuando quieras con el botón <strong>«Configurar cookies»</strong>
         que está al pie de todas las páginas: vuelve a abrir el banner y podés elegir de nuevo.
         Si antes aceptaste y ahora rechazás, dejamos de usar las cookies analíticas y publicitarias y
-        borramos las que Google haya guardado en nuestro dominio (<code>_ga</code>,
-        <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google y Meta guardan en sus
-        propios dominios, como <code>IDE</code> o <code>fr</code>, solo podés borrarlas desde tu
+        borramos las que Google y Microsoft Clarity hayan guardado en nuestro dominio (<code>_ga</code>, <code>_clck</code>, <code>_clsk</code>,
+        <code>_ga_30QMSCD8G5</code> y, si llegamos a activar Google Ads, <code>_gcl_*</code>). Las que Google, Microsoft y Meta guardan en sus
+        propios dominios, como <code>IDE</code>, <code>MUID</code> o <code>fr</code>, solo podés borrarlas desde tu
         navegador. Cuando activemos el píxel de Meta, al rechazar borraremos también la cookie
         <code>_fbp</code> que guarda en nuestro dominio.
     </p>
