@@ -247,7 +247,7 @@
 
     <h2 id="cambios">14. Cambios en esta política</h2>
     <p>
-        Esta política rige desde el [COMPLETAR: fecha de publicación]. Si la cambiamos de forma
+        Esta política rige desde el 30 de noviembre de 2026. Si la cambiamos de forma
         sustancial, te lo vamos a avisar antes de aplicar los cambios y, si afectan a la finalidad
         del tratamiento, te pediremos de nuevo tu consentimiento. Consultá también la
         <a href="{{ $urlCookies }}">política de cookies</a> y los

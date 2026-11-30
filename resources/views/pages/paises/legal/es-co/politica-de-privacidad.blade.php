@@ -265,7 +265,7 @@
 
     <h2 id="vigencia">14. Vigencia y cambios</h2>
     <p>
-        Esta política rige desde el [COMPLETAR: fecha de publicación]. Las bases de datos se mantendrán vigentes mientras RankPro desarrolle su
+        Esta política rige desde el 30 de noviembre de 2026. Las bases de datos se mantendrán vigentes mientras RankPro desarrolle su
         actividad y durante los plazos de conservación del apartado 12.
     </p>
     <p>
