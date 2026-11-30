@@ -19,7 +19,7 @@
         'pais' => 'México',
         'ancla' => 'Agencia de Marketing Digital en México',
         'url' => route('home'),
-        'lugar' => 'Tlaquiltenango, Morelos',
+        'lugar' => 'Cuernavaca, Morelos',
         'actual' => ! isset($pais),
     ]];
     foreach (\App\Support\Paises::todos() as $slugPais => $datosPais) {
