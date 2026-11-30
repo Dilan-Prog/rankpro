@@ -792,6 +792,171 @@ class Servicios
                     ],
                 ],
             ],
+
+            // MX-01 (plan por país, 29/11/2026). «tienda en línea» 1,900/mes, KD 17 (Semrush MX).
+            // Solo Shopify y desarrollo a medida: son las plataformas que RankPro trabaja.
+            'tiendas-en-linea' => [
+                'slug' => 'tiendas-en-linea',
+                'nombre' => 'Tiendas en Línea',
+                'gradient' => 'gradient-3',
+                'icon' => '<circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>',
+                'tags' => ['Shopify', 'A medida', 'Pagos'],
+                'resumen' => 'Tiendas en línea en Shopify o a medida, con pagos, envíos y medición desde el primer día.',
+                'meta_title' => 'Tiendas en Línea para Empresas en México | RankPro',
+                'meta_description' => 'Creamos tu tienda en línea en Shopify o a medida: catálogo, pagos, envíos y medición. Para empresas de todo México. Cotiza tu proyecto.',
+                'h1' => 'Tiendas en línea para empresas en México',
+                'actualizado' => '2026-11-29',
+                'schema_nombre' => 'Desarrollo de tiendas en línea',
+                'schema_tipo' => 'Comercio electrónico',
+                'cta' => 'Cotizar mi tienda en línea',
+                'guias_titulo' => 'Antes de abrir tu tienda',
+                'guias' => [
+                    'como-hacer-una-tienda-en-linea' => 'Cómo hacer una tienda en línea',
+                    'cuanto-cuesta-una-pagina-web' => '¿Cuánto cuesta una página web?',
+                    'shopify-vs-woocommerce' => 'Shopify vs WooCommerce vs Tiendanube: cuál elegir',
+                ],
+                'relacionado' => [
+                    'titulo' => 'Si todavía no necesitas vender en línea',
+                    'texto' => 'Cuando lo que buscas es presentar tu empresa y recibir cotizaciones, un sitio bien hecho rinde más que una tienda. Revisa nuestro servicio de',
+                    'servicio' => 'desarrollo-web',
+                    'ancla' => 'desarrollo web',
+                ],
+                'intro' => 'Hacemos tiendas en línea para empresas que quieren vender por internet sin depender solo de marketplaces ni de mensajes sueltos por WhatsApp. Trabajamos con Shopify cuando el catálogo y la operación encajan en una plataforma probada, y con desarrollo a medida cuando hay reglas de precio, inventarios o integraciones que una plantilla no resuelve. En los dos casos la tienda sale con pagos, envíos, avisos legales y medición configurados, para que sepas desde el primer pedido qué canal te trae ventas.',
+                'secciones' => [
+                    [
+                        'titulo' => '¿Tienda en línea o catálogo con WhatsApp?',
+                        'parrafos' => [
+                            'No todas las empresas necesitan una tienda virtual completa desde el inicio. Si vendes pocos productos, con precios que cambian o que requieren asesoría, un catálogo bien hecho con botón de WhatsApp puede ser el primer paso correcto. Lo decimos antes de cotizar, porque montar carrito, pagos y logística para ventas que de todos modos se cierran por teléfono es gastar en lo que no se usa.',
+                            'La tienda en línea tiene sentido cuando el cliente ya sabe lo que quiere y prefiere comprar a cualquier hora: refacciones, consumibles, ropa, alimentos empacados, productos con precio fijo. Ahí cada paso que le quitas entre ver el producto y pagar se convierte en ventas, y la tienda trabaja también cuando tu equipo descansa.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Shopify o desarrollo a medida: cómo lo decidimos',
+                        'parrafos' => [
+                            'Shopify es nuestra opción para la mayoría de las tiendas: es estable, se actualiza solo, tiene pasarelas de pago listas para México y tu equipo puede cargar productos, precios y promociones sin programar. Lo configuramos con un diseño propio, estructura pensada para SEO y las apps justas, porque cada app extra suma un costo mensual y puede volver lenta la tienda.',
+                            'El desarrollo a medida entra cuando el negocio no cabe en una plantilla: listas de precios por cliente, ventas a mayoristas con crédito, productos configurables, conexión con un ERP o con el sistema de facturación que ya usas. Lo programamos con Laravel, con el código en tu repositorio y un panel hecho para tu operación.',
+                            'La decisión depende del catálogo, del volumen de pedidos, de quién administrará la tienda y de las integraciones necesarias. La tomamos contigo en la primera etapa y la dejamos por escrito con sus razones.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Pagos, envíos y facturación',
+                        'parrafos' => [
+                            'Configuramos los métodos de pago que usan tus clientes en México: tarjeta, transferencia o pagos en efectivo en tiendas de conveniencia, según la pasarela que elijas. Revisamos las comisiones contigo antes de activar cada una, porque cambian el margen de cada venta.',
+                            'Para los envíos dejamos tarifas claras por zona o por peso, y la conexión con paqueterías cuando el volumen lo justifica. Si emites facturas electrónicas, definimos cómo las pide el cliente y cómo llegan los datos a tu sistema, para que tu equipo no los capture dos veces.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Medición y SEO desde el primer pedido',
+                        'parrafos' => [
+                            'Entregamos la tienda con Google Analytics 4, Google Tag Manager y los eventos de comercio electrónico probados: ver producto, agregar al carrito, iniciar el pago y compra. Con eso sabes cuánto vendes por canal y en qué paso se van los clientes.',
+                            'La estructura se construye para posicionar: una URL por categoría y por producto, textos propios en lugar de descripciones copiadas del proveedor, imágenes ligeras y datos estructurados de producto. Una tienda que nadie encuentra depende para siempre de pagar anuncios.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Errores frecuentes al abrir una tienda en línea',
+                        'parrafos' => [
+                            'Cargar el catálogo completo antes de probar que alguien compra, elegir la plataforma por el precio de la mensualidad sin contar comisiones ni apps, copiar fichas de producto del fabricante y lanzar sin medir son los errores que más vemos. Ninguno se nota el día del lanzamiento; todos se notan a los tres meses.',
+                            'Por eso trabajamos por etapas: primero lo esencial para vender, después las mejoras que piden los datos reales.',
+                        ],
+                    ],
+                ],
+                'entregables' => [
+                    'Definición de catálogo, flujo de compra y plataforma (Shopify o a medida).',
+                    'Diseño propio de la tienda, pensado primero para celular.',
+                    'Carga o migración de productos con estructura de categorías para SEO.',
+                    'Pasarela de pago, envíos y avisos legales configurados.',
+                    'Google Analytics 4 y Tag Manager con eventos de comercio electrónico probados.',
+                    'Capacitación para administrar productos, pedidos y promociones.',
+                    'Accesos y cuentas a nombre de tu empresa.',
+                ],
+                'faqs' => [
+                    ['p' => '¿Cuánto cuesta una tienda en línea?', 'r' => 'Depende de la plataforma, el número de productos, el diseño y las integraciones. Se cotiza después de revisar tu catálogo y tu operación.', 'guia' => 'cuanto-cuesta-una-pagina-web'],
+                    ['p' => '¿Trabajan con Shopify o hacen tiendas a medida?', 'r' => 'Las dos cosas. Shopify cuando tu operación encaja en la plataforma; desarrollo a medida cuando necesitas reglas de precio, integraciones o procesos propios.'],
+                    ['p' => '¿Puedo administrar la tienda yo mismo?', 'r' => 'Sí. Te capacitamos para cargar productos, cambiar precios, revisar pedidos y crear promociones sin depender de nosotros.'],
+                    ['p' => '¿La tienda queda a nombre de mi empresa?', 'r' => 'Sí. La cuenta de Shopify, el dominio, la pasarela de pago y, en desarrollos a medida, el repositorio del código quedan a nombre de tu empresa.'],
+                    ['p' => '¿Pueden migrar mi tienda actual?', 'r' => 'Sí. Migramos productos, clientes y, cuando es posible, el historial de pedidos, con redirecciones para no perder el posicionamiento ganado.'],
+                    ['p' => '¿También me ayudan a conseguir ventas?', 'r' => 'Sí, si lo necesitas: campañas en Google Shopping, SEO para categorías y productos, y medición para saber qué canal vende.'],
+                ],
+            ],
+
+            // MX-02 (plan por país, 29/11/2026). «desarrollo de software a medida» 390/mes, KD 12 (Semrush MX).
+            'desarrollo-de-software-a-medida' => [
+                'slug' => 'desarrollo-de-software-a-medida',
+                'nombre' => 'Software a Medida',
+                'gradient' => 'gradient-4',
+                'icon' => '<rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="m10 9-3 3 3 3"></path><path d="m14 15 3-3-3-3"></path>',
+                'tags' => ['Laravel', 'ERP/CRM', 'Integraciones'],
+                'resumen' => 'Sistemas internos, ERP, CRM y portales hechos para tu operación, con el código en tu repositorio.',
+                'meta_title' => 'Desarrollo de Software a Medida en México | RankPro',
+                'meta_description' => 'Desarrollo de software a medida para empresas: sistemas internos, ERP, CRM, portales e integraciones. Código en tu repositorio. Agenda una llamada.',
+                'h1' => 'Desarrollo de software a medida para empresas',
+                'actualizado' => '2026-11-29',
+                'schema_nombre' => 'Desarrollo de software a medida',
+                'schema_tipo' => 'Desarrollo de software',
+                'cta' => 'Agendar llamada de descubrimiento',
+                'guias_titulo' => 'Para decidir con información',
+                'guias' => [
+                    'desarrollo-de-aplicaciones-web' => 'Desarrollo de aplicaciones web: qué son y cuándo conviene',
+                    'cuanto-cuesta-un-software-a-medida' => '¿Cuánto cuesta un software a medida?',
+                    'que-es-la-automatizacion-de-procesos' => '¿Qué es la automatización de procesos?',
+                ],
+                'relacionado' => [
+                    'titulo' => 'Cuando basta con conectar lo que ya tienes',
+                    'texto' => 'Si tus sistemas funcionan y el problema es pasar datos de uno a otro a mano, una automatización suele resolverlo antes y con menos inversión. Conoce nuestro servicio de',
+                    'servicio' => 'automatizacion-de-procesos',
+                    'ancla' => 'automatización de procesos',
+                ],
+                'intro' => 'Desarrollamos software a medida para empresas cuya operación ya no cabe en hojas de cálculo ni en sistemas genéricos: control de pedidos, inventarios, cotizaciones, portales para clientes, tableros internos o un ERP y un CRM ajustados a cómo trabajas. Antes de programar entendemos el proceso con quien lo opera todos los días, y si una herramienta comercial lo resuelve mejor, te lo decimos. Cuando el desarrollo tiene sentido, lo hacemos por etapas, con el código en tu repositorio y documentación para que no dependas de nosotros.',
+                'secciones' => [
+                    [
+                        'titulo' => 'Cuándo conviene software a medida (y cuándo no)',
+                        'parrafos' => [
+                            'Un sistema a medida tiene sentido cuando tu forma de trabajar es parte de lo que te distingue, cuando pagas licencias de varias herramientas que no se hablan entre sí o cuando tu equipo dedica horas a copiar datos de un lugar a otro. También cuando un proceso crítico depende de un archivo de Excel que solo una persona entiende.',
+                            'No conviene cuando un software comercial cubre el ochenta por ciento de lo que necesitas y lo demás se ajusta con configuración. En ese caso es más barato y más rápido adoptar la herramienta y conectarla. Esa comparación la hacemos contigo al inicio, con costos de licencias, de desarrollo y de mantenimiento a la vista.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Qué desarrollamos',
+                        'parrafos' => [
+                            'Sistemas internos para operaciones: pedidos, inventarios, producción, servicios en campo o cualquier flujo que hoy se lleva en papel o en hojas de cálculo. ERP y CRM a medida cuando los comerciales no se adaptan a tu proceso de venta o a tu forma de facturar.',
+                            'Portales para clientes y proveedores donde consulten pedidos, descarguen documentos o levanten solicitudes sin escribirte. Tableros para dirección con los indicadores que hoy se arman a mano cada lunes.',
+                            'Integraciones entre lo que ya usas: tu sistema contable, tu tienda en línea, tu CRM, WhatsApp o las plataformas de tus clientes, para que el dato se capture una sola vez.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Cómo trabajamos',
+                        'parrafos' => [
+                            'Empezamos con una etapa de descubrimiento: sesiones con las personas que operan el proceso, revisión de los documentos y sistemas actuales, y un mapa de lo que debe hacer el software. De ahí sale un alcance por etapas con prioridades claras.',
+                            'Después un prototipo navegable para validar pantallas y flujos antes de programar. Corregir en esta fase es mucho más barato que cambiar un sistema terminado. El desarrollo avanza en entregas que tu equipo prueba con datos reales, y cada entrega queda documentada.',
+                            'Programamos con Laravel y tecnologías estándar, para que cualquier equipo con experiencia pueda mantener el sistema en el futuro.',
+                        ],
+                    ],
+                    [
+                        'titulo' => 'Propiedad del código, seguridad y mantenimiento',
+                        'parrafos' => [
+                            'El código vive en un repositorio a nombre de tu empresa desde el primer día, y los servidores y dominios también. Entregamos documentación técnica y de uso, de forma que puedas cambiar de proveedor sin empezar de cero.',
+                            'Cuidamos accesos por rol, respaldos, registro de cambios y el manejo de datos personales conforme a la ley mexicana. Después del lanzamiento ofrecemos mantenimiento y mejoras con un alcance acordado por escrito.',
+                        ],
+                    ],
+                ],
+                'entregables' => [
+                    'Descubrimiento del proceso con las personas que lo operan.',
+                    'Alcance por etapas y comparación contra software comercial.',
+                    'Prototipo navegable antes de programar.',
+                    'Desarrollo por entregas con pruebas sobre datos reales.',
+                    'Integraciones con los sistemas que ya usas.',
+                    'Código en tu repositorio, documentación técnica y de uso.',
+                    'Capacitación al equipo y plan de mantenimiento.',
+                ],
+                'faqs' => [
+                    ['p' => '¿Cuánto cuesta un software a medida?', 'r' => 'Depende del alcance, las integraciones, el número de usuarios y el mantenimiento. Se cotiza después de la etapa de descubrimiento.', 'guia' => 'cuanto-cuesta-un-software-a-medida'],
+                    ['p' => '¿De quién es el código?', 'r' => 'De tu empresa. Trabajamos en un repositorio a tu nombre desde el inicio y entregamos la documentación.'],
+                    ['p' => '¿Pueden integrar el sistema con lo que ya uso?', 'r' => 'Sí, siempre que los sistemas lo permitan por API, archivos o base de datos. Lo revisamos en el descubrimiento.'],
+                    ['p' => '¿Es mejor un software a medida o uno comercial?', 'r' => 'Depende de qué tan particular sea tu proceso. Comparamos las dos opciones con costos a la vista y te recomendamos la que conviene.'],
+                    ['p' => '¿Dan mantenimiento después de entregar?', 'r' => 'Sí. El mantenimiento y las mejoras se acuerdan por escrito con un alcance mensual o por proyecto.'],
+                    ['p' => '¿Trabajan con empresas fuera de la Ciudad de México?', 'r' => 'Sí. Trabajamos de forma remota con empresas de todo México.'],
+                ],
+            ],
         ];
     }
 

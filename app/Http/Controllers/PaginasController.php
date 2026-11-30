@@ -152,8 +152,9 @@ class PaginasController extends Controller
 
         // Las tarjetas del blog son las del servicio mexicano equivalente, igual
         // que en su landing; el inicio del país no tiene servicio.
-        $servicioMx = str_starts_with($pagina['equivale'], '/servicios/')
-            ? substr($pagina['equivale'], strlen('/servicios/'))
+        $equivale = Paises::equivalenteMx(Paises::todos()[$pais], $pagina) ?? '';
+        $servicioMx = str_starts_with($equivale, '/servicios/')
+            ? substr($equivale, strlen('/servicios/'))
             : null;
 
         return view('pages.paises.show', [

@@ -6,7 +6,7 @@ namespace App\Support\Colombia;
  * Página /es-co (español de Colombia). La registra App\Support\PaisColombia::paginas().
  * Misma forma y mismas reglas que las páginas de App\Support\PaisEspana.
  *
- * Por qué este enfoque: el inicio reparte hacia las siete páginas de servicio
+ * Por qué este enfoque: el inicio reparte hacia las nueve páginas de servicio
  * y deja claro desde el primer párrafo que el equipo está en México, porque no
  * hay oficina, clientes ni casos en Colombia que mostrar. Se usan las
  * expresiones con volumen en Colombia según Semrush («agencia de marketing
@@ -47,6 +47,8 @@ class Inicio
                         ['t' => 'Automatización de procesos', 'd' => 'Flujos con n8n, bots de WhatsApp e IA que liberan a tu equipo de tareas repetidas.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Ver automatización'],
                         ['t' => 'Desarrollo de aplicaciones', 'd' => 'Apps para tus clientes o herramientas internas, desde la idea hasta su lanzamiento.', 'ir' => 'desarrollo-de-aplicaciones', 'enlace' => 'Ver desarrollo de aplicaciones'],
                         ['t' => 'Analítica web', 'd' => 'GA4, Tag Manager y tableros para saber de dónde salen tus ventas.', 'ir' => 'analitica-web', 'enlace' => 'Ver analítica web'],
+                        ['t' => 'Tiendas virtuales', 'd' => 'Tu catálogo a la venta en Shopify o con desarrollo propio, con pagos por PSE y tarjeta.', 'ir' => 'tiendas-virtuales', 'enlace' => 'Ver tiendas virtuales'],
+                        ['t' => 'Software a medida', 'd' => 'Sistemas internos, portales y conexiones para procesos que un programa genérico no cubre.', 'ir' => 'software-a-medida', 'enlace' => 'Ver desarrollo de software'],
                     ],
                 ],
                 [

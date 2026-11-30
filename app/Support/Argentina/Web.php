@@ -6,12 +6,13 @@ namespace App\Support\Argentina;
  * Página /es-ar/diseno-web (español de Argentina). La registra App\Support\PaisArgentina::paginas().
  * Misma forma y mismas reglas que las páginas de App\Support\PaisColombia.
  *
- * Por qué este enfoque: en Argentina «tienda online» busca tanto como «páginas
- * web», así que la tienda tiene sección propia y está en el h1. Se dice
- * «tienda online» y nunca «tienda en línea», que allí no se usa (por eso el
- * texto del enlace a la guía es propio aunque el slug sea el mexicano).
- * Tiendanube se nombra como alternativa real a Shopify porque es la plataforma
- * más extendida entre las pymes argentinas, sin presentarnos como partners.
+ * Por qué este enfoque: la página apunta a «diseño web» y «páginas web». Desde el
+ * plan de contenido del 29/11/2026, «tienda online» tiene página propia
+ * (/es-ar/tienda-online), así que salió del title y del h1 para no competir con
+ * ella y aquí solo se la presenta con una tarjeta que la enlaza. Solo hacemos
+ * tiendas en Shopify o a medida: Tiendanube no se ofrece. Se dice «tienda
+ * online» y nunca «tienda en línea», que allí no se usa (por eso el texto del
+ * enlace a la guía es propio aunque el slug sea el mexicano).
  * Voseo en todo («querés», «mandanos»): el tuteo suena extranjero allí.
  */
 class Web
@@ -23,15 +24,15 @@ class Web
             'slug' => 'diseno-web',
             'equivale' => '/servicios/desarrollo-web',
             'nombre' => 'Diseño web',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'web',
             'servicio' => 'Diseño y desarrollo web',
-            'meta_title' => 'Diseño Web y Tienda Online en Argentina | RankPro',
-            'meta_description' => 'Diseño web y desarrollo web para empresas de Argentina: páginas web rápidas y tienda online en Shopify, Tiendanube o a medida. Equipo en México, en remoto.',
-            'h1' => 'Diseño de *páginas web* y tiendas online en Argentina',
-            'intro' => 'Hacemos páginas web y tiendas online para empresas argentinas que necesitan un sitio que cargue rápido, se entienda desde el celular y convierta visitas en consultas o ventas. El diseño web y el desarrollo los resuelve nuestro equipo en México, en remoto.',
+            'meta_title' => 'Diseño Web y Páginas Web en Argentina | RankPro',
+            'meta_description' => 'Diseño web y desarrollo web para empresas de Argentina: páginas web rápidas, claras desde el celular y medibles. Equipo en México, en remoto.',
+            'h1' => 'Diseño de *páginas web* para empresas de Argentina',
+            'intro' => 'Hacemos páginas web para empresas argentinas que necesitan un sitio que cargue rápido, se entienda desde el celular y convierta visitas en consultas o ventas. El diseño web y el desarrollo los resuelve nuestro equipo en México, en remoto.',
             'cta' => 'Pedir presupuesto web',
-            'mensaje' => 'Hola RankPro, les escribo desde Argentina. Quiero un presupuesto para mi página web o mi tienda online.',
+            'mensaje' => 'Hola RankPro, les escribo desde Argentina. Quiero un presupuesto para mi página web.',
             'guias' => [
                 // Slugs publicados en producción (los de /servicios/desarrollo-web).
                 // El texto de la guía de tiendas es propio: «en línea» no se usa en Argentina.
@@ -57,12 +58,14 @@ class Web
                     ],
                 ],
                 [
-                    'id' => 'tienda-online',
-                    'titulo' => 'Crear una *tienda online*: Shopify, Tiendanube o a medida',
+                    'id' => 'vender',
+                    'titulo' => '¿Lo que querés es *vender* por internet?',
                     'texto' => [
-                        'Si querés crear una tienda online en Argentina, la primera decisión es la plataforma. Tiendanube es muy usada en el país, se integra con pasarelas de cobro y operadores logísticos locales y suele ser una buena opción para arrancar o para catálogos simples.',
-                        'Una tienda Shopify conviene cuando pensás vender también fuera de Argentina, necesitás muchas aplicaciones o buscás un diseño más flexible. El desarrollo a medida tiene sentido cuando el negocio tiene reglas propias: listas de precios por cliente, venta mayorista o conexión con tu sistema de gestión.',
-                        'No empujamos una plataforma por costumbre. Te mostramos qué ganás y qué resignás con cada alternativa, y elegimos juntos.',
+                        'Si el objetivo es cobrar pedidos y no solo recibir consultas, lo que necesitás es una tienda, y eso lo trabajamos aparte: catálogo, cuotas, envíos y conexión con tu sistema de gestión, en Shopify o con desarrollo a medida.',
+                        'Un sitio institucional y una tienda pueden convivir bajo el mismo dominio. Muchas empresas arrancan por las páginas de servicios y suman el carrito cuando el catálogo está listo.',
+                    ],
+                    'tarjetas' => [
+                        ['t' => 'Tienda online', 'd' => 'Tiendas en Shopify o a medida, con medios de pago, envíos y ventas medidas.', 'ir' => 'tienda-online', 'enlace' => 'Ver tienda online'],
                     ],
                 ],
                 [
@@ -103,7 +106,7 @@ class Web
                     'texto' => [
                         'El equipo de diseño y desarrollo trabaja en México. Las revisiones se hacen sobre una versión de prueba que abrís desde tu computadora o tu celular, y los comentarios quedan anotados en un documento compartido.',
                         'Como Buenos Aires está tres horas adelante, las presentaciones de diseño las agendamos en la mañana de México. Así te queda el resto del día para revisar con calma.',
-                        'El dominio, el hosting y la tienda quedan registrados a nombre de tu empresa. Si algún día querés cambiar de proveedor, te llevás todo.',
+                        'El dominio, el hosting y el sitio quedan registrados a nombre de tu empresa. Si algún día querés cambiar de proveedor, te llevás todo.',
                     ],
                 ],
                 [
@@ -118,11 +121,11 @@ class Web
                 ],
             ],
             'faqs' => [
-                ['p' => '¿Trabajan con Tiendanube?', 'r' => 'Sí. Si Tiendanube es la mejor opción para tu negocio, diseñamos y configuramos la tienda ahí. Recomendamos la plataforma que convenga, sin compromiso con ninguna.'],
+                ['p' => '¿Con qué plataforma arman los sitios?', 'r' => 'Elegimos según lo que tu equipo vaya a editar y lo que el sitio tenga que hacer. Si además querés vender, armamos la tienda en Shopify o a medida.'],
                 ['p' => '¿Qué diferencia hay entre diseño web y desarrollo web?', 'r' => 'El diseño web define cómo se ve y cómo se recorre el sitio; el desarrollo web es la programación que lo hace funcionar. Nosotros resolvemos las dos partes.'],
                 ['p' => '¿Voy a poder editar la página web por mi cuenta?', 'r' => 'Sí. Te entregamos un panel para cambiar textos, fotos y productos, y una capacitación grabada para tu equipo.'],
                 ['p' => '¿Rediseñan sitios que ya existen?', 'r' => 'Sí. Primero revisamos qué páginas traen visitas desde Google para no perderlas al cambiar, y armamos las redirecciones necesarias.'],
-                ['p' => '¿Cuánto cuesta una tienda online?', 'r' => 'Depende de la plataforma, la cantidad de productos y las integraciones. Te pasamos el presupuesto cuando conocemos el catálogo y cómo vendés.'],
+                ['p' => '¿Cuánto cuesta una página web?', 'r' => 'Depende de la cantidad de páginas, el diseño y las integraciones que lleve. Te pasamos el presupuesto cuando conocemos tu negocio y lo que el sitio tiene que lograr.'],
             ],
             'cierre' => [
                 'titulo' => '¿Tu sitio está a la altura de lo que vendés?',

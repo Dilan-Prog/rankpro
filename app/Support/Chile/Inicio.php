@@ -24,7 +24,7 @@ class Inicio
             'slug' => '',
             'equivale' => '/',
             'nombre' => 'Chile',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'panel',
             'meta_title' => 'Agencia de Marketing Digital para Chile | RankPro',
             'meta_description' => 'Agencia de marketing digital en remoto para empresas de Chile: SEO, diseño de páginas web, community manager y automatización con n8n. Equipo en México.',
@@ -36,15 +36,17 @@ class Inicio
             'secciones' => [
                 [
                     'id' => 'servicios',
-                    'titulo' => 'Cuatro servicios que se *complementan*',
+                    'titulo' => 'Seis servicios que se *complementan*',
                     'texto' => [
                         'Nos concentramos en lo que más piden las empresas de Chile cuando quieren vender por internet: que las encuentren en Google, tener un sitio que convenza, mantener sus redes activas y dejar de hacer a mano lo que puede resolver un sistema. Puedes partir con uno y sumar otro más adelante.',
                     ],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Trabajo técnico y de contenidos para que tu sitio aparezca en las búsquedas de tus clientes.', 'ir' => 'agencia-seo', 'enlace' => 'Ver cómo trabajamos el SEO'],
-                        ['t' => 'Diseño de páginas web', 'd' => 'Sitios corporativos y tiendas online rápidos, claros y cómodos de usar desde el celular.', 'ir' => 'diseno-de-paginas-web', 'enlace' => 'Ver diseño web'],
+                        ['t' => 'Diseño de páginas web', 'd' => 'Sitios corporativos y landings rápidos, claros y cómodos de usar desde el celular.', 'ir' => 'diseno-de-paginas-web', 'enlace' => 'Ver diseño web'],
                         ['t' => 'Community manager', 'd' => 'Planificación, publicaciones y respuesta a mensajes en Instagram, Facebook, LinkedIn y TikTok.', 'ir' => 'community-manager', 'enlace' => 'Ver community manager'],
                         ['t' => 'Automatización de procesos', 'd' => 'Flujos en n8n, chatbot de WhatsApp e integraciones entre las herramientas que ya usas.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Ver automatización'],
+                        ['t' => 'Tienda online', 'd' => 'Tiendas en Shopify o a medida, con pagos locales, despacho por comuna y medición de cada venta.', 'ir' => 'tienda-online', 'enlace' => 'Ver tienda online'],
+                        ['t' => 'Software a medida', 'd' => 'Sistemas internos, portales de clientes e integraciones construidos alrededor de tus procesos.', 'ir' => 'desarrollo-de-software-a-medida', 'enlace' => 'Ver software a medida'],
                     ],
                 ],
                 [

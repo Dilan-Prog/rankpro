@@ -57,6 +57,7 @@ class Automatizacion
                         ['t' => 'Asignación y alertas', 'd' => 'El asesor que corresponde recibe una notificación en el celular con el nombre, lo que pidió el cliente y el canal por el que llegó.'],
                         ['t' => 'Pedidos y cotizaciones', 'd' => 'Una solicitud aprobada genera el documento, lo guarda en la carpeta correcta y avisa a bodega o a quien despacha.'],
                         ['t' => 'Informes automáticos', 'd' => 'Ventas, pauta y atención se consolidan desde varias fuentes y llegan al correo de gerencia con la misma estructura cada vez.'],
+                        ['t' => 'Cuando un flujo no alcanza', 'd' => 'Si el proceso necesita pantallas propias, usuarios con permisos o reglas que ninguna herramienta permite, lo resolvemos con un sistema desarrollado para tu empresa.', 'ir' => 'software-a-medida', 'enlace' => 'Conocer el desarrollo a medida'],
                     ],
                 ],
                 [

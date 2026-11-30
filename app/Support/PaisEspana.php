@@ -31,6 +31,16 @@ class PaisEspana
             'automatizacion-de-procesos' => Espana\Automatizacion::pagina(),
             'desarrollo-de-apps' => Espana\Apps::pagina(),
             'analitica-web' => Espana\Analitica::pagina(),
+            // Plan de contenido 2026-11-29. Las que llevan `padre` no tienen
+            // equivalente en México: no salen en el menú y las enlaza su padre.
+            'tienda-online' => Espana\TiendaOnline::pagina(),
+            'software-a-medida' => Espana\SoftwareMedida::pagina(),
+            'consultor-seo' => Espana\ConsultorSeo::pagina(),
+            'auditoria-seo' => Espana\AuditoriaSeo::pagina(),
+            'agencia-seo-barcelona' => Espana\SeoBarcelona::pagina(),
+            'agencia-seo-madrid' => Espana\SeoMadrid::pagina(),
+            'diseno-web-barcelona' => Espana\DisenoBarcelona::pagina(),
+            'diseno-web-wordpress' => Espana\WordPress::pagina(),
         ];
     }
 
@@ -54,15 +64,17 @@ class PaisEspana
                 [
                     'id' => 'servicios',
                     'titulo' => 'En qué podemos *ayudarte*',
-                    'texto' => ['Siete servicios que se contratan por separado o juntos, cuando uno refuerza al otro. Si solo necesitas una pieza, empezamos por esa.'],
+                    'texto' => ['Nueve servicios que se contratan por separado o juntos, cuando uno refuerza al otro. Si solo necesitas una pieza, empezamos por esa.'],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Que tu web aparezca cuando alguien busca lo que vendes: parte técnica, contenidos y autoridad.', 'ir' => 'agencia-seo', 'enlace' => 'Ver posicionamiento SEO'],
                         ['t' => 'Agencia SEM', 'd' => 'Campañas en Google Ads con la conversión bien medida antes de subir la inversión.', 'ir' => 'agencia-sem', 'enlace' => 'Ver campañas SEM'],
                         ['t' => 'Gestión de redes sociales', 'd' => 'Plan de contenidos, publicación y atención a la comunidad con un criterio claro.', 'ir' => 'gestion-redes-sociales', 'enlace' => 'Ver gestión de redes'],
-                        ['t' => 'Diseño web', 'd' => 'Webs corporativas, tiendas online y desarrollos a medida pensados para captar clientes.', 'ir' => 'diseno-web', 'enlace' => 'Ver diseño web'],
+                        ['t' => 'Diseño web', 'd' => 'Webs corporativas y páginas de servicio pensadas para explicar bien lo que haces y captar clientes.', 'ir' => 'diseno-web', 'enlace' => 'Ver diseño web'],
                         ['t' => 'Desarrollo de apps', 'd' => 'Aplicaciones para tus clientes o para tu equipo, desde la idea hasta su publicación.', 'ir' => 'desarrollo-de-apps', 'enlace' => 'Ver desarrollo de apps'],
                         ['t' => 'Automatización de procesos', 'd' => 'Flujos con n8n, chatbots de WhatsApp e IA para quitar tareas repetitivas.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Ver automatización'],
                         ['t' => 'Analítica web', 'd' => 'GA4, Tag Manager y Looker Studio configurados para que puedas fiarte de tus datos.', 'ir' => 'analitica-web', 'enlace' => 'Ver analítica web'],
+                        ['t' => 'Tienda online', 'd' => 'Tiendas en Shopify o a medida con catálogo, pagos y envíos pensados para el comprador español.', 'ir' => 'tienda-online', 'enlace' => 'Ver tiendas online'],
+                        ['t' => 'Software a medida', 'd' => 'ERP, CRM y herramientas internas cuando las aplicaciones genéricas ya no se adaptan a tu forma de trabajar.', 'ir' => 'software-a-medida', 'enlace' => 'Ver software personalizado'],
                     ],
                 ],
                 [

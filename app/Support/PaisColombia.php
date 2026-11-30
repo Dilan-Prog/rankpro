@@ -28,6 +28,11 @@ class PaisColombia
             'automatizacion-de-procesos' => Colombia\Automatizacion::pagina(),
             'desarrollo-de-aplicaciones' => Colombia\Apps::pagina(),
             'analitica-web' => Colombia\Analitica::pagina(),
+            // Plan de contenido 29/11/2026.
+            'tiendas-virtuales' => Colombia\TiendaVirtual::pagina(),
+            'software-a-medida' => Colombia\Software::pagina(),
+            'agencia-seo-bogota' => Colombia\SeoBogota::pagina(),
+            'agencia-seo-medellin' => Colombia\SeoMedellin::pagina(),
         ];
     }
 }

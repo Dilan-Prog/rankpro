@@ -13,7 +13,7 @@ namespace App\Support\Colombia;
  * «desarrollo web» (el término menos competido), «creación de páginas web» y
  * las tres formas de nombrar la tienda («tienda virtual», «tienda online»,
  * «tienda en línea»). Se cubren los tres frentes que damos —web de empresa,
- * tienda en Shopify o WooCommerce y software a la medida— en una sola página
+ * tienda en Shopify o a la medida y software a la medida— en una sola página
  * para no repartir la autoridad en tres páginas finas. «Costo página web» se
  * responde explicando de qué depende, sin cifras: no hay precios confirmados
  * en pesos colombianos.
@@ -31,7 +31,7 @@ class DisenoWeb
             'ilustracion' => 'web',
             'servicio' => 'Diseño y desarrollo web',
             'meta_title' => 'Diseño de Páginas Web para Empresas en Colombia | RankPro',
-            'meta_description' => 'Diseño de páginas web para empresas de Colombia: sitios corporativos, tiendas virtuales en Shopify o WooCommerce y software a la medida, en remoto desde México.',
+            'meta_description' => 'Diseño de páginas web para empresas de Colombia: sitios corporativos, tiendas virtuales en Shopify o a la medida y software a la medida, desde México.',
             'h1' => '*Diseño de páginas web* para empresas en Colombia',
             'intro' => 'Hacemos páginas web corporativas, tiendas virtuales y desarrollos a la medida para empresas colombianas que quieren que su sitio traiga contactos y ventas, no solo que exista. Nuestro equipo está en México y trabaja contigo en remoto, con textos escritos para tus clientes en Colombia.',
             'cta' => 'Pedir cotización',
@@ -61,8 +61,8 @@ class DisenoWeb
                     'titulo' => 'Lo que podemos construir para tu empresa',
                     'tarjetas' => [
                         ['t' => 'Página web para empresas', 'd' => 'Una página por cada servicio, sección de contacto que funcione de verdad, blog si piensas publicar y un administrador fácil para que tu equipo cambie textos y fotos.'],
-                        ['t' => 'Tienda virtual', 'd' => 'Catálogo, carrito, pasarela de pagos, costos de envío y facturas configurados en Shopify o WooCommerce, según cómo manejes inventario y despachos.'],
-                        ['t' => 'Desarrollo a la medida', 'd' => 'Portales de clientes, sistemas de reservas, cotizadores o paneles internos cuando ninguna plantilla se ajusta a la forma en que opera tu empresa.'],
+                        ['t' => 'Tienda virtual', 'd' => 'Catálogo, carrito, pasarela de pagos, costos de envío y facturas configurados según cómo manejes inventario y despachos.', 'ir' => 'tiendas-virtuales', 'enlace' => 'Ver diseño de tiendas virtuales'],
+                        ['t' => 'Desarrollo a la medida', 'd' => 'Portales de clientes, sistemas de reservas, cotizadores o paneles internos cuando ninguna plantilla se ajusta a la forma en que opera tu empresa.', 'ir' => 'software-a-medida', 'enlace' => 'Ir a software a medida'],
                     ],
                 ],
                 [
@@ -78,10 +78,10 @@ class DisenoWeb
                 ],
                 [
                     'id' => 'tienda-virtual',
-                    'titulo' => 'Tienda online en Shopify o WooCommerce',
+                    'titulo' => 'Tienda online en Shopify o a la medida',
                     'texto' => [
-                        'Con las dos plataformas se puede vender bien en Colombia; cuál te conviene depende de tu operación. Una tienda Shopify te quita casi toda la parte técnica: el hosting, la seguridad y las actualizaciones las maneja la plataforma, a cambio de una suscripción mensual y, según el plan, comisiones por venta.',
-                        'WooCommerce corre sobre WordPress y deja modificar más cosas o integrar la tienda con un blog grande. La contracara: alguien debe encargarse del servidor, los respaldos y las actualizaciones.',
+                        'Trabajamos con dos caminos y cuál te conviene depende de tu operación. Una tienda Shopify te quita casi toda la parte técnica: el hosting, la seguridad y las actualizaciones las maneja la plataforma, a cambio de una suscripción mensual y, según el plan, comisiones por venta.',
+                        'La tienda a la medida conviene cuando vendes con listas de precios por cliente, productos configurables o conexión con tu sistema contable. La contracara: hay que prever el mantenimiento del código y del servidor. El detalle está en nuestra página de tiendas virtuales.',
                         'Sea cual sea, cuidamos lo que define una compra: fotos y medidas reales en cada producto, costo de envío visible desde el carrito, medios de pago que tus clientes ya usan, como tarjeta, PSE o Nequi según la pasarela, y políticas claras de cambios, garantías y tratamiento de datos.',
                     ],
                 ],
@@ -135,7 +135,7 @@ class DisenoWeb
             ],
             'faqs' => [
                 ['p' => '¿Diseño web y desarrollo web son lo mismo?', 'r' => 'No. El diseño decide cómo se ve la página y cómo se mueve el visitante por ella; el desarrollo es la programación que hace que todo funcione. En nuestros proyectos van juntos, con el mismo equipo.'],
-                ['p' => '¿Qué me conviene para mi tienda virtual, Shopify o WooCommerce?', 'r' => 'Depende del tamaño del catálogo, de quién va a mantener la tienda y de si ya tienes WordPress. Después de conocer tu negocio te recomendamos una y te explicamos el porqué.'],
+                ['p' => '¿Con qué plataforma hacen las tiendas virtuales?', 'r' => 'Con Shopify o con desarrollo a la medida. Después de conocer tu catálogo y quién va a mantener la tienda te recomendamos uno de los dos y te explicamos el porqué.'],
                 ['p' => '¿Pueden arreglar mi página actual en vez de hacer una nueva?', 'r' => 'Sí. Si la base está bien, muchas veces basta con reorganizar el contenido, mejorar la velocidad y corregir los formularios. Si te sale más barato empezar de nuevo, te lo decimos con argumentos.'],
                 ['p' => '¿La página queda a mi nombre?', 'r' => 'Sí. Dominio, hosting, código y accesos de administrador quedan a nombre de tu empresa, sin cláusulas que te amarren a nosotros.'],
                 ['p' => '¿Cómo arman la cotización?', 'r' => 'Tras una conversación sobre tu negocio, el número de páginas o productos y las integraciones que pides, dejamos el alcance por escrito y te enviamos la propuesta.'],

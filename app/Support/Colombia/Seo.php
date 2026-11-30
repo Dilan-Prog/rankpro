@@ -11,6 +11,11 @@ namespace App\Support\Colombia;
  * quien paga por ese clic), así que tiene sección propia y una FAQ. «Posicionamiento
  * web / en buscadores» se usan como sinónimos de SEO y «seo local» se cubre para
  * negocios que dependen del Perfil de Empresa en Google en su ciudad.
+ *
+ * Plan de contenido 29/11/2026: «agencia de posicionamiento web» tiene 4,400
+ * búsquedas/mes (KD 32) frente a 590 de «agencia seo», así que entra en el
+ * title, el h1, la intro y una sección propia. Las landings de Bogotá y Medellín
+ * cuelgan de esta página (`padre`) y se enlazan solas desde el bloque «Más sobre…».
  */
 class Seo
 {
@@ -24,10 +29,10 @@ class Seo
             'actualizado' => '2026-11-29',
             'ilustracion' => 'seo',
             'servicio' => 'Posicionamiento SEO',
-            'meta_title' => 'Agencia SEO para empresas en Colombia | RankPro',
-            'meta_description' => 'Agencia SEO en remoto para empresas de Colombia: auditoría, posicionamiento web, SEO local y contenidos medidos en Search Console. Pide tu propuesta hoy.',
-            'h1' => 'Agencia SEO para *empresas* en Colombia',
-            'intro' => 'Trabajamos el posicionamiento SEO de tu empresa para que aparezca cuando un cliente en Colombia busca lo que vendes. Somos un equipo en México que trabaja en remoto, con estudios de búsqueda hechos sobre datos colombianos.',
+            'meta_title' => 'Agencia SEO y Posicionamiento Web en Colombia | RankPro',
+            'meta_description' => 'Agencia SEO y de posicionamiento web para empresas en Colombia: auditoría, contenidos y autoridad, con informes en Search Console.',
+            'h1' => 'Agencia SEO y de *posicionamiento web* en Colombia',
+            'intro' => 'Como agencia de posicionamiento web, trabajamos el SEO de tu empresa para que aparezca cuando un cliente en Colombia busca lo que vendes. Somos un equipo en México que trabaja en remoto, con estudios de búsqueda hechos sobre datos colombianos.',
             'cta' => 'Pedir propuesta SEO',
             'mensaje' => 'Hola RankPro, les escribo desde Colombia y quiero una propuesta de SEO para mi empresa.',
             'guias' => [
@@ -46,6 +51,15 @@ class Seo
                         'Es común que una empresa invierta en un sitio bonito y luego descubra que nadie llega a él desde Google. El problema rara vez es el diseño. Casi siempre es que la web habla en el idioma de la empresa y no en el de sus clientes, o que mete todos los servicios en una sola página que no responde bien a ninguna búsqueda.',
                         'El posicionamiento en buscadores consiste en cerrar esa brecha. Revisamos qué consultas ya muestran tu sitio, en qué puesto aparece y qué página elige Google para cada una. Con eso sabemos qué arreglar, qué contenido hace falta crear y qué páginas conviene unir o retirar.',
                         'También miramos contra quién compites. Ganar primero las búsquedas concretas de tu oferta suele traer más contactos que perseguir la palabra más genérica del sector.',
+                    ],
+                ],
+                [
+                    'id' => 'posicionamiento-web',
+                    'titulo' => '*Posicionamiento web*: qué significa en la práctica',
+                    'texto' => [
+                        'Cuando una empresa nos pide posicionamiento web, casi nunca quiere «salir en Google» en abstracto. Quiere que la encuentren las personas que están a punto de contratar o comprar, y que esas visitas terminen en una llamada, un formulario o un pedido. Esa es la vara con la que medimos el trabajo.',
+                        'En el día a día, una agencia de posicionamiento web hace tres cosas a la vez. Primero, que Google pueda rastrear e indexar sin tropiezos cada página que importa. Segundo, que cada servicio tenga una página que responda mejor que la competencia a lo que la gente escribe. Tercero, que otros sitios confiables hablen de tu empresa y la enlacen, porque eso le da al buscador razones para preferirte.',
+                        'Nada de eso se resuelve con un ajuste único. Google cambia, la competencia publica y tus clientes empiezan a buscar con otras palabras, así que el posicionamiento SEO se revisa de forma continua con los datos de Search Console: qué consultas ganan impresiones, cuáles pierden clics y qué página conviene reforzar después.',
                     ],
                 ],
                 [

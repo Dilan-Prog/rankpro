@@ -22,7 +22,7 @@ class Automatizacion
             'slug' => 'automatizacion-de-procesos',
             'equivale' => '/servicios/automatizacion-de-procesos',
             'nombre' => 'Automatización de procesos',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'flujo',
             'servicio' => 'Automatización de procesos',
             'meta_title' => 'Automatización de procesos con n8n en Chile | RankPro',
@@ -70,6 +70,7 @@ class Automatizacion
                         ['t' => 'Indicadores al día', 'd' => 'Ventas, campañas y atención resumidas en una planilla o un tablero que se actualiza solo.'],
                         ['t' => 'Seguimiento de clientes', 'd' => 'Recordatorios, encuestas posteriores a la venta y avisos cuando un cliente lleva tiempo sin comprar.'],
                         ['t' => 'Conexión entre sistemas', 'd' => 'Integramos tu tienda online, el ERP, el correo y las planillas para que los datos coincidan en todos lados.'],
+                        ['t' => 'Cuando un flujo no alcanza', 'd' => 'Si el proceso necesita sus propias pantallas, permisos y base de datos, lo resolvemos con un sistema desarrollado para tu empresa.', 'ir' => 'desarrollo-de-software-a-medida', 'enlace' => 'Ver software a medida'],
                     ],
                 ],
                 [

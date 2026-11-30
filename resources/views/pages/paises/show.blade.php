@@ -21,7 +21,9 @@
     $wa = 'https://wa.me/525562230266?text='.rawurlencode($pagina['mensaje']);
     // Para la medición de clics en WhatsApp (data-ubicacion, ver analytics.js).
     $ubicacion = 'pais-'.$pais['slug'].'-'.($esInicio ? 'inicio' : $pagina['slug']);
-    $otras = array_filter($pais['paginas'], fn ($p) => $p['slug'] !== '' && $p['slug'] !== $pagina['slug']);
+    $otras = array_filter($pais['paginas'], fn ($p) => $p['slug'] !== '' && $p['slug'] !== $pagina['slug'] && ! isset($p['padre']));
+    $padre = isset($pagina['padre']) ? $pais['paginas'][$pagina['padre']] : null;
+    $hijas = $esInicio ? [] : \App\Support\Paises::hijas($pais, $pagina['slug']);
 
     $ico = fn ($p, $s = 16) => '<svg xmlns="http://www.w3.org/2000/svg" width="'.$s.'" height="'.$s.'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'.$p.'</svg>';
     $icoCheck = '<circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path>';
@@ -45,12 +47,15 @@
             }
         }
     }
-    $iconoPagina = $iconosMx[$pagina['equivale']] ?? '<circle cx="12" cy="12" r="10"></circle>';
+    $iconoPagina = $iconosMx[\App\Support\Paises::equivalenteMx($pais, $pagina) ?? ''] ?? '<circle cx="12" cy="12" r="10"></circle>';
     $recientes = $articulos->reject(fn ($a) => isset($guias[$a->slug]));
 
     $migas = [['@type' => 'ListItem', 'position' => 1, 'name' => 'RankPro '.$pais['nombre'], 'item' => $urlInicio]];
+    if ($padre) {
+        $migas[] = ['@type' => 'ListItem', 'position' => 2, 'name' => $padre['nombre'], 'item' => url(\App\Support\Paises::ruta($pais['slug'], $padre['slug']))];
+    }
     if (! $esInicio) {
-        $migas[] = ['@type' => 'ListItem', 'position' => 2, 'name' => $pagina['nombre'], 'item' => $urlPagina];
+        $migas[] = ['@type' => 'ListItem', 'position' => count($migas) + 1, 'name' => $pagina['nombre'], 'item' => $urlPagina];
     }
 
     $area = ['@type' => 'Country', 'name' => $pais['nombre'], 'identifier' => $pais['codigo']];
@@ -106,6 +111,10 @@
                         <ol>
                             <li><a href="{{ $urlInicio }}">RankPro {{ $pais['nombre'] }}</a></li>
                             <li><span class="breadcrumb__sep" aria-hidden="true">/</span></li>
+                            @if ($padre)
+                                <li><a href="{{ url(\App\Support\Paises::ruta($pais['slug'], $padre['slug'])) }}">{{ $padre['nombre'] }}</a></li>
+                                <li><span class="breadcrumb__sep" aria-hidden="true">/</span></li>
+                            @endif
                             <li><span aria-current="page">{{ $pagina['nombre'] }}</span></li>
                         </ol>
                     </nav>
@@ -259,6 +268,20 @@
         </section>
 
         <!--comun-->
+        @if ($hijas)
+            <section class="cv-section cv-section--tight" aria-labelledby="hijas">
+                <div class="container">
+                    <div class="cv-head">
+                        <h2 id="hijas">Más sobre {{ \Illuminate\Support\Str::lcfirst($pagina['nombre']) }} en <span class="text-brand">{{ $pais['nombre'] }}</span></h2>
+                    </div>
+                    <ul class="cv-pildoras">
+                        @foreach ($hijas as $slugHija => $hija)
+                            <li><a class="cv-chip" href="{{ url(\App\Support\Paises::ruta($pais['slug'], $slugHija)) }}">{{ \App\Support\Paises::sinMarca($hija['h1']) }}</a></li>
+                        @endforeach
+                    </ul>
+                </div>
+            </section>
+        @endif
         @if (! $esInicio)
             <section class="cv-section cv-section--alt cv-section--tight" aria-labelledby="mas">
                 <div class="container">
@@ -268,7 +291,7 @@
                     <div class="cv-cards">
                         @foreach (array_slice($otras, 0, 3, true) as $slug => $otra)
                             <a class="cv-card-soft" href="{{ url(\App\Support\Paises::ruta($pais['slug'], $slug)) }}" style="text-decoration:none;">
-                                <div class="cv-card-soft__icon">{!! $ico($iconosMx[$otra['equivale']] ?? $iconoPagina, 20) !!}</div>
+                                <div class="cv-card-soft__icon">{!! $ico($iconosMx[$otra['equivale'] ?? ''] ?? $iconoPagina, 20) !!}</div>
                                 <h3>{{ $otra['nombre'] }}</h3>
                                 <p>{{ $resumenes[$slug] ?? '' }}</p>
                             </a>

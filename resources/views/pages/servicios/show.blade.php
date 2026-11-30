@@ -46,6 +46,8 @@
                 @include('components.ilustracion-servicio', ['tipo' => match ($servicio['slug']) {
                     'pagespeed-core-web-vitals' => 'velocidad',
                     'social-media' => 'social',
+                    'tiendas-en-linea' => 'web',
+                    'desarrollo-de-software-a-medida' => 'flujo',
                     default => 'panel',
                 }])
                 </div>

@@ -81,10 +81,11 @@
 
         $hijosPais = [];
         foreach ($pais['paginas'] as $slugPagina => $p) {
-            if ($slugPagina === '') {
+            // Las páginas hijas (`padre`) las enlaza su página padre, no el menú.
+            if ($slugPagina === '' || isset($p['padre'])) {
                 continue;
             }
-            $mexicano = $iconos[$p['equivale']] ?? [];
+            $mexicano = $iconos[$p['equivale'] ?? ''] ?? [];
             $hijosPais[] = [
                 'slug' => $slugPagina,
                 'nombre' => $p['nombre'],

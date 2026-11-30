@@ -22,12 +22,12 @@ class Web
             'slug' => 'diseno-de-paginas-web',
             'equivale' => '/servicios/desarrollo-web',
             'nombre' => 'Diseño de páginas web',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'web',
             'servicio' => 'Diseño y desarrollo web',
-            'meta_title' => 'Diseño de Páginas Web y Tiendas Online Ecuador | RankPro',
-            'meta_description' => 'Diseño de páginas web, tiendas online y desarrollo web a medida para empresas de Ecuador: sitios rápidos en celular y listos para Google. Equipo en México.',
-            'h1' => 'Diseño de *páginas web* y tiendas online en Ecuador',
+            'meta_title' => 'Diseño de Páginas Web para Empresas en Ecuador | RankPro',
+            'meta_description' => 'Diseño de páginas web y desarrollo web a medida para empresas de Ecuador: sitios rápidos en celular y listos para Google. Equipo en México.',
+            'h1' => 'Diseño de *páginas web* para empresas en Ecuador',
             'intro' => 'Creamos páginas web para empresas, tiendas online y desarrollos a medida pensados para clientes ecuatorianos: rápidos en el celular, fáciles de entender y preparados para que Google los encuentre. Nuestro equipo trabaja desde México y te acompaña en remoto desde la primera idea hasta la publicación.',
             'cta' => 'Cotizar mi página web',
             'mensaje' => 'Hola RankPro, les escribo desde Ecuador. Necesito una página web o una tienda online para mi negocio, ¿me ayudan con una cotización?',
@@ -55,7 +55,7 @@ class Web
                     'titulo' => 'Tres tipos de proyecto que *desarrollamos*',
                     'tarjetas' => [
                         ['t' => 'Página web para empresas', 'd' => 'Sitio institucional con una página por servicio, información de contacto clara, formulario y botón de WhatsApp. Ideal para consultorios, estudios, constructoras o empresas de servicios.'],
-                        ['t' => 'Tienda online', 'd' => 'Catálogo con fichas de producto, carrito, pagos y avisos de pedido. Pensada para vender a todo Ecuador sin depender solo de las redes sociales.'],
+                        ['t' => 'Tienda online', 'd' => 'Catálogo con fichas de producto, carrito, pagos y avisos de pedido. Pensada para vender a todo Ecuador sin depender solo de las redes sociales.', 'ir' => 'tienda-virtual', 'enlace' => 'Ver el servicio de tienda virtual'],
                         ['t' => 'Desarrollo web a medida', 'd' => 'Portales de clientes, cotizadores, sistemas de reservas o paneles internos cuando una plantilla no alcanza para lo que necesita tu operación.'],
                     ],
                 ],
@@ -65,6 +65,7 @@ class Web
                     'texto' => [
                         'Vender por Instagram o WhatsApp funciona hasta que los pedidos se multiplican y empiezan los errores: precios desactualizados, stock que no cuadra, clientes que preguntan lo mismo una y otra vez. Una tienda en línea ordena todo eso en un solo lugar.',
                         'Elegimos la plataforma según tu caso: algunas empresas necesitan algo sencillo de administrar y otras requieren conectar el inventario con el sistema que ya usan. En cualquier caso, la tienda queda a tu nombre y tu equipo aprende a subir productos, cambiar fotos y revisar pedidos por su cuenta.',
+                        'Si lo tuyo es vender por internet, tenemos una página dedicada a la tienda virtual con el detalle de plataformas, pagos y envíos en Ecuador.',
                     ],
                     'lista' => [
                         'Fichas de producto con fotos, variantes y descripciones que también ayudan al SEO.',

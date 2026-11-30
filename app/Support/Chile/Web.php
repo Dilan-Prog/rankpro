@@ -6,10 +6,9 @@ namespace App\Support\Chile;
  * Página /es-cl/diseno-de-paginas-web (español de Chile). La registra App\Support\PaisChile::paginas().
  * Misma forma y mismas reglas que las páginas de App\Support\PaisColombia.
  *
- * Por qué este enfoque: en Chile «tienda online» es la búsqueda con más volumen
- * del servicio (allí no se dice «tienda en línea»), así que va en el h1 y tiene
- * sección propia con pasarelas y despacho, que es lo que el comprador chileno
- * revisa. «Diseño de páginas web», «desarrollo web» y «creación de páginas web»
+ * Por qué este enfoque: desde el 29/11/2026 «tienda online» tiene página propia
+ * (/es-cl/tienda-online), así que sale del título SEO y del h1 para no competir
+ * con ella; aquí queda una sección corta y la tarjeta que enlaza a la nueva. «Diseño de páginas web», «desarrollo web» y «creación de páginas web»
  * se reparten entre secciones y FAQ. Las pasarelas se nombran como ejemplos con
  * la condición de que exista conector, para no prometer integraciones.
  */
@@ -22,12 +21,12 @@ class Web
             'slug' => 'diseno-de-paginas-web',
             'equivale' => '/servicios/desarrollo-web',
             'nombre' => 'Diseño de páginas web',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'web',
             'servicio' => 'Diseño y desarrollo web',
-            'meta_title' => 'Diseño de páginas web y tiendas online en Chile | RankPro',
+            'meta_title' => 'Diseño de páginas web para empresas en Chile | RankPro',
             'meta_description' => 'Diseño de páginas web, desarrollo web y tiendas online para empresas de Chile: sitios rápidos en el celular y fáciles de administrar. Equipo en México.',
-            'h1' => 'Diseño de páginas web y *tiendas online* para Chile',
+            'h1' => 'Diseño de *páginas web* para empresas de Chile',
             'intro' => 'Diseñamos y programamos sitios corporativos y tiendas online para empresas chilenas que quieren convertir visitas en consultas o ventas. Nuestro equipo trabaja desde México, en remoto, y te entrega un sitio que puedes administrar sin depender de nosotros.',
             'cta' => 'Cotizar mi sitio web',
             'mensaje' => 'Hola RankPro, les escribo desde Chile y quiero cotizar una página web para mi empresa.',
@@ -54,7 +53,7 @@ class Web
                     'titulo' => 'Qué sitios *desarrollamos*',
                     'tarjetas' => [
                         ['t' => 'Sitio corporativo', 'd' => 'Para empresas de servicios que necesitan explicar lo que hacen y recibir consultas: una página por servicio, información verificable y formulario directo.'],
-                        ['t' => 'Tienda online', 'd' => 'Catálogo, carrito, medios de pago y despacho, con fichas de producto pensadas para que el cliente compre sin tener que preguntar.'],
+                        ['t' => 'Tienda online', 'd' => 'Catálogo, carrito, medios de pago y despacho, con fichas de producto pensadas para que el cliente compre sin tener que preguntar.', 'ir' => 'tienda-online', 'enlace' => 'Ver tienda online'],
                         ['t' => 'Landing de campaña', 'd' => 'Una página enfocada en una sola oferta, para recibir el tráfico de anuncios o de redes y medir cuántas visitas se convierten.'],
                         ['t' => 'Rediseño', 'd' => 'Renovamos un sitio existente sin perder las visitas que ya trae: mantenemos las URL que posicionan y redirigimos las demás.'],
                     ],
@@ -63,7 +62,7 @@ class Web
                     'id' => 'tienda-online',
                     'titulo' => 'Tiendas online pensadas para *comprar en Chile*',
                     'texto' => [
-                        'Una tienda online funciona cuando el cliente encuentra el producto, entiende el valor total con despacho incluido y paga con el medio que acostumbra. Trabajamos con plataformas como WooCommerce y Shopify, e integramos la pasarela que prefieras, por ejemplo Webpay, Mercado Pago o Flow, siempre que tenga conector para la plataforma elegida.',
+                        'Una tienda online funciona cuando el cliente encuentra el producto, entiende el valor total con despacho incluido y paga con el medio que acostumbra. Trabajamos con Shopify o con desarrollo a medida, e integramos la pasarela que prefieras, por ejemplo Webpay, Mercado Pago o Flow, siempre que tenga conector para la plataforma elegida.',
                         'También resolvemos el despacho: tarifas por región o comuna, retiro en tienda y conexión con empresas de envío cuando lo permiten. Así evitas que una persona de Arica o de Punta Arenas descubra el costo real recién al final de la compra.',
                     ],
                     'lista' => [

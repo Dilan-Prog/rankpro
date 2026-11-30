@@ -24,10 +24,10 @@ class Inicio
             'slug' => '',
             'equivale' => '/',
             'nombre' => 'Argentina',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'panel',
             'meta_title' => 'Agencia de Marketing Digital para Argentina | RankPro',
-            'meta_description' => 'Agencia de marketing digital para empresas de Argentina: posicionamiento SEO, diseño web, tienda online, community manager y automatización. Equipo en México.',
+            'meta_description' => 'Agencia de marketing digital para empresas de Argentina: SEO, diseño web, tienda online, community manager, automatización y software. Equipo en México.',
             'h1' => 'Agencia de *marketing digital* para empresas argentinas',
             'intro' => 'Posicionamiento en Google, páginas web, tiendas online, redes sociales y automatización para negocios de Argentina. Somos un equipo con base en México que trabaja en remoto, con reuniones por videollamada y cada acuerdo por escrito.',
             'cta' => 'Pedir presupuesto',
@@ -36,22 +36,24 @@ class Inicio
             'secciones' => [
                 [
                     'id' => 'servicios',
-                    'titulo' => 'Cuatro servicios para *vender más* por internet',
+                    'titulo' => 'Seis servicios para *vender más* por internet',
                     'texto' => [
                         'Nos enfocamos en las piezas que más pesan cuando una empresa argentina quiere conseguir clientes en la web: que la encuentren, que su sitio convenza, que sus redes generen conversaciones y que el equipo no pierda horas en tareas repetidas. Podés contratar uno solo o combinarlos según el momento del negocio.',
                     ],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Posicionamiento SEO para aparecer en Google cuando buscan lo que vendés.', 'ir' => 'agencia-seo', 'enlace' => 'Ver posicionamiento SEO'],
-                        ['t' => 'Diseño web y tienda online', 'd' => 'Páginas web y tiendas online rápidas, claras y cómodas desde el celular.', 'ir' => 'diseno-web', 'enlace' => 'Ver diseño web'],
+                        ['t' => 'Diseño web', 'd' => 'Páginas web rápidas, claras y cómodas desde el celular para recibir consultas.', 'ir' => 'diseno-web', 'enlace' => 'Ver diseño web'],
+                        ['t' => 'Tienda online', 'd' => 'Tiendas en Shopify o a medida con cuotas, envíos y ventas medidas desde el primer pedido.', 'ir' => 'tienda-online', 'enlace' => 'Ver tienda online'],
                         ['t' => 'Community manager', 'd' => 'Gestión de redes sociales: contenido, comunidad y pauta en Instagram, TikTok y Facebook.', 'ir' => 'community-manager', 'enlace' => 'Ver community manager'],
                         ['t' => 'Automatización de procesos', 'd' => 'Flujos con n8n y chatbot de WhatsApp para dejar de hacer todo a mano.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Ver automatización'],
+                        ['t' => 'Software a medida', 'd' => 'Sistemas de gestión, portales e integraciones hechos para cómo trabaja tu empresa.', 'ir' => 'desarrollo-de-software-a-medida', 'enlace' => 'Ver software a medida'],
                     ],
                 ],
                 [
                     'id' => 'empezar',
                     'titulo' => 'Qué conviene *resolver primero*',
                     'texto' => [
-                        'Ninguna pyme necesita los cuatro servicios el mismo día. Antes de proponer algo miramos dónde se está escapando hoy la venta y arrancamos por esa pieza; las demás se suman cuando la primera ya rinde.',
+                        'Ninguna pyme necesita todos los servicios el mismo día. Antes de proponer algo miramos dónde se está escapando hoy la venta y arrancamos por esa pieza; las demás se suman cuando la primera ya rinde.',
                     ],
                     'tarjetas' => [
                         ['t' => 'Google muestra a la competencia', 'd' => 'Tus clientes ya buscan lo que ofrecés, pero aparecen otros. El trabajo empieza por revisar el sitio y elegir las búsquedas que importan.'],

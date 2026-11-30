@@ -6,8 +6,8 @@ namespace App\Support\Ecuador;
  * Página /es-ec (español de Ecuador). La registra App\Support\PaisEcuador::paginas().
  * Misma forma y mismas reglas que las páginas de App\Support\PaisColombia.
  *
- * Por qué este enfoque: en Ecuador solo publicamos cuatro servicios, así que el
- * inicio reparte hacia esos cuatro y pone el SEO primero, porque según Semrush
+ * Por qué este enfoque: en Ecuador solo publicamos cinco servicios, así que el
+ * inicio reparte hacia esos cinco y pone el SEO primero, porque según Semrush
  * es donde hay más búsquedas y menos competencia. Se dice desde el arranque que
  * el equipo está en México y que no hay oficina ni clientes en Ecuador que
  * mostrar. Vocabulario ecuatoriano («celular», «cotización», «tienda en línea»,
@@ -23,7 +23,7 @@ class Inicio
             'slug' => '',
             'equivale' => '/',
             'nombre' => 'Ecuador',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'panel',
             'meta_title' => 'Agencia de Marketing Digital en Ecuador | RankPro',
             'meta_description' => 'Agencia de marketing digital para empresas de Ecuador: SEO, diseño de páginas web, community manager y automatización con n8n. Equipo remoto desde México.',
@@ -35,13 +35,14 @@ class Inicio
             'secciones' => [
                 [
                     'id' => 'servicios',
-                    'titulo' => 'Cuatro servicios para *crecer en línea*',
+                    'titulo' => 'Cinco servicios para *crecer en línea*',
                     'texto' => [
                         'Nos enfocamos en lo que mueve las ventas de una pyme en Ecuador: aparecer cuando te buscan, recibir bien a quien llega, mantener viva la conversación en redes y responder rápido por WhatsApp. Cada servicio se contrata por su cuenta, aunque rinden más cuando se apoyan unos a otros.',
                     ],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Posicionamiento en Google para que te encuentren quienes ya buscan lo que vendes.', 'ir' => 'agencia-seo', 'enlace' => 'Conocer el servicio SEO'],
-                        ['t' => 'Diseño de páginas web', 'd' => 'Sitios para empresas y tiendas online que cargan bien en el celular y explican tu oferta.', 'ir' => 'diseno-de-paginas-web', 'enlace' => 'Conocer el diseño web'],
+                        ['t' => 'Diseño de páginas web', 'd' => 'Sitios para empresas que cargan bien en el celular y explican tu oferta.', 'ir' => 'diseno-de-paginas-web', 'enlace' => 'Conocer el diseño web'],
+                        ['t' => 'Tienda virtual', 'd' => 'Tu catálogo en Shopify o a medida, con cobro, envíos y medición para vender a todo el país.', 'ir' => 'tienda-virtual', 'enlace' => 'Conocer la tienda virtual'],
                         ['t' => 'Community manager', 'd' => 'Un equipo externo que planifica, publica y atiende tus redes sociales cada mes.', 'ir' => 'community-manager', 'enlace' => 'Conocer el servicio de redes'],
                         ['t' => 'Automatización de procesos', 'd' => 'Flujos con n8n y chatbot de WhatsApp para que los datos se muevan sin copiar a mano.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Conocer la automatización'],
                     ],

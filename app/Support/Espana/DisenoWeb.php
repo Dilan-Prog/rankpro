@@ -9,7 +9,7 @@ namespace App\Support\Espana;
  * Por qué este enfoque: en España se busca «diseño web» muchísimo más que
  * «diseño de páginas web» o «desarrollo web», y «tienda online» (nunca «en
  * línea»). La página cubre los tres frentes que damos —web para pymes, tienda
- * online en Shopify o WooCommerce y software a medida— para que cada búsqueda
+ * online en Shopify o a medida y software a medida— para que cada búsqueda
  * encuentre su sección sin crear tres páginas finas. Sin precios ni plazos:
  * no hay datos confirmados para España.
  */
@@ -25,8 +25,8 @@ class DisenoWeb
             'actualizado' => '2026-11-29',
             'ilustracion' => 'web',
             'servicio' => 'Diseño web',
-            'meta_title' => 'Diseño Web y Tiendas Online para Pymes | RankPro',
-            'meta_description' => 'Diseño web para pymes de España: webs corporativas, tiendas online en Shopify o WooCommerce y desarrollo a medida, en remoto desde México. Pide presupuesto.',
+            'meta_title' => 'Diseño Web para Pymes en España | RankPro',
+            'meta_description' => 'Diseño web para pymes de España: webs corporativas, páginas de servicio y desarrollo a medida, en remoto desde México. Pide tu presupuesto.',
             'h1' => '*Diseño web* para pymes en España',
             'intro' => 'Creamos webs corporativas, tiendas online y herramientas a medida para empresas españolas que necesitan algo más que una tarjeta de visita en internet. El equipo está en México y trabaja contigo en remoto, con los textos en español de España.',
             'cta' => 'Pedir presupuesto',
@@ -54,16 +54,16 @@ class DisenoWeb
                     'titulo' => 'Tres tipos de proyecto, tres maneras de *construir*',
                     'tarjetas' => [
                         ['t' => 'Web corporativa para pymes', 'd' => 'Páginas de servicio bien separadas, un blog si vas a escribir y un gestor sencillo para cambiar textos e imágenes sin llamar a nadie.'],
-                        ['t' => 'Tienda online', 'd' => 'Catálogo, fichas de producto, pago, envíos e impuestos configurados en Shopify o WooCommerce, según cómo gestiones el stock y los pedidos.'],
-                        ['t' => 'Desarrollo web a medida', 'd' => 'Áreas de cliente, reservas, presupuestadores o paneles internos cuando una plantilla obliga a trabajar como ella quiere y no como tu empresa.'],
+                        ['t' => 'Tienda online', 'd' => 'Catálogo, fichas de producto, pago, envíos e impuestos configurados en Shopify o con desarrollo a medida, según cómo gestiones el stock y los pedidos.', 'ir' => 'tienda-online', 'enlace' => 'Ver tiendas online'],
+                        ['t' => 'Desarrollo web a medida', 'd' => 'Áreas de cliente, reservas, presupuestadores o paneles internos cuando una plantilla obliga a trabajar como ella quiere y no como tu empresa.', 'ir' => 'software-a-medida', 'enlace' => 'Ver software personalizado'],
                     ],
                 ],
                 [
                     'id' => 'tienda',
-                    'titulo' => 'Crear una tienda online: Shopify o WooCommerce',
+                    'titulo' => 'Crear una tienda online: Shopify o a medida',
                     'texto' => [
-                        'Las dos opciones sirven para vender bien en España; la elección depende de tu forma de trabajar. Una tienda Shopify reduce el mantenimiento técnico: alojamiento, seguridad y actualizaciones corren por cuenta de la plataforma, a cambio de una cuota y de algunas comisiones según el plan.',
-                        'WooCommerce funciona sobre WordPress y da más libertad para modificar el comportamiento de la tienda o unirla a un blog con mucho contenido. A cambio, alguien tiene que ocuparse de las actualizaciones, las copias de seguridad y el hosting. Te explicamos lo que implica cada camino antes de elegir.',
+                        'Trabajamos con dos caminos y la elección depende de tu forma de trabajar. Una tienda Shopify reduce el mantenimiento técnico: alojamiento, seguridad y actualizaciones corren por cuenta de la plataforma, a cambio de una cuota y de algunas comisiones según el plan.',
+                        'El desarrollo a medida tiene sentido cuando vendes con tarifas por cliente, productos configurables o una conexión directa con tu ERP. A cambio, hay que prever el mantenimiento del código y del servidor. Te explicamos lo que implica cada camino antes de elegir; el detalle está en nuestra página de tiendas online.',
                         'En ambos casos revisamos lo que más pesa al comprar: fichas con fotos y medidas reales, gastos de envío visibles desde el principio, métodos de pago habituales en España y textos legales completos, como el aviso legal, la política de privacidad y las condiciones de devolución.',
                     ],
                 ],
@@ -109,7 +109,7 @@ class DisenoWeb
             ],
             'faqs' => [
                 ['p' => '¿Qué diferencia hay entre diseño web y desarrollo web?', 'r' => 'El diseño define lo que ve el visitante y cómo se mueve por la página; el desarrollo es la programación que lo hace funcionar. Nosotros nos encargamos de las dos partes en el mismo proyecto.'],
-                ['p' => '¿Me recomendáis Shopify o WooCommerce para mi tienda online?', 'r' => 'Depende del catálogo, de quién mantendrá la tienda y de si ya usas WordPress. Tras conocer tu negocio te proponemos una de las dos y te contamos por qué.'],
+                ['p' => '¿Con qué plataforma hacéis las tiendas online?', 'r' => 'Con Shopify o con desarrollo a medida. Tras conocer tu catálogo y quién mantendrá la tienda te proponemos uno de los dos caminos y te contamos por qué.'],
                 ['p' => '¿Podéis mejorar mi web actual en lugar de hacer una nueva?', 'r' => 'Sí. Si la base es sólida, a menudo basta con ordenar los contenidos, acelerar la carga y corregir los formularios. Solo proponemos rehacerla cuando arreglarla saldría más caro.'],
                 ['p' => '¿La web será mía cuando terminemos?', 'r' => 'Sí. El dominio, el alojamiento, el código y los accesos de administrador quedan a nombre de tu empresa, sin permanencias ligadas a nosotros.'],
                 ['p' => '¿Cómo preparáis el presupuesto de diseño web?', 'r' => 'Primero hablamos de lo que vendes, de las páginas o productos que necesitas y de las integraciones. Con eso definimos el alcance por escrito y te enviamos el presupuesto.'],

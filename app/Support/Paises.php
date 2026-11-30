@@ -17,7 +17,10 @@ class Paises
 
     /**
      * `idioma` es el código de hreflang y del atributo lang. En cada página,
-     * `equivale` es la ruta de México con la que se enlaza por hreflang. La
+     * `equivale` es la ruta de México con la que se enlaza por hreflang, o null
+     * si no hay equivalente (consultor SEO, landing de Barcelona...). Esas páginas
+     * llevan `padre`: el slug de la página del país de la que cuelgan. No van en el
+     * megamenú ni en «Otros servicios», no emiten hreflang y su padre las enlaza. La
      * clave '' de `paginas` es el inicio del país.
      *
      * @return array<string, array<string, mixed>>
@@ -133,6 +136,29 @@ class Paises
         return implode('|', array_map('preg_quote', array_keys(self::todos())));
     }
 
+    /**
+     * Ruta de México que da icono y artículos a la página: la suya o, si no
+     * tiene equivalente, la de su página padre.
+     *
+     * @param  array<string, mixed>  $pais
+     * @param  array<string, mixed>  $pagina
+     */
+    public static function equivalenteMx(array $pais, array $pagina): ?string
+    {
+        return $pagina['equivale'] ?? (isset($pagina['padre']) ? ($pais['paginas'][$pagina['padre']]['equivale'] ?? null) : null);
+    }
+
+    /**
+     * Páginas hijas de una página del país (las que la declaran como `padre`).
+     *
+     * @param  array<string, mixed>  $pais
+     * @return array<string, array<string, mixed>>
+     */
+    public static function hijas(array $pais, string $slug): array
+    {
+        return array_filter($pais['paginas'], static fn (array $p): bool => ($p['padre'] ?? null) === $slug && $slug !== '');
+    }
+
     /** @return array<string, mixed>|null */
     public static function encontrar(string $pais, string $slug = ''): ?array
     {
@@ -160,16 +186,21 @@ class Paises
         foreach (self::todos() as $pais => $datos) {
             foreach ($datos['paginas'] as $slug => $pagina) {
                 if (self::ruta($pais, $slug) === $ruta) {
-                    $base = $pagina['equivale'];
+                    $base = $pagina['equivale'] ?? null;
                 }
             }
+        }
+
+        // Página de un país sin equivalente en México: sin hreflang.
+        if ($base === null) {
+            return [];
         }
 
         $otras = [];
 
         foreach (self::todos() as $pais => $datos) {
             foreach ($datos['paginas'] as $slug => $pagina) {
-                if ($pagina['equivale'] === $base) {
+                if (($pagina['equivale'] ?? null) === $base) {
                     $otras[$datos['idioma']] = url(self::ruta($pais, $slug));
                 }
             }

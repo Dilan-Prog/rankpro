@@ -55,6 +55,16 @@ class PaisesTest extends TestCase
     {
         foreach ($this->paginas() as [$ruta, , $pagina, $pais]) {
             $aqui = $this->hreflang($this->get($ruta)->getContent());
+
+            // Sin equivalente en México: sin hreflang, y su página padre la enlaza.
+            if (($pagina['equivale'] ?? null) === null) {
+                $this->assertSame([], $aqui, $ruta);
+                $this->assertArrayHasKey($pagina['padre'] ?? '', $pais['paginas'], "$ruta necesita un padre válido.");
+                $this->get(Paises::ruta($pais['slug'], $pagina['padre']))->assertSee('href="'.url($ruta).'"', false);
+
+                continue;
+            }
+
             $mexico = $this->get($pagina['equivale'])->assertOk()->getContent();
 
             $this->assertSame($aqui, $this->hreflang($mexico), $ruta);
@@ -129,7 +139,7 @@ class PaisesTest extends TestCase
             $propias = $this->frases($ruta);
             $otras = array_diff(array_column($this->paginas(), 0), [$ruta]);
 
-            foreach ([$pagina['equivale'], ...$otras] as $otra) {
+            foreach (array_filter([$pagina['equivale'] ?? null, ...$otras]) as $otra) {
                 $comunes = array_intersect($propias, $this->frases($otra));
                 $this->assertLessThan(0.10, count($comunes) / count($propias), "$ruta / $otra: ".implode(' | ', $comunes));
             }

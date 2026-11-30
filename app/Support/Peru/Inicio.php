@@ -6,10 +6,10 @@ namespace App\Support\Peru;
  * Página /es-pe (español de Perú). La registra App\Support\PaisPeru::paginas().
  * Misma forma y mismas reglas que las páginas de App\Support\PaisColombia.
  *
- * Por qué este enfoque: en Perú solo publicamos los cuatro servicios con
- * demanda real según Semrush (SEO, diseño web, community manager y
- * automatización), así que el inicio reparte hacia esas cuatro páginas y no
- * promete nada más. Se dice desde el principio que el equipo está en México y
+ * Por qué este enfoque: en Perú solo publicamos los servicios con demanda
+ * real según Semrush (SEO, diseño web, community manager y automatización;
+ * desde el plan del 29/11/2026, también tienda virtual y apps), así que el
+ * inicio reparte hacia esas páginas y no promete nada más. Se dice desde el principio que el equipo está en México y
  * que no hay oficina ni clientes peruanos que mostrar, porque es lo primero
  * que se pregunta quien contrata en remoto. La hora de diferencia con Lima se
  * explica en concreto. Vocabulario local: «celular», «computadora»,
@@ -24,7 +24,7 @@ class Inicio
             'slug' => '',
             'equivale' => '/',
             'nombre' => 'Perú',
-            'actualizado' => '2026-11-30',
+            'actualizado' => '2026-11-29',
             'ilustracion' => 'panel',
             'meta_title' => 'Agencia de Marketing Digital en Perú | RankPro',
             'meta_description' => 'Agencia de marketing digital para empresas del Perú: SEO, diseño de páginas web, tienda online, community manager y automatización con n8n. Equipo en México.',
@@ -36,22 +36,24 @@ class Inicio
             'secciones' => [
                 [
                     'id' => 'servicios',
-                    'titulo' => 'Cuatro servicios para *vender más* en internet',
+                    'titulo' => 'Servicios para *vender más* en internet',
                     'texto' => [
-                        'Nos enfocamos en lo que una empresa peruana suele necesitar para conseguir clientes por internet: que la encuentren, que su web convenza, que sus redes estén atendidas y que el seguimiento no dependa de la memoria de nadie. Puedes contratar uno solo o combinarlos cuando tenga sentido.',
+                        'Nos enfocamos en lo que una empresa peruana suele necesitar para conseguir clientes por internet: que la encuentren, que su web convenza, que pueda cobrar en línea, que sus redes estén atendidas y que el seguimiento no dependa de la memoria de nadie. Puedes contratar uno solo o combinarlos cuando tenga sentido.',
                     ],
                     'tarjetas' => [
                         ['t' => 'Agencia SEO', 'd' => 'Trabajo técnico y de contenidos para que Google te muestre cuando buscan lo que vendes.', 'ir' => 'agencia-seo', 'enlace' => 'Conocer el servicio SEO'],
                         ['t' => 'Diseño de páginas web', 'd' => 'Webs para empresas, tiendas virtuales y desarrollos a medida pensados primero para el celular.', 'ir' => 'diseno-de-paginas-web', 'enlace' => 'Conocer diseño web'],
                         ['t' => 'Community manager', 'd' => 'Un equipo externo que planifica, publica y contesta en tus redes sociales.', 'ir' => 'community-manager', 'enlace' => 'Conocer community manager'],
                         ['t' => 'Automatización de procesos', 'd' => 'Flujos en n8n y chatbot de WhatsApp para que lo repetitivo se haga solo.', 'ir' => 'automatizacion-de-procesos', 'enlace' => 'Conocer automatización'],
+                        ['t' => 'Tienda virtual', 'd' => 'Tu catálogo en Shopify o a medida, con Yape, pasarelas peruanas y envíos a provincias.', 'ir' => 'tienda-virtual', 'enlace' => 'Conocer tienda virtual'],
+                        ['t' => 'Desarrollo de apps', 'd' => 'Aplicaciones para Android e iOS que tus clientes o tu equipo usan a diario en el celular.', 'ir' => 'desarrollo-de-aplicaciones-moviles', 'enlace' => 'Conocer desarrollo de apps'],
                     ],
                 ],
                 [
                     'id' => 'primer-paso',
                     'titulo' => '¿Qué conviene *resolver primero*?',
                     'texto' => [
-                        'Pocas empresas necesitan los cuatro servicios desde el inicio. Lo útil es identificar qué está frenando hoy las ventas y atacar eso antes de sumar más frentes.',
+                        'Pocas empresas necesitan todos los servicios desde el inicio. Lo útil es identificar qué está frenando hoy las ventas y atacar eso antes de sumar más frentes.',
                     ],
                     'tarjetas' => [
                         ['t' => 'Te buscan, pero encuentran a otros', 'd' => 'Si tus clientes escriben en Google lo que ofreces y aparece la competencia, el punto de partida es una revisión SEO de tu sitio.'],
