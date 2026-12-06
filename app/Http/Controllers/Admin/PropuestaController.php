@@ -9,6 +9,7 @@ use App\Support\ClienteActivo;
 use App\Models\Propuesta;
 use App\Models\SeoCampana;
 use App\Services\Propuestas\GeneradorPdf;
+use App\Support\Propuestas\Escenarios;
 use App\Support\Propuestas\Plantilla;
 use App\Support\Propuestas\Visibilidad;
 use Illuminate\Http\JsonResponse;
@@ -113,6 +114,9 @@ class PropuestaController extends Controller
             'pageTitle' => $propuesta->titulo,
             'propuesta' => $propuesta->load('cliente', 'seoCampana'),
             'tieneCampana' => $propuesta->seo_campana_id !== null,
+            // Sin sembrar en store(): si la columna está en null el editor parte
+            // del esqueleto con 4 planes (Escenarios::vacio()).
+            'escenarios' => $propuesta->escenarios ?? Escenarios::vacio(),
         ]);
     }
 
@@ -200,9 +204,90 @@ class PropuestaController extends Controller
                 'tabla_proyeccion.*.proyeccion' => ['nullable', 'string', 'max:40'],
                 'tabla_proyeccion.*.escenario' => ['nullable', 'string', 'max:60'],
             ]),
+            'escenarios' => $this->guardarColumna($request, $propuesta, 'escenarios', $this->reglasEscenarios()),
             'visibilidad' => $this->guardarVisibilidad($request, $propuesta),
             default => abort(404),
         };
+    }
+
+    /**
+     * Comparativo de escenarios (forma en App\Support\Propuestas\Escenarios).
+     * Todo es opcional: la pestaña se puede ir llenando de a poco y lo vacío
+     * simplemente no se imprime. Los números llegan como texto desde los
+     * inputs; `numeric` los acepta y Escenarios::normalizar() los convierte.
+     *
+     * @return array<string, array<int, mixed>>
+     */
+    private function reglasEscenarios(): array
+    {
+        $numero = ['nullable', 'numeric'];
+
+        return [
+            'titulo' => ['nullable', 'string', 'max:160'],
+            'intro' => ['nullable', 'string', 'max:3000'],
+            'moneda' => ['nullable', 'string', 'max:8'],
+            'recomendado' => ['nullable', 'string', 'max:20'],
+            'supuestos' => ['nullable', 'string', 'max:3000'],
+
+            'base' => ['nullable', 'array'],
+            'base.metrica_label' => ['nullable', 'string', 'max:60'],
+            'base.valor_actual' => $numero,
+            'base.periodo_actual' => ['nullable', 'string', 'max:20'],
+            'base.etiquetas_meses' => ['nullable', 'array', 'max:24'],
+            'base.etiquetas_meses.*' => ['nullable', 'string', 'max:12'],
+            'base.ingreso_anual' => $numero,
+
+            'planes' => ['nullable', 'array', 'max:'.Escenarios::MAX_PLANES],
+            'planes.*.clave' => ['nullable', 'required_with:planes.*.nombre', 'string', 'max:20'],
+            'planes.*.nombre' => ['nullable', 'string', 'max:60'],
+            'planes.*.lema' => ['nullable', 'string', 'max:120'],
+            'planes.*.destacado' => ['nullable', 'string', 'max:255'],
+            'planes.*.precio_mensual' => ['nullable', 'numeric', 'min:0'],
+            'planes.*.arranque' => ['nullable', 'numeric', 'min:0'],
+            'planes.*.meses' => ['nullable', 'integer', 'between:1,36'],
+            'planes.*.horas_mes' => $numero,
+            'planes.*.piezas_mes' => $numero,
+            'planes.*.meta_m6_min' => $numero,
+            'planes.*.meta_m6_max' => $numero,
+            'planes.*.meta_m12_min' => $numero,
+            'planes.*.meta_m12_max' => $numero,
+            'planes.*.impresiones_m12' => $numero,
+            'planes.*.keywords_top10' => $numero,
+            'planes.*.impacto_anio1_pct' => $numero,
+            'planes.*.impacto_anio2_pct' => $numero,
+            'planes.*.reservas_anio1' => $numero,
+            'planes.*.reservas_anio2' => $numero,
+            'planes.*.incluye' => ['nullable', 'array', 'max:12'],
+            'planes.*.incluye.*' => ['nullable', 'string', 'max:160'],
+
+            'matriz' => ['nullable', 'array', 'max:20'],
+            'matriz.*.concepto' => ['nullable', 'string', 'max:80'],
+            'matriz.*.valores' => ['nullable', 'array', 'max:'.Escenarios::MAX_PLANES],
+            'matriz.*.valores.*' => ['nullable', 'string', 'max:60'],
+
+            'distribucion' => ['nullable', 'array'],
+            'distribucion.titulo' => ['nullable', 'string', 'max:120'],
+            'distribucion.centro_label' => ['nullable', 'string', 'max:40'],
+            'distribucion.items' => ['nullable', 'array', 'max:6'],
+            'distribucion.items.*.etiqueta' => ['nullable', 'string', 'max:60'],
+            'distribucion.items.*.valor' => $numero,
+            'distribucion.items.*.nota' => ['nullable', 'string', 'max:80'],
+
+            'continuidad' => ['nullable', 'array'],
+            'continuidad.titulo' => ['nullable', 'string', 'max:120'],
+            'continuidad.texto' => ['nullable', 'string', 'max:2000'],
+            'continuidad.etiquetas' => ['nullable', 'array', 'max:24'],
+            'continuidad.etiquetas.*' => ['nullable', 'string', 'max:12'],
+            'continuidad.serie_con' => ['nullable', 'array', 'max:24'],
+            'continuidad.serie_con.*' => $numero,
+            'continuidad.serie_sin' => ['nullable', 'array', 'max:24'],
+            'continuidad.serie_sin.*' => $numero,
+            'continuidad.corte_indice' => ['nullable', 'integer', 'min:0', 'max:23'],
+            'continuidad.opciones' => ['nullable', 'array', 'max:3'],
+            'continuidad.opciones.*.nombre' => ['nullable', 'string', 'max:80'],
+            'continuidad.opciones.*.precio_mensual' => $numero,
+            'continuidad.opciones.*.descripcion' => ['nullable', 'string', 'max:500'],
+        ];
     }
 
     /**

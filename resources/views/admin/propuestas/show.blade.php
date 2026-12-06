@@ -62,7 +62,8 @@
                 <button type="button" class="tabs__item" data-tab="situacion">2 · Situación Actual</button>
                 <button type="button" class="tabs__item" data-tab="contexto">3 · Por qué Continuar</button>
                 <button type="button" class="tabs__item" data-tab="plan">4 · Plan en Detalle</button>
-                <button type="button" class="tabs__item" data-tab="condiciones">5 · Condiciones y Proyección</button>
+                <button type="button" class="tabs__item" data-tab="escenarios">5 · Escenarios</button>
+                <button type="button" class="tabs__item" data-tab="condiciones">6 · Condiciones y Proyección</button>
             </div>
             <span class="propuesta-tabs__hint">Los cambios se guardan automáticamente</span>
         </div>
@@ -522,7 +523,125 @@
             </div>
         </div>
 
-        {{-- ================= Pestaña 5 · Condiciones y Proyección ================= --}}
+        {{-- ================= Pestaña 5 · Escenarios ================= --}}
+        {{-- A diferencia de las demás pestañas, el contenido de esta se pinta en JS
+             (initEscenarios) a partir del JSON de abajo: los planes son columnas
+             (hasta 4) y la matriz tiene una celda por plan, así que agregar o quitar
+             un plan reorganiza media pestaña. Clonar filas como hace el motor
+             row-list no alcanza. Aquí solo van el esqueleto, los interruptores de
+             visibilidad (initVisibilidad los recoge al arrancar) y los contenedores. --}}
+        <div data-tab-panel="escenarios" data-autosave-url="{{ route('admin.propuestas.secciones.actualizar', ['propuesta' => $propuesta, 'seccion' => 'escenarios']) }}" hidden>
+            <script type="application/json" data-escenarios-json>@json($escenarios ?? $propuesta->escenarios)</script>
+
+            <div class="prop-seccion-bar">
+                <label class="prop-switch prop-switch--seccion" title="Imprimir o no toda la sección de escenarios en el PDF">
+                    <input type="checkbox" data-visible="escenarios" @checked($propuesta->visible('escenarios'))>
+                    <span>Incluir esta sección en el PDF</span>
+                </label>
+                <span class="prop-seccion-bar__hint">Escenarios y gráficas. Si se apaga, ningún bloque de esta pestaña se imprime, aunque esté marcado visible. Los datos se conservan.</span>
+            </div>
+
+            <div class="card card--padded">
+                <h3 class="card__header-title">General</h3>
+                <p class="field__hint">Encabezado de la sección de escenarios y plan que se marca como recomendado.</p>
+                <div data-esc-slot="general" style="margin-top: var(--space-4);"></div>
+            </div>
+
+            <div class="card card--padded" style="margin-top: var(--space-5);">
+                <div class="propuesta-card-head">
+                    <div>
+                        <h3 class="card__header-title">Base de la proyección</h3>
+                        <p class="field__hint">Punto de partida de las gráficas de proyección: métrica, valor actual y meses del eje horizontal.</p>
+                    </div>
+                    <label class="prop-switch" title="Incluir las gráficas de proyección en el PDF">
+                        <input type="checkbox" data-visible="escenarios.graficas" @checked($bloqueVisible('escenarios.graficas'))>
+                        <span>Visible en el PDF</span>
+                    </label>
+                </div>
+                <div data-esc-slot="base" style="margin-top: var(--space-4);"></div>
+            </div>
+
+            <div class="card card--padded" style="margin-top: var(--space-5);">
+                <div class="propuesta-card-head">
+                    <div>
+                        <h3 class="card__header-title">Planes</h3>
+                        <p class="field__hint">Hasta 4 planes lado a lado. El color de la franja sigue la posición; el plan recomendado se pinta en verde.</p>
+                    </div>
+                    <div class="prop-card-actions">
+                        <label class="prop-switch" title="Incluir las tarjetas de planes en el PDF">
+                            <input type="checkbox" data-visible="escenarios.planes" @checked($bloqueVisible('escenarios.planes'))>
+                            <span>Visible en el PDF</span>
+                        </label>
+                        <button type="button" class="btn btn--sm btn--secondary" data-esc-action="plantilla">
+                            <i class="fa-solid fa-layer-group"></i> Cargar plantilla de 4 planes
+                        </button>
+                        <button type="button" class="btn btn--sm btn--ghost" data-esc-action="plan-add">+ Plan</button>
+                    </div>
+                </div>
+                <div class="esc-planes" data-esc-slot="planes" style="margin-top: var(--space-4);"></div>
+            </div>
+
+            <div class="card card--padded" style="margin-top: var(--space-5);">
+                <div class="propuesta-card-head">
+                    <div>
+                        <h3 class="card__header-title">Impacto en el negocio</h3>
+                        <p class="field__hint">Ingreso anual de referencia. El % de impacto y las reservas de cada año se capturan en la tarjeta de cada plan.</p>
+                    </div>
+                    <label class="prop-switch" title="Incluir el bloque de impacto en el PDF">
+                        <input type="checkbox" data-visible="escenarios.impacto" @checked($bloqueVisible('escenarios.impacto'))>
+                        <span>Visible en el PDF</span>
+                    </label>
+                </div>
+                <div data-esc-slot="impacto" style="margin-top: var(--space-4);"></div>
+            </div>
+
+            <div class="card card--padded" style="margin-top: var(--space-5);">
+                <div class="propuesta-card-head">
+                    <div>
+                        <h3 class="card__header-title">Matriz comparativa</h3>
+                        <p class="field__hint">Una fila por concepto y una columna por plan (hasta 20 filas).</p>
+                    </div>
+                    <div class="prop-card-actions">
+                        <label class="prop-switch" title="Incluir la matriz comparativa en el PDF">
+                            <input type="checkbox" data-visible="escenarios.matriz" @checked($bloqueVisible('escenarios.matriz'))>
+                            <span>Visible en el PDF</span>
+                        </label>
+                        <button type="button" class="btn btn--sm btn--ghost" data-esc-action="matriz-add">+ Fila</button>
+                    </div>
+                </div>
+                <div class="table-wrap" data-esc-slot="matriz" style="margin-top: var(--space-4);"></div>
+            </div>
+
+            <div class="card card--padded" style="margin-top: var(--space-5);">
+                <div class="propuesta-card-head">
+                    <div>
+                        <h3 class="card__header-title">Distribución (gráfica de dona)</h3>
+                        <p class="field__hint">Hasta 6 segmentos. Se imprime junto con las gráficas de proyección.</p>
+                    </div>
+                    <button type="button" class="btn btn--sm btn--ghost" data-esc-action="dist-add">+ Segmento</button>
+                </div>
+                <div data-esc-slot="distribucion" style="margin-top: var(--space-4);"></div>
+            </div>
+
+            <div class="card card--padded" style="margin-top: var(--space-5);">
+                <div class="propuesta-card-head">
+                    <div>
+                        <h3 class="card__header-title">Continuidad</h3>
+                        <p class="field__hint">Gráfica «con / sin continuidad» y hasta 3 opciones para después del periodo.</p>
+                    </div>
+                    <div class="prop-card-actions">
+                        <label class="prop-switch" title="Incluir el bloque de continuidad en el PDF">
+                            <input type="checkbox" data-visible="escenarios.continuidad" @checked($bloqueVisible('escenarios.continuidad'))>
+                            <span>Visible en el PDF</span>
+                        </label>
+                        <button type="button" class="btn btn--sm btn--ghost" data-esc-action="opcion-add">+ Opción</button>
+                    </div>
+                </div>
+                <div data-esc-slot="continuidad" style="margin-top: var(--space-4);"></div>
+            </div>
+        </div>
+
+        {{-- ================= Pestaña 6 · Condiciones y Proyección ================= --}}
         <div data-tab-panel="condiciones" data-autosave-url="{{ route('admin.propuestas.secciones.actualizar', ['propuesta' => $propuesta, 'seccion' => 'condiciones']) }}" hidden>
             <div class="prop-seccion-bar">
                 <label class="prop-switch prop-switch--seccion" title="Imprimir o no toda la sección 4 en el PDF">

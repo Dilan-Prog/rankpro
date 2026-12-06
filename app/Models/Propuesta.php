@@ -34,6 +34,7 @@ class Propuesta extends Model
         'contexto_continuidad',
         'plan_detalle',
         'condiciones_proyeccion',
+        'escenarios',
         'visibilidad',
         'creado_por',
     ];
@@ -49,6 +50,9 @@ class Propuesta extends Model
         'contexto_continuidad' => 'array',
         'plan_detalle' => 'array',
         'condiciones_proyeccion' => 'array',
+        // Comparativo de escenarios: opcional y sin sembrar (null = sección
+        // inactiva); su forma la resuelve App\Support\Propuestas\Escenarios.
+        'escenarios' => 'array',
         'visibilidad' => 'array',
     ];
 

@@ -12,7 +12,7 @@ use Illuminate\Http\Request;
  * PATCH de una sección (pestaña) de la propuesta y sugerencia de consultas
  * desde el banco de keywords. `actualizarSeccion` es un match con reglas
  * de validación distintas por sección (resumen/situacion/contexto/plan/
- * condiciones/visibilidad) que ya vive completo en Admin\PropuestaController
+ * condiciones/escenarios/visibilidad) que ya vive completo en Admin\PropuestaController
  * — se delega ahí en vez de duplicar ~150 líneas de reglas.
  */
 class PropuestaSeccionesApiController

@@ -128,6 +128,60 @@
 
         .proj-highlight { color: #0B7A55; font-weight: bold; background: #EAF6F0 !important; }
         .disclaimer { font-size: 9px; color: #8A939E; font-style: italic; padding-top: 10px; line-height: 1.5; }
+
+        /* ── Escenarios (comparativa de planes) ─────────────────────────── */
+        .esc-kicker { font-size: 11px; color: #64748B; padding-top: 4px; }
+        table.esc-cards { border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+        table.esc-cards td.esc-gap { width: 2%; }
+        td.esc-cinta-cel { vertical-align: bottom; padding: 0; }
+        .esc-cinta { background: #0FA37F; color: #FFFFFF; font-size: 10px; font-weight: bold; letter-spacing: 1.4px; text-align: center; padding: 8px 4px; border-radius: 4px 4px 0 0; }
+        td.esc-card { border: 1px solid #DDE3EA; border-top: 6px solid #0E1B2A; padding: 14px 11px; background: #FFFFFF; word-wrap: break-word; }
+        td.esc-card-rec { border: 3px solid #0FA37F; border-top: 6px solid #0FA37F; background: #F1FAF6; padding: 18px 11px; }
+        .esc-nombre { font-size: 15px; font-weight: bold; line-height: 1.2; }
+        .esc-lema { font-size: 9.5px; color: #64748B; padding-top: 3px; line-height: 1.35; }
+        .esc-precio { font-size: 21px; font-weight: bold; color: #0E1B2A; padding-top: 12px; line-height: 1.1; }
+        .esc-card-rec .esc-precio { font-size: 24px; color: #0B7A55; }
+        .esc-precio-mes { font-size: 9.5px; font-weight: normal; color: #64748B; }
+        .esc-sub { font-size: 9px; color: #64748B; padding-top: 3px; }
+        .esc-linea { font-size: 10px; color: #3A4653; padding-top: 4px; }
+        .esc-meta { margin-top: 12px; padding: 8px 9px; border-radius: 4px; }
+        .esc-meta-lbl { font-size: 8px; font-weight: bold; letter-spacing: 0.8px; color: #64748B; }
+        .esc-meta-val { font-size: 12px; font-weight: bold; padding-top: 1px; line-height: 1.25; }
+        .esc-ritmo { font-size: 9.5px; color: #3A4653; padding-top: 9px; }
+        .esc-incluye-tit { font-size: 8px; font-weight: bold; letter-spacing: 0.8px; color: #64748B; padding-top: 12px; padding-bottom: 2px; }
+        table.esc-item td { font-size: 9.5px; color: #1A2332; line-height: 1.35; padding: 3px 0; }
+        table.esc-item td.esc-check { width: 12px; font-weight: bold; }
+        .esc-mas { font-size: 8.5px; color: #8A939E; font-style: italic; padding-top: 2px; }
+        .esc-destacado { margin-top: 12px; border-left: 3px solid #0FA37F; padding: 2px 0 2px 7px; font-size: 9.5px; font-style: italic; color: #1A2332; line-height: 1.35; }
+
+        table.esc-matriz { width: 100%; table-layout: fixed; }
+        table.esc-matriz thead td { padding: 7px 8px; font-size: 9px; font-weight: bold; letter-spacing: 0.5px; color: #FFFFFF; word-wrap: break-word; }
+        table.esc-matriz td.esc-mz-concepto-h { background: #0E1B2A; }
+        table.esc-matriz td.esc-mz-rec-h { border-left: 3px solid #0FA37F; border-right: 3px solid #0FA37F; }
+        .esc-mz-tag { font-size: 7px; letter-spacing: 1px; padding-top: 2px; }
+        table.esc-matriz tbody td { padding: 6px 8px; font-size: 9.5px; color: #1A2332; border-bottom: 1px solid #EEF1F5; word-wrap: break-word; }
+        table.esc-matriz tbody tr.esc-zebra td { background: #F7F9FB; }
+        table.esc-matriz tbody td.esc-mz-concepto { font-weight: bold; color: #0E1B2A; }
+        table.esc-matriz tbody td.esc-mz-rec { background: #EAF6F0; font-weight: bold; color: #0B5E44; border-left: 3px solid #0FA37F; border-right: 3px solid #0FA37F; }
+        table.esc-matriz tbody tr.esc-zebra td.esc-mz-rec { background: #DDF1E8; }
+        table.esc-matriz tbody tr.esc-fila-rec td { background: #EAF6F0; font-weight: bold; }
+        table.esc-matriz td.num { text-align: right; }
+        .esc-punto { font-size: 7px; line-height: 7px; }
+        /* Bloques título+gráfica/tabla: una fila de tabla no se parte entre hojas
+           (page-break-inside:avoid en un div lo mandaba a otra hoja aunque cupiera). */
+        table.esc-bloque { width: 100%; }
+
+        table.esc-dist td { border-bottom: 1px solid #EEF1F5; padding: 6px 4px; font-size: 9.5px; }
+        td.esc-dist-k { color: #1A2332; }
+        .esc-dist-nota { font-size: 8px; color: #8A939E; }
+        td.esc-dist-v { text-align: right; font-weight: bold; color: #0E1B2A; width: 35%; }
+        td.esc-dist-total { border-top: 2px solid #0E1B2A; border-bottom: none; font-weight: bold; }
+        .esc-supuestos { font-size: 8.5px; color: #8A939E; line-height: 1.5; padding-top: 14px; }
+
+        td.esc-op { border: 1px solid #DDE3EA; border-top: 4px solid #0FA37F; padding: 12px; background: #F7F9FB; }
+        .esc-op-nombre { font-size: 11.5px; font-weight: bold; color: #0E1B2A; }
+        .esc-op-precio { font-size: 17px; font-weight: bold; color: #0FA37F; padding-top: 6px; }
+        .esc-op-desc { font-size: 9.5px; color: #3A4653; padding-top: 6px; line-height: 1.45; }
     </style>
 </head>
 <body>
@@ -158,6 +212,10 @@
 @endif
 @if ($visible('plan'))
     @include('pdf.propuesta-continuidad._plan')
+@endif
+{{-- Comparativa de escenarios (hasta 4 planes); solo si el editor la activó. --}}
+@if (($escenarios['activo'] ?? false) && $visible('escenarios'))
+    @include('pdf.propuesta-continuidad._escenarios')
 @endif
 @if ($visible('condiciones'))
     @include('pdf.propuesta-continuidad._condiciones')

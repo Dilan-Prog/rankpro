@@ -1268,9 +1268,9 @@ class PropuestasTest extends TestCase
         $this->assertNull(Visibilidad::seccionDe('situacion'));
     }
 
-    public function test_visibilidad_catalog_entries_have_etiqueta_and_one_of_the_five_pestanas(): void
+    public function test_visibilidad_catalog_entries_have_etiqueta_and_one_of_the_six_pestanas(): void
     {
-        $pestanas = ['resumen', 'situacion', 'contexto', 'plan', 'condiciones'];
+        $pestanas = ['resumen', 'situacion', 'contexto', 'plan', 'condiciones', 'escenarios'];
         $elementos = Visibilidad::elementos();
 
         $this->assertNotEmpty($elementos);

@@ -2,7 +2,7 @@
  * Módulo Propuestas — Propuesta de Continuidad SEO.
  * Reutiliza el sistema visual global (card, field, input, select, textarea,
  * btn, badge, tabs, kpi-grid, filters-bar, table) definido en global.css;
- * este archivo solo agrega lo específico del editor de 5 pestañas: la
+ * este archivo solo agrega lo específico del editor de 6 pestañas: la
  * rejilla de bloques repetibles (row-grid/row-card), las filas de tabla
  * repetibles (row-list) y los pequeños indicadores propios (guardado,
  * lectura de solo-lectura, picker de periodo).
@@ -358,4 +358,122 @@
 .table td .input,
 .table td .textarea {
   width: 100%;
+}
+
+/* ---------- Pestaña 5 · Escenarios ---------- */
+/* El contenido lo pinta initEscenarios() en propuestas.js. Aquí sí se usa grid:
+   es el editor en el navegador, no la plantilla de DomPDF. */
+
+.esc-planes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-3);
+  align-items: start;
+}
+
+.esc-plan {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-muted);
+  overflow: hidden;
+}
+
+.esc-plan.is-recomendado {
+  border-color: #0FA37F;
+}
+
+/* El color lo pone el JS: azul/naranja/verde/morado por posición, verde si es el recomendado. */
+.esc-plan__strip {
+  height: 6px;
+}
+
+.esc-plan__body {
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.esc-plan__body .row-card__head {
+  gap: var(--space-2);
+}
+
+.esc-plan__body .row-card__head .row-card__badge {
+  margin-right: auto;
+}
+
+.esc-plan__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.esc-plan__grid .field {
+  min-width: 0;
+}
+
+.esc-plan__sub {
+  grid-column: 1 / -1;
+  margin: var(--space-2) 0 0;
+  font-size: 10.5px;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+}
+
+/* Generador de etiquetas de meses: mes + año + botón en una línea. */
+.esc-generar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.esc-generar .select {
+  width: 90px;
+}
+
+.esc-generar .input {
+  width: 90px;
+}
+
+/* Matriz: los campos van sin rótulo dentro de las celdas. */
+.esc-matriz .field {
+  margin: 0;
+}
+
+.esc-th-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.row-list__row.esc-row--dist {
+  grid-template-columns: 1fr 120px 1.5fr 34px;
+}
+
+@media (max-width: 700px) {
+  .row-list__row.esc-row--dist {
+    grid-template-columns: 1fr 34px;
+  }
+}
+
+/* Opciones de continuidad: misma tarjeta que la renegociación, con botón de quitar. */
+.esc-opcion {
+  position: relative;
+  padding-top: calc(var(--space-3) + 30px);
+}
+
+.esc-opcion__remove {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+}
+
+/* Campo rechazado por el 422 del servidor (marcarErrores en propuestas.js). */
+[data-tab-panel] .is-invalid {
+  border-color: var(--text-danger) !important;
 }

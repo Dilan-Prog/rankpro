@@ -9,9 +9,9 @@ namespace App\Support\Propuestas;
  * cada clave antes de imprimir.
  *
  * Las claves con punto son bloques dentro de una sección; las claves sin punto
- * (`situacion`, `contexto`, `plan`, `condiciones`) son la sección entera. Una
- * sección apagada oculta todos sus bloques aunque estén marcados visibles: eso
- * lo resuelve Propuesta::visible(), no este catálogo.
+ * (`situacion`, `contexto`, `plan`, `condiciones`, `escenarios`) son la sección
+ * entera. Una sección apagada oculta todos sus bloques aunque estén marcados
+ * visibles: eso lo resuelve Propuesta::visible(), no este catálogo.
  *
  * `plan.barra_desglose` y `plan.meses_horas` existen aparte de `plan.barra_precio`
  * y `plan.meses` porque son los sitios donde el PDF revela «horas × tarifa», y
@@ -64,6 +64,16 @@ class Visibilidad
             'condiciones.renegociacion' => ['etiqueta' => 'Renegociación al mes 3', 'pestana' => 'condiciones'],
             'condiciones.proyeccion' => ['etiqueta' => 'Proyección de resultados', 'pestana' => 'condiciones'],
             'condiciones.contacto' => ['etiqueta' => 'Bloque de contacto', 'pestana' => 'condiciones'],
+
+            // Escenarios (comparativo de planes). Solo se imprime si la sección
+            // está activa (Escenarios::normalizar()['activo']); estos
+            // interruptores deciden qué partes salen cuando lo está.
+            'escenarios' => ['etiqueta' => 'Sección completa', 'pestana' => 'escenarios'],
+            'escenarios.planes' => ['etiqueta' => 'Tarjetas de planes', 'pestana' => 'escenarios'],
+            'escenarios.matriz' => ['etiqueta' => 'Matriz comparativa', 'pestana' => 'escenarios'],
+            'escenarios.graficas' => ['etiqueta' => 'Gráficas de proyección e inversión', 'pestana' => 'escenarios'],
+            'escenarios.impacto' => ['etiqueta' => 'Impacto en el negocio', 'pestana' => 'escenarios'],
+            'escenarios.continuidad' => ['etiqueta' => 'Con vs. sin continuidad', 'pestana' => 'escenarios'],
         ];
     }
 

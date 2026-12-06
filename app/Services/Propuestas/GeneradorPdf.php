@@ -6,6 +6,7 @@ use App\Enums\TipoArchivo;
 use App\Models\Archivo;
 use App\Models\Propuesta;
 use App\Support\Propuestas\Calculos;
+use App\Support\Propuestas\Escenarios;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
@@ -101,6 +102,10 @@ class GeneradorPdf
             return $fila + $variacion;
         })->all();
 
+        // Las gráficas solo se dibujan si hay planes: dibujar SVG cuesta, y una
+        // propuesta sin escenarios (todas las anteriores) no debe pagar nada.
+        $escenarios = Escenarios::normalizar($propuesta->escenarios);
+
         return [
             'folio' => $folioMostrado,
             'cliente' => $propuesta->cliente,
@@ -119,6 +124,8 @@ class GeneradorPdf
             'contexto' => $contexto,
             'plan' => $plan,
             'condiciones' => $condiciones,
+            'escenarios' => $escenarios,
+            'graficas' => $escenarios['activo'] ? Escenarios::graficas($escenarios) : [],
             // Las plantillas preguntan `$visible('plan.meses')` antes de imprimir
             // cada bloque; la regla (ausente = visible, sección apagada oculta a
             // sus bloques) vive en el modelo, aquí solo se expone.
