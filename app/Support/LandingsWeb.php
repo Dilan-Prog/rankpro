@@ -42,7 +42,7 @@ class LandingsWeb
         return [
             'cancun' => [
                 'slug' => 'cancun',
-                'afines' => ['monterrey', 'hoteles'],
+                'afines' => ['monterrey', 'hoteles', 'tijuana'],
                 'nombre' => 'Cancún',
                 'enlace' => 'Diseño de páginas web en Cancún',
                 'actualizado' => '2026-11-24',
@@ -410,7 +410,7 @@ class LandingsWeb
 
             'guadalajara' => [
                 'slug' => 'guadalajara',
-                'afines' => ['monterrey', 'puebla'],
+                'afines' => ['monterrey', 'puebla', 'tijuana'],
                 'guias' => ['desarrollo-de-aplicaciones-web'],
                 'nombre' => 'Guadalajara',
                 'enlace' => 'Diseño de páginas web en Guadalajara',

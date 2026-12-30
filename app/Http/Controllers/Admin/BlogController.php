@@ -7,6 +7,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Articulo;
 use App\Models\ArticuloServicio;
 use App\Models\User;
+use App\Support\Blog\ArticulosPublicos;
 use App\Support\Clusters;
 use App\Support\Contenido\RenderizadorMarkdown;
 use App\Support\Servicios;
@@ -96,6 +97,10 @@ class BlogController extends Controller
             return $articulo;
         });
 
+        // Otra vez con todo confirmado: una visita durante la transacción pudo
+        // volver a guardar la copia anterior.
+        ArticulosPublicos::olvidar();
+
         return redirect()->route('admin.blog.index')
             ->with('status', "Artículo \"{$articulo->titulo}\" creado correctamente.");
     }
@@ -135,6 +140,8 @@ class BlogController extends Controller
             $this->sincronizarServicios($articulo, $servicios);
             $this->sincronizarRelacionados($articulo, $relacionados);
         });
+
+        ArticulosPublicos::olvidar();
 
         return redirect()->route('admin.blog.index')
             ->with('status', "Artículo \"{$articulo->titulo}\" actualizado correctamente.");

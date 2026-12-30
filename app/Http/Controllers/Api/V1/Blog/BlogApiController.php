@@ -9,6 +9,7 @@ use App\Models\ArticuloServicio;
 use App\Support\Api\ConsultaOpciones;
 use App\Support\Api\Respuesta;
 use App\Support\Api\Serializador;
+use App\Support\Blog\ArticulosPublicos;
 use App\Support\Clusters;
 use App\Support\Contenido\RenderizadorMarkdown;
 use App\Support\Servicios;
@@ -74,6 +75,10 @@ class BlogApiController extends ControladorApi
             return $articulo;
         });
 
+        // Otra vez con todo confirmado: una visita durante la transacción pudo
+        // volver a guardar la copia anterior.
+        ArticulosPublicos::olvidar();
+
         return Respuesta::recurso(Serializador::modelo($articulo->fresh('autor')), 201);
     }
 
@@ -99,6 +104,8 @@ class BlogApiController extends ControladorApi
             $this->sincronizarServicios($articulo, $servicios);
             $this->sincronizarRelacionados($articulo, $relacionados);
         });
+
+        ArticulosPublicos::olvidar();
 
         return Respuesta::recurso(Serializador::modelo($articulo->fresh('autor')));
     }

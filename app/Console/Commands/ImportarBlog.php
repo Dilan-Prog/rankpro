@@ -6,6 +6,7 @@ use App\Enums\EstadoArticulo;
 use App\Models\Articulo;
 use App\Models\ArticuloServicio;
 use App\Models\User;
+use App\Support\Blog\ArticulosPublicos;
 use App\Support\Contenido\RenderizadorMarkdown;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\DB;
@@ -178,6 +179,11 @@ class ImportarBlog extends Command
             }
 
             Articulo::query()->where('slug', $slug)->first()?->relacionados()->sync($ids);
+        }
+
+        if (! $this->simulacion) {
+            // Las relaciones se escriben sin pasar por los eventos del artículo.
+            ArticulosPublicos::olvidar();
         }
 
         $this->newLine();

@@ -182,6 +182,9 @@
                             <li><a class="cv-chip" href="{{ route('blog.show', $slugGuia) }}">{{ $guias[$slugGuia] }}</a></li>
                         @endisset
                     @endforeach
+                    @foreach ($otrosEnCiudad as $otro)
+                        <li><a class="cv-chip" href="{{ $otro['url'] }}">{{ $otro['label'] }}</a></li>
+                    @endforeach
                     @foreach ($afines as $otra)
                         <li><a class="cv-chip" href="{{ $otra['url'] }}">{{ $otra['label'] }}</a></li>
                     @endforeach

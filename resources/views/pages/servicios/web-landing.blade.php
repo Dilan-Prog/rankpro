@@ -298,6 +298,9 @@
                     @isset($landing['seo_ciudad'])
                         <li><a class="cv-chip" href="{{ route('servicios.ciudad', $landing['seo_ciudad']) }}">SEO en {{ $landing['nombre'] }}</a></li>
                     @endisset
+                    @foreach ($otrosEnCiudad as $otro)
+                        <li><a class="cv-chip" href="{{ $otro['url'] }}">{{ $otro['label'] }}</a></li>
+                    @endforeach
                     @foreach ($otrasLandings as $otra)
                         <li><a class="cv-chip" href="{{ $otra['url'] }}">{{ $otra['label'] }}</a></li>
                     @endforeach

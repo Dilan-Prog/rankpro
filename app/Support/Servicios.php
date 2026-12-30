@@ -553,11 +553,12 @@ class Servicios
                     'social-media-ads' => 'Social media ads',
                 ],
                 // Landings por ciudad: texto => ruta. null = sin publicar, no se enlaza.
-                'landings_titulo' => 'Redes sociales por ciudad',
+                'landings_titulo' => 'Redes sociales por ciudad y publicidad digital',
                 'landings' => [
                     'Agencia de redes sociales en Monterrey' => 'servicios/social-media/monterrey',
                     'Manejo de redes sociales en Guadalajara' => 'servicios/social-media/guadalajara',
                     'Community manager en Puebla' => 'servicios/social-media/puebla',
+                    'Agencia de publicidad y marketing digital' => 'servicios/sem-google-ads/publicidad-digital',
                 ],
                 'relacionado' => [
                     'titulo' => 'Si tu cliente ya te busca en Google',

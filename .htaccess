@@ -77,4 +77,8 @@ RewriteRule ^(.*)$ public/$1 [L]
 
 <IfModule mod_headers.c>
     Header always unset X-Powered-By
+
+    # HSTS tambien aqui: la redireccion de www sale de este archivo y no pasa por
+    # public/.htaccess. Mantener el mismo valor en los dos.
+    Header always set Strict-Transport-Security "max-age=86400"
 </IfModule>

@@ -263,6 +263,9 @@
                     @foreach ($otrasCiudades as $otra)
                         <li><a class="cv-chip" href="{{ $otra['url'] }}">{{ $otra['label'] }}</a></li>
                     @endforeach
+                    @foreach ($otrosEnCiudad as $otro)
+                        <li><a class="cv-chip" href="{{ $otro['url'] }}">{{ $otro['label'] }}</a></li>
+                    @endforeach
                     <li><a class="cv-chip" href="{{ $urlPadre }}">SEO orgánico en todo México</a></li>
                     @foreach ($otrosServicios as $otro)
                         <li><a class="cv-chip" href="{{ route('servicios.show', $otro['slug']) }}">{{ $otro['nombre'] }}</a></li>

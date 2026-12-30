@@ -475,9 +475,13 @@ class SeoTest extends TestCase
         $this->assertStringNotContainsString('@import url(', file_get_contents(resource_path('css/web/app.css')));
     }
 
-    public function test_el_enlace_de_iniciar_sesion_es_nofollow_y_login_es_noindex(): void
+    public function test_el_enlace_de_iniciar_sesion_no_lleva_nofollow_y_login_es_noindex(): void
     {
-        $this->get('/nosotros')->assertSee('class="navbar__login" rel="nofollow"', false);
+        // El noindex de /login ya lo deja fuera de Google; el nofollow interno sobraba.
+        $this->get('/nosotros')
+            ->assertSee('class="navbar__login">', false)
+            ->assertDontSee('navbar__login" rel="nofollow', false)
+            ->assertDontSee('navbar__mobile-login" rel="nofollow', false);
         $this->get('/login')->assertSee('<meta name="robots" content="noindex, nofollow">', false);
         $this->get('/forgot-password')->assertSee('<meta name="robots" content="noindex, nofollow">', false);
     }

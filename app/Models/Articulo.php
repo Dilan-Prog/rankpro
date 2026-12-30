@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Enums\EstadoArticulo;
+use App\Support\Blog\ArticulosPublicos;
 use App\Support\Clusters;
 use App\Support\Servicios;
 use Illuminate\Database\Eloquent\Builder;
@@ -39,6 +40,14 @@ class Articulo extends Model
         'fecha_publicacion' => 'date',
         'fecha_actualizacion' => 'date',
     ];
+
+    protected static function booted(): void
+    {
+        // El sitio público lee copias en caché: cualquier cambio las descarta.
+        static::saved(static fn () => ArticulosPublicos::olvidar());
+        static::deleted(static fn () => ArticulosPublicos::olvidar());
+        static::restored(static fn () => ArticulosPublicos::olvidar());
+    }
 
     // ------------------------------------------------------------------
     // Relaciones
@@ -129,7 +138,7 @@ class Articulo extends Model
     /** @return list<string> */
     public function slugsServicios(): array
     {
-        return $this->relacionServicios()->pluck('servicio_slug')->all();
+        return $this->relacionServicios->pluck('servicio_slug')->all();
     }
 
     /**

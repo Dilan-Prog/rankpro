@@ -3,8 +3,11 @@
 namespace App\Http\Controllers;
 
 use App\Models\Articulo;
+use App\Support\Blog\ArticulosPublicos;
 use App\Support\Clusters;
-use Illuminate\Contracts\Pagination\LengthAwarePaginator;
+use Illuminate\Pagination\LengthAwarePaginator;
+use Illuminate\Pagination\Paginator;
+use Illuminate\Support\Collection;
 use Illuminate\View\View;
 
 /**
@@ -21,10 +24,7 @@ class BlogController extends Controller
 
     public function index(): View
     {
-        $articulos = Articulo::publicados()
-            ->with('autor')
-            ->paginate(self::POR_PAGINA)
-            ->withQueryString();
+        $articulos = $this->paginar(ArticulosPublicos::lista());
 
         $this->abortSiLaPaginaNoExiste($articulos);
 
@@ -40,11 +40,7 @@ class BlogController extends Controller
 
         $info = Clusters::encontrar($cluster);
 
-        $articulos = Articulo::publicados()
-            ->delCluster($cluster)
-            ->with('autor')
-            ->paginate(self::POR_PAGINA)
-            ->withQueryString();
+        $articulos = $this->paginar(ArticulosPublicos::lista()->where('cluster', $cluster)->values());
 
         $this->abortSiLaPaginaNoExiste($articulos);
 
@@ -61,12 +57,11 @@ class BlogController extends Controller
 
     public function show(string $slug): View
     {
-        // publicados() ya filtra estado y fecha futura: un borrador o un
-        // programado devuelven 404 aunque se conozca la URL.
-        $articulo = Articulo::publicados()
-            ->with(['autor', 'relacionados'])
-            ->where('slug', $slug)
-            ->firstOrFail();
+        // Solo hay publicados: un borrador o un programado devuelven 404
+        // aunque se conozca la URL.
+        $articulo = ArticulosPublicos::encontrar($slug);
+
+        abort_if($articulo === null, 404);
 
         $relacionados = $articulo->relacionados
             ->filter(fn (Articulo $a) => $a->estado === \App\Enums\EstadoArticulo::Publicado
@@ -79,10 +74,9 @@ class BlogController extends Controller
         if ($relacionados->isEmpty()) {
             // Los 3 que siguen por id, en circulo: cada guia recibe tantos enlaces
             // como da. Con "los mas recientes" las viejas se quedaban sin ninguno.
-            [$siguientes, $anteriores] = Articulo::publicados()->reorder('id')
-                ->delCluster($articulo->cluster)
-                ->whereKeyNot($articulo->getKey())
-                ->get()
+            [$siguientes, $anteriores] = ArticulosPublicos::lista()->sortBy('id')
+                ->where('cluster', $articulo->cluster)
+                ->where('id', '!=', $articulo->id)
                 ->partition(fn (Articulo $a) => $a->id > $articulo->id);
 
             $relacionados = $siguientes->concat($anteriores)->take(3)->values();
@@ -124,6 +118,20 @@ class BlogController extends Controller
         }
 
         return null;
+    }
+
+    /** @param  Collection<int, Articulo>  $articulos */
+    private function paginar(Collection $articulos): LengthAwarePaginator
+    {
+        $pagina = Paginator::resolveCurrentPage();
+
+        return (new LengthAwarePaginator(
+            $articulos->forPage($pagina, self::POR_PAGINA)->values(),
+            $articulos->count(),
+            self::POR_PAGINA,
+            $pagina,
+            ['path' => Paginator::resolveCurrentPath(), 'pageName' => 'page'],
+        ))->withQueryString();
     }
 
     /**

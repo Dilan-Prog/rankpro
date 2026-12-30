@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Articulo;
+use App\Support\Blog\ArticulosPublicos;
 use App\Support\CasosExito;
 use App\Support\CiudadesSeo;
 use App\Support\Clusters;
@@ -14,6 +15,7 @@ use App\Support\LandingsWeb;
 use App\Support\Paises;
 use App\Support\PaisesLegal;
 use App\Support\Servicios;
+use App\Support\ServiciosPorCiudad;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\View\View;
 
@@ -87,6 +89,7 @@ class PaginasController extends Controller
             'ciudad' => $ciudad,
             'servicio' => $servicio,
             'otrasCiudades' => CiudadesSeo::enlaces($slugCiudad),
+            'otrosEnCiudad' => ServiciosPorCiudad::enlaces($slugCiudad, CiudadesSeo::SERVICIO),
             'otrosServicios' => array_map(
                 static fn (string $slug): array => $servicios[$slug],
                 ['desarrollo-web', 'sem-google-ads', 'pagespeed-core-web-vitals'],
@@ -108,6 +111,7 @@ class PaginasController extends Controller
             'landing' => $landing,
             'servicio' => $servicio,
             'otrasLandings' => LandingsWeb::enlaces($slugLanding),
+            'otrosEnCiudad' => ServiciosPorCiudad::enlaces($slugLanding, LandingsWeb::SERVICIO),
             // Las de desarrollo mas las de SEO: la landing enlaza a la guia de SEO local.
             'guias' => $this->guiasDelServicio($servicio) + $this->guiasDelServicio($servicios[CiudadesSeo::SERVICIO]),
         ]);
@@ -207,6 +211,7 @@ class PaginasController extends Controller
             'landing' => $landing,
             'servicio' => $servicio,
             'afines' => LandingsSocial::afines($slugLanding),
+            'otrosEnCiudad' => ServiciosPorCiudad::enlaces($slugLanding, LandingsSocial::SERVICIO),
             'guias' => $this->guiasDelServicio($servicio),
         ]);
     }
@@ -222,9 +227,8 @@ class PaginasController extends Controller
      *  2. Pertenencia al cluster tematico que apoya al servicio: es la relacion
      *     estructural por defecto, sin tener que etiquetar articulo por articulo.
      *
-     * Se unen en una sola consulta con OR para no traer dos colecciones y tener
-     * que deduplicar en PHP: asi el "3 mas recientes" se aplica sobre el conjunto
-     * real y no sobre uno de los dos caminos.
+     * Los dos se evaluan juntos sobre la lista en cache: asi el "3 mas recientes"
+     * se aplica sobre el conjunto real y no sobre uno de los dos caminos.
      *
      * @return Collection<int, Articulo>
      */
@@ -232,17 +236,11 @@ class PaginasController extends Controller
     {
         $clusters = Clusters::deServicio($slug);
 
-        return Articulo::query()
-            ->publicados()
-            ->where(function ($query) use ($slug, $clusters) {
-                $query->delServicio($slug);
-
-                if ($clusters !== []) {
-                    $query->orWhereIn('cluster', $clusters);
-                }
-            })
-            ->limit(3)
-            ->get();
+        return ArticulosPublicos::lista()
+            ->filter(static fn (Articulo $a): bool => in_array($a->cluster, $clusters, true)
+                || in_array($slug, $a->slugsServicios(), true))
+            ->take(3)
+            ->values();
     }
 
     /**
@@ -260,13 +258,7 @@ class PaginasController extends Controller
             return [];
         }
 
-        $publicadas = Articulo::query()
-            ->publicados()
-            ->whereIn('slug', array_keys($guias))
-            ->pluck('slug')
-            ->all();
-
-        return array_intersect_key($guias, array_flip($publicadas));
+        return array_intersect_key($guias, ArticulosPublicos::lista()->pluck('slug', 'slug')->all());
     }
 
     /**

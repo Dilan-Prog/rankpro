@@ -52,13 +52,11 @@
     # No anunciar la version de PHP.
     Header always unset X-Powered-By
 
-    # HSTS: NO ACTIVAR todavia.
-    # Requisito previo: que https:// funcione en el dominio Y en el subdominio www
-    # (hoy www.rankprosolutions.com.mx no resuelve en DNS). Activarlo antes deja
-    # inaccesible cualquier host que no tenga certificado valido, y el navegador
-    # recuerda la directiva durante max-age aunque se retire la cabecera.
-    # Descomentar solo despues de verificar ambos hosts por https:
-    # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+    # HSTS: un dia mientras se comprueba que nada deja de cargar; despues subir a
+    # 31536000. Los dos hosts (con y sin www) tienen certificado valido desde
+    # dic-2026. Sin includeSubDomains: obligaria a https a cualquier otro
+    # subdominio, y el navegador lo recuerda aunque se quite la cabecera.
+    Header always set Strict-Transport-Security "max-age=86400"
 
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
